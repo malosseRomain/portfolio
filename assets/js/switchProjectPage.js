@@ -1,11 +1,22 @@
 function switchProjectPage() {
-    const currentProjectNumber = parseInt(window.location.pathname.match(/Project(\d+)\.html$/)[1]);
-    const totalProjects = 8;
-    const nextProjectNumber = (currentProjectNumber % totalProjects) + 1;
-    const prevProjectNumber = (currentProjectNumber === 1) ? totalProjects : currentProjectNumber - 1;
+    const match = window.location.pathname.match(/Project(\d+)\.html$/i);
+    if (!match) return;
 
-    document.getElementById('nextProject').href = `Project${nextProjectNumber}.html`;
-    document.getElementById('prevProject').href = `Project${prevProjectNumber}.html`;
+    const currentProjectNumber = parseInt(match[1], 10);
+    // Ordered to match the portfolio display order (ZzaZzam, Big Data, Angular Secu, then Projects 1-8)
+    const projectOrder = [9, 10, 11, 7, 4, 8, 5, 1, 3, 6, 2];
+    const currentIndex = projectOrder.indexOf(currentProjectNumber);
+
+    if (currentIndex === -1) return;
+
+    const nextProjectNumber = projectOrder[(currentIndex + 1) % projectOrder.length];
+    const prevProjectNumber = projectOrder[(currentIndex - 1 + projectOrder.length) % projectOrder.length];
+
+    const nextEl = document.getElementById('nextProject');
+    const prevEl = document.getElementById('prevProject');
+
+    if (nextEl) nextEl.href = `Project${nextProjectNumber}.html`;
+    if (prevEl) prevEl.href = `Project${prevProjectNumber}.html`;
 }
 
 window.addEventListener('load', switchProjectPage);

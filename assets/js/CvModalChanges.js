@@ -1,35 +1,50 @@
 function changeCvLanguage(language) {
-    let imageUrl, downloadUrl;
-    if (language === 'fr') {
-      imageUrl = 'assets/img/CV.jpg';
-      downloadUrl = 'assets/img/CV.pdf';
-      // Change button styles
-      document.getElementById('btnFr').classList.remove('btn-secondary');
-      document.getElementById('btnFr').classList.add('btn-primary');
-      document.getElementById('btnEn').classList.remove('btn-primary');
-      document.getElementById('btnEn').classList.add('btn-secondary');
-    } else if (language === 'en') {
-      imageUrl = 'assets/img/Resume.jpg';
-      downloadUrl = 'assets/img/Resume.pdf';
-      // Change button styles
-      document.getElementById('btnEn').classList.remove('btn-secondary');
-      document.getElementById('btnEn').classList.add('btn-primary');
-      document.getElementById('btnFr').classList.remove('btn-primary');
-      document.getElementById('btnFr').classList.add('btn-secondary');
-    }
-  
-    document.getElementById('cvImage').src = imageUrl;
-    document.getElementById('downloadCvLink').href = downloadUrl;
+  const cvImg = document.getElementById('cvImage');
+  const downloadLink = document.getElementById('downloadCvLink');
+  const btnFr = document.getElementById('btnFr');
+  const btnEn = document.getElementById('btnEn');
+
+  if (!cvImg || !downloadLink || !btnFr || !btnEn) {
+    return;
   }
-  
-  // Ajouter des écouteurs d'événements aux boutons de langue
-  document.addEventListener('DOMContentLoaded', function() {
-    document.getElementById('btnFr').addEventListener('click', function() {
+
+  let imageUrl, downloadUrl;
+  if (language === 'en') {
+    imageUrl = 'assets/img/Resume.jpg';
+    downloadUrl = 'assets/img/Resume.pdf';
+    btnEn.classList.remove('btn-secondary');
+    btnEn.classList.add('btn-primary');
+    btnFr.classList.remove('btn-primary');
+    btnFr.classList.add('btn-secondary');
+  } else {
+    imageUrl = 'assets/img/CV.jpg';
+    downloadUrl = 'assets/img/CV.pdf';
+    btnFr.classList.remove('btn-secondary');
+    btnFr.classList.add('btn-primary');
+    btnEn.classList.remove('btn-primary');
+    btnEn.classList.add('btn-secondary');
+  }
+
+  cvImg.src = imageUrl;
+  downloadLink.href = downloadUrl;
+}
+
+document.addEventListener('DOMContentLoaded', function () {
+  const btnFr = document.getElementById('btnFr');
+  const btnEn = document.getElementById('btnEn');
+
+  if (btnFr) {
+    btnFr.addEventListener('click', function () {
       changeCvLanguage('fr');
     });
-  
-    document.getElementById('btnEn').addEventListener('click', function() {
+  }
+
+  if (btnEn) {
+    btnEn.addEventListener('click', function () {
       changeCvLanguage('en');
     });
-  });
-  
+  }
+
+  const savedLang = localStorage.getItem('portfolio_lang') || 'fr';
+  changeCvLanguage(savedLang);
+});

@@ -190,9 +190,18 @@ $(document).ready(function() {
     var target = $(this).data('target') ? $(this).data('target') : $(this).attr('href');
     
     self.click(function(e) {
-      $('body, html').animate({ scrollTop: $(target).offset().top }, 1000);
-      return false;
+      if ($(target).length) {
+        var topOffset = target === '#home' ? 0 : Math.max(0, $(target).offset().top - 65);
+        $('body, html').animate({ scrollTop: topOffset }, 800);
+        return false;
+      }
     });
+  });
+
+  $('.floating-button').click(function() {
+    if ($('#about').length) {
+      $('body, html').animate({ scrollTop: Math.max(0, $('#about').offset().top - 65) }, 800);
+    }
   });
 });
 

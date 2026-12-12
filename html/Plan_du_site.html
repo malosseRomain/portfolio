@@ -1,13 +1,13 @@
 
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
     <head>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         
         <meta http-equiv="X-UA-Compatible" content="ie=edge">
             
-        <title>Plan du site</title>
+        <title data-i18n="title.sitemap">Plan du site</title>
         
         <link rel="shortcut icon" href="../assets/favicon.ico" type="image/x-icon">
 
@@ -34,90 +34,89 @@
             <!-- Navbar -->
             <div class="navbar navbar-expand-lg navbar-dark" style="background-color: #171925;" >
             <div class="container">
-                <a href="" class="navbar-brand">Ascii Art</a>
+                <a href="../index.html" class="navbar-brand" data-i18n="annex.brand.sitemap">Plan du site</a>
                 <button class="navbar-toggler" data-toggle="collapse" data-target="#main-navbar" aria-expanded="true">
                 <span class="ti-menu"></span>
                 </button>
                 <div class="collapse navbar-collapse" id="main-navbar">
-                <ul class="navbar-nav ml-auto">
-                    <li class="nav-item">
-                        <a href="../index.html" class="nav-link nav-color close-icon">
-                            <i class="fas fa-times fa-2x"></i>
-                            <span class="tooltip-text">Revenir à l'acceuil</span>
-                        </a>
-                    </li>
-                </ul>
-                <ul class="nav ml-auto">
-                    <li class="nav-item">
-                        <button class="btn btn-fab btn-theme no-shadow">RM</button>
-                    </li>
-                </ul>
+                <div class="lang-switch ml-auto" role="group" aria-label="Language switcher">
+                    <button type="button" class="lang-btn active" data-lang="fr" title="Français">FR</button>
+                    <button type="button" class="lang-btn" data-lang="en" title="English">EN</button>
+                </div>
+                <button class="btn btn-fab btn-theme no-shadow">RM</button>
+                <a href="../index.html" class="nav-link nav-color close-icon">
+                    <i class="fas fa-times fa-2x"></i>
+                    <span class="tooltip-text" data-i18n="annex.backHome">Revenir à l’accueil</span>
+                </a>
                 </div>
             </div>
         </div> <!-- End Navbar -->
 
         <!-- Main content section -->
         <div class="main-content">
-            <h1>Plan du site</h1>
+            <h1 data-i18n="sitemap.h1">Plan du site</h1>
             <ul class="sitemap">
-                <li><a href="../index.html#about" class="link-color">Présentation Romain Malosse</a></li>
-                <li><a href="../index.html#skills" class="link-color">Mes compétences</a></li>
-                <li><a href="../index.html#projets" class="link-color">Projets</a></li>
+                <li><a href="../index.html#about" class="link-color" data-i18n="sitemap.about">Présentation – Romain Malosse</a></li>
+                <li><a href="../index.html#skills" class="link-color" data-i18n="sitemap.skills">Mes compétences &amp; certifications</a></li>
+                <li><a href="../index.html#projets" class="link-color" data-i18n="sitemap.projects">Projets</a>
                     <ul>
-                        <li><a href="Project/Project1.html" class="link-color">Ascii Art - Logiciel de conversion d'image</a></li>
-                        <li><a href="Project/Project2.html" class="link-color">Refonte de site - Recueil et analyse des besoins clients</a></li>
-                        <li><a href="Project/Project3.html" class="link-color">Comparaison algorithmique - Vitesse d'algorithmes de tri</a></li>
-                        <li><a href="Project/Project4.html" class="link-color">Remindr - Application web de rappels</a></li>
-                        <li><a href="Project/Project5.html" class="link-color">DreadCastle - Escape Game sur le thème de l'horreur</a></li>
-                        <li><a href="Project/Project6.html" class="link-color">Platformer 2D - Jeu de plateforme</a></li>
-                        <li><a href="Project/Project7.html" class="link-color">TetraBlock - Jeu pour personnes avec handicap visuel</a></li>
-                        <li><a href="Project/Project8.html" class="link-color">Encyclopédie Harry Potter</a></li>
+                        <li><a href="Project/Project9.html" class="link-color" data-i18n="sitemap.p9">ZzaZzam – Moteur C++ d’empreinte acoustique &amp; reconnaissance musicale</a></li>
+                        <li><a href="Project/Project10.html" class="link-color" data-i18n="sitemap.p10">Big Data &amp; NoSQL – MongoDB, Redis, ElasticSearch 8, k6 &amp; Grafana</a></li>
+                        <li><a href="Project/Project11.html" class="link-color" data-i18n="sitemap.p11">Angular &amp; Sécurité OIDC – Application Angular 22, Keycloak, RBAC &amp; Zod</a></li>
+                        <li><a href="Project/Project7.html" class="link-color" data-i18n="sitemap.p7">TetraBlock – Jeu vidéo accessible &amp; éco-conçu</a></li>
+                        <li><a href="Project/Project4.html" class="link-color" data-i18n="sitemap.p4">Remindr – Application web collaborative de rappels</a></li>
+                        <li><a href="Project/Project8.html" class="link-color" data-i18n="sitemap.p8">Encyclopédie Harry Potter – Application Vue.js &amp; Vite</a></li>
+                        <li><a href="Project/Project5.html" class="link-color" data-i18n="sitemap.p5">DreadCastle – Escape Game 3D procédural sur Unity</a></li>
+                        <li><a href="Project/Project1.html" class="link-color" data-i18n="sitemap.p1">ASCII Art – Logiciel C++ de conversion d’images</a></li>
+                        <li><a href="Project/Project3.html" class="link-color" data-i18n="sitemap.p3">Comparaison algorithmique – Benchmark d’algorithmes de tri</a></li>
+                        <li><a href="Project/Project6.html" class="link-color" data-i18n="sitemap.p6">Platformer 2D – Jeu de plateforme sur Unity</a></li>
+                        <li><a href="Project/Project2.html" class="link-color" data-i18n="sitemap.p2">Refonte de site – Recueil des besoins clients &amp; UX</a></li>
                     </ul>
                 </li>
-                <li><a href="../index.html#NR" class="link-color">Numérique responsable</a></li>
-                <li><a href="../index.html#parcours" class="link-color" style="scroll-margin-top: 100px;">Mon Parcours</a></li> <!-- décalage avec les ancres parcours et contact depuis cette page je ne comprend pas pourquoi -->
-                <li><a href="../index.html#contact" class="link-color" style="scroll-margin-top: 100px;">Contact</a></li>
-                <li><a href="Plan_du_site.html" class="link-color">Plan du site</a></li>
-                <li><a href="Mention_legale.html" class="link-color">Mentions légales</a></li>
+                <li><a href="../index.html#NR" class="link-color" data-i18n="sitemap.nr">Numérique responsable (Green IT)</a></li>
+                <li><a href="../index.html#parcours" class="link-color" data-i18n="sitemap.parcours">Mon Parcours (Formation &amp; Expérience)</a></li>
+                <li><a href="../index.html#contact" class="link-color" data-i18n="sitemap.contact">Contact</a></li>
+                <li><a href="Plan_du_site.html" class="link-color" data-i18n="sitemap.self">Plan du site</a></li>
+                <li><a href="Mention_legale.html" class="link-color" data-i18n="sitemap.legal">Mentions légales</a></li>
             </ul>
         </div>     
 
         <!-- Footer -->
         <div class="vg-footer vg-footer-project-page">
-            <h2 class="text-center">Portfolio MALOSSE Romain</h2>
+            <h2 class="text-center" data-i18n="footer.portfolioTitle">Portfolio MALOSSE Romain</h2>
             <div class="container">
                 <div class="row">
                     <div class="col-lg-4 py-3 responsive">
                         <div class="footer-info">
-                            <p>Où me trouver</p>
+                            <p data-i18n="footer.where">Où me trouver</p>
                                 <hr class="divider">
-                            <p class="fs-large fg-white" style="text-align: left;"> Le-Puy-en-Velay, 43000 Aiguilhe France</p>
+                            <p class="fs-large fg-white" style="text-align: left;">Le Puy-en-Velay / Clermont-Ferrand, France</p>
                         </div>
                     </div>
                     <div class="col-md-6 col-lg-3 py-3" style="display: flex; justify-content: center;">
                     <div class="float-lg-right">
-                        <p>Me suivre</p>
+                        <p data-i18n="footer.follow">Me suivre</p>
                         <hr class="divider">
                         <ul class="list-unstyled">
-                        <li><a href="https://www.linkedin.com/in/romain-malosse/" target="_blank">LinkedIn</a></li>
-                        <li><a href="https://github.com/malosseRomain" target="_blank">Github</a></li>
+                        <li><a href="https://www.linkedin.com/in/romain-malosse/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+                        <li><a href="https://github.com/malosseRomain" target="_blank" rel="noopener noreferrer">GitHub</a></li>
                         </ul>
                     </div>
                     </div>
                     <div class="col-md-6 col-lg-3 py-3">
                     <div class="float-lg-right">
-                        <p>Me contacter</p>
+                        <p data-i18n="footer.contact">Me contacter</p>
                         <hr class="divider">
                         <ul class="list-unstyled">
-                        <li>romain.malosse43@icloud.com</li>
-                        <li>+603264848</li>
+                        <li><a href="mailto:romain.malosse43@icloud.com">romain.malosse43@icloud.com</a></li>
+                        <li>+33 6 03 26 48 48</li>
                             </ul>
                     </div>
                     </div>
                 </div>
                 <div class="row justify-content-center mt-3">
                     <div class="col-12">
-                        <p class="text-center mb-0 mt-4">Copyright &copy;2024. Tout droits réservés.
+                        <p class="text-center mb-0 mt-4" data-i18n="footer.copyright2026">Copyright &copy;2026 Romain Malosse. Tous droits réservés.</p>
                     </div>
                 </div>
             </div>
@@ -140,6 +139,7 @@
         <script src="../assets/js/topbar-virtual.js"></script>
  
         <script src="../assets/js/getAndSetImgHeight.js"></script>
+        <script src="../assets/js/i18n.js"></script>
 
     </body>
 

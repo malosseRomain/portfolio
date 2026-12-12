@@ -1,13 +1,13 @@
 
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
     <head>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         
         <meta http-equiv="X-UA-Compatible" content="ie=edge">
             
-        <title>Projet Receuil des besoins</title>
+        <title data-i18n="title.p2">Projet Recueil des besoins</title>
         
         <link rel="shortcut icon" href="../../assets/favicon.ico" type="image/x-icon">
 
@@ -38,27 +38,31 @@
         <div class="vg-page page-home page-project" id="home" style="background-image: url(../../assets/img/bg_image_1.jpg); background-size: cover; background-repeat: no-repeat; background-position: center center;">        <!-- Navbar -->
             <div class="navbar navbar-expand-lg navbar-dark sticky" >
             <div class="container">
-                <a href="" class="navbar-brand ">Refonte de site</a>
+                <a href="../../index.html" class="navbar-brand width" data-i18n="p2.brand">Refonte de site</a>
                 <button class="navbar-toggler" data-toggle="collapse" data-target="#main-navbar" aria-expanded="true">
                 <span class="ti-menu"></span>
                 </button>
                 <div class="collapse navbar-collapse" id="main-navbar">
                 <ul class="navbar-nav center">
                     <li class="nav-item">
-                        <a class="nav-link nav-color" id="prevProject"><i class="fas fa-arrow-left"></i> précédent</a>
+                        <a class="nav-link nav-color" id="prevProject" data-i18n-html="proj.prev"><i class="fas fa-arrow-left"></i> précédent</a>
                     </li>
                     <li class="nav-item">
-                        <a class="nav-link nav-color-home" id="backToHome">projet</a>
+                        <a class="nav-link nav-color-home" id="backToHome" href="../../index.html#projets" data-i18n="proj.center">projets</a>
                     </li>
                     <li class="nav-item">
-                        <a class="nav-link nav-color" id="nextProject">suivant <i class="fas fa-arrow-right"></i></a>
+                        <a class="nav-link nav-color" id="nextProject" data-i18n-html="proj.next">suivant <i class="fas fa-arrow-right"></i></a>
                     </li>
 
                 </ul>
-                <button class="btn btn-fab btn-theme no-shadow alignment">RM</button>
-                <a href="../../index.html" class="nav-link nav-color close-icon">
+                <div class="lang-switch" role="group" aria-label="Language switcher">
+                    <button type="button" class="lang-btn active" data-lang="fr" title="Français">FR</button>
+                    <button type="button" class="lang-btn" data-lang="en" title="English">EN</button>
+                </div>
+                <button class="btn btn-fab btn-theme no-shadow">RM</button>
+                <a href="../../index.html#projets" class="nav-link nav-color close-icon">
                     <i class="fas fa-times fa-2x"></i>
-                    <span class="tooltip-text">Fermer les détails du projet</span>
+                    <span class="tooltip-text" data-i18n="proj.closeTooltip">Fermer les détails du projet</span>
                 </a>
                 </div>
             </div>
@@ -66,13 +70,13 @@
 
         <!-- Main content section -->
         <div class="main-content">
-            <h1 class="wow fadeInDown">Refonte du site internet pour un conservatoire – Recueil et analyse des besoins du client </h1>
+            <h1 class="wow fadeInDown" data-i18n="p2.h1">Refonte du site internet pour un conservatoire – Recueil et analyse des besoins du client </h1>
             <div class="container">
                 <div class="grid-container">
                     <div class="line-container">
                         <div class="container-txtAndImg">
                             <div class="text-container left wow fadeInLeft">
-                                <p>
+                                <p data-i18n-html="p2.block1">
                                     Ce projet consistait à réaliser le recueil des besoins d'un client qui souhaite la création d'un nouveau site internet pour le conservatoire de sa ville, dans le but de présenter les différents enseignements et évènements réalisés.
                                     Ainsi que présenter le lieu et les activités associés dans l’Ateliers des Arts de cette ville qui est le Puy-en-Velay.
                                     <br><br>Dans ce projet nous étions chef de projet dans le service étude client et nous devions comprendre les attentes du client et les enjeux du projet afin de développer le site internet dans la bonne direction pour respecter les attentes du client.
@@ -80,8 +84,8 @@
                             </div>
                             <div class="image-container wow zoomIn">
                                 <div class="img-place img-right" data-src="../../assets/img/Projetcs/Project2/Persona.png" data-fancybox>
-                                    <img class="img-project" src="../../assets/img/Projetcs/Project2/Persona.png" alt="">
-                                    <p style="text-align: center;">Image représentant les personas créés pour notre étude</p>
+                                    <img class="img-project" src="../../assets/img/Projetcs/Project2/Persona.png" alt="Personas UX réalisés pour la refonte du site du conservatoire">
+                                    <p style="text-align: center;" data-i18n="p2.img1">Image représentant les personas créés pour notre étude</p>
                                 </div>
                             </div>
                         </div>
@@ -90,12 +94,12 @@
                         <div class="container-txtAndImg">
                             <div class="image-container wow zoomIn">
                                 <div class="img-place img-left" data-src="../../assets/img/Projetcs/Project2/Arborescence.png" data-fancybox>
-                                    <img class="img-project" src="../../assets/img/Projetcs/Project2/Arborescence.png" alt="">
-                                    <p style="text-align: center;">Image représentant le plan du site internet</p>
+                                    <img class="img-project" src="../../assets/img/Projetcs/Project2/Arborescence.png" alt="Arborescence du site internet du conservatoire">
+                                    <p style="text-align: center;" data-i18n="p2.img2">Image représentant l’arborescence du site internet</p>
                                 </div>
                             </div>
                             <div class="text-container right wow fadeInRight">
-                                <p>  
+                                <div data-i18n-html="p2.block2" style="text-align: justify;">  
                                     Les différentes étapes auxquelles j’ai fait face pour assurer le bon déroulement de ce projet sont les suivantes :
                                 
                                     <br><br> <li class="tabulation"> Lecture des documents fournis par le client</li>
@@ -107,33 +111,33 @@
                                     <br><li class="tabulation"> Analyse de sites concurrentiels </li>
                                     <br><li class="tabulation"> Tri de carte présentant les contenus et fonctionnalités attendus sur la page d'accueil, dans le header et le footer, ainsi que la hiérarchisation de l'information sur le site. </li>
                                     <br><li class="tabulation"> Traduction du recueil des besoins en livrables. </li>
-                                </p>
+                                </div>
                             </div>
                         </div>
                     </div>
                     <div class="line-container">  
                         <div class="container-txtAndImg">
                             <div class="text-container left wow fadeInLeft">
-                                <p>
-                                    Ce projet m'a permis de mettre en pratique de nombreuses compétences telles que les suivantes :  </li>
+                                <div data-i18n-html="p2.block3" style="text-align: justify;">
+                                    Ce projet m'a permis de mettre en pratique de nombreuses compétences telles que les suivantes :
                                         <br><br><li class="tabulation"> capacité à comprendre les besoins d'un client,  </li>
                                         <br><li class="tabulation"> compétences rédactionnelles pour élaborer un questionnaire et rédiger les livrables,  </li>
                                         <br><li class="tabulation"> compétences d'interview pour poser les bonnes questions au client,  </li>
                                         <br><li class="tabulation"> compétences d’analyse de sites concurrentiels,  </li>
                                         <br><li class="tabulation"> compétences d’analyse de données pour réaliser les persona et la hiérarchisation de l'information du site,  </li>
                                         <br><li class="tabulation"> compétences en présentation pour la présentation orale. </li>
-                                </p>
+                                </div>
                             </div>
                             <div class="image-container wow zoomIn">
                                 <div class="img-place img-right" data-src="../../assets/img/Projetcs/Project2/Zoning.png" data-fancybox>
-                                    <img class="img-project" src="../../assets/img/Projetcs/Project2/Zoning.png" alt="">
-                                    <p style="text-align: center;">Image représentant le zooning du site internet</p>
+                                    <img class="img-project" src="../../assets/img/Projetcs/Project2/Zoning.png" alt="Maquette de zoning de la page d'accueil">
+                                    <p style="text-align: center;" data-i18n="p2.img3">Image représentant le zoning du site internet</p>
                                 </div>
                             </div>
                         </div>
                     </div>
                 </div>
-                <p class="conclusion">
+                <p class="conclusion" data-i18n-html="p2.conclusion">
                     Pour conclure, je pense que dans la globalité j’ai su répondre au besoin client. Cependant, il reste encore des éléments à corriger et améliorer dans ce travail. En effet, tout au long des différentes étapes de ce projet, nous avons été amenés à réfléchir sur nos choix et décisions en se questionnant sur leur pertinence et leur adéquation avec les attentes du client.
                     <br><br> Grâce à la rédaction du questionnaire, l'interview avec le client, la présentation des persona et l'analyse des sites concurrentiels nous avons pu mieux comprendre les besoins et attentes du client, et par conséquent faire des choix plus éclairés et proposer une solution plus pertinente et adaptée.
                     <br><br> En somme, ce projet a été essentiel pour prendre du recul, se remettre en question, adapter notre stratégie et proposer des solutions adaptées aux besoins du client. Elle nous a permis d'apprendre de nos erreurs et d'améliorer la pertinence de notre analyse d’un besoin client, mais également de connaitre certaines bonnes pratiques et erreurs à faire ou ne pas faire en entretiens avec son client. 
@@ -141,47 +145,47 @@
             </div>
         </div>
         <div class="button-container">
-            <a href="../../assets/projectsToDownload/Projet_refonte_de_site.zip" class="btn btn-theme-outline" download>
-                Télécharger le projet
+            <a href="../../assets/projectsToDownload/Projet_refonte_de_site.zip" class="btn btn-theme-outline" download data-i18n-html="proj.downloadZip">
+                <i class="fas fa-download"></i> Télécharger le projet (.zip)
             </a>
         </div>
 
         <!-- Footer -->
         <div class="vg-footer vg-footer-project-page">
-            <h2 class="text-center">Portfolio MALOSSE Romain</h2>
+            <h2 class="text-center" data-i18n="footer.portfolioTitle">Portfolio MALOSSE Romain</h2>
             <div class="container">
                 <div class="row">
                     <div class="col-lg-4 py-3 responsive">
                         <div class="footer-info">
-                            <p>Où me trouver</p>
+                            <p data-i18n="footer.where">Où me trouver</p>
                                 <hr class="divider">
-                            <p class="fs-large fg-white" style="text-align: left;"> Le-Puy-en-Velay, 43000 Aiguilhe France</p>
+                            <p class="fs-large fg-white" style="text-align: left;">Le Puy-en-Velay / Clermont-Ferrand, France</p>
                         </div>
                     </div>
                     <div class="col-md-6 col-lg-3 py-3" style="display: flex; justify-content: center;">
                     <div class="float-lg-right">
-                        <p>Me suivre</p>
+                        <p data-i18n="footer.follow">Me suivre</p>
                         <hr class="divider">
                         <ul class="list-unstyled">
-                        <li><a href="https://www.linkedin.com/in/romain-malosse/" target="_blank">LinkedIn</a></li>
-                        <li><a href="https://github.com/malosseRomain" target="_blank">Github</a></li>
+                        <li><a href="https://www.linkedin.com/in/romain-malosse/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+                        <li><a href="https://github.com/malosseRomain" target="_blank" rel="noopener noreferrer">GitHub</a></li>
                         </ul>
                     </div>
                     </div>
                     <div class="col-md-6 col-lg-3 py-3">
                     <div class="float-lg-right">
-                        <p>Me contacter</p>
+                        <p data-i18n="footer.contact">Me contacter</p>
                         <hr class="divider">
                         <ul class="list-unstyled">
-                        <li>romain.malosse43@icloud.com</li>
-                        <li>+603264848</li>
+                        <li><a href="mailto:romain.malosse43@icloud.com">romain.malosse43@icloud.com</a></li>
+                        <li>+33 6 03 26 48 48</li>
                             </ul>
                     </div>
                     </div>
                 </div>
                 <div class="row justify-content-center mt-3">
                     <div class="col-12">
-                        <p class="text-center mb-0 mt-4">Copyright &copy;2024. Tout droits réservés.
+                        <p class="text-center mb-0 mt-4" data-i18n="footer.copyright2026">Copyright &copy;2026 Romain Malosse. Tous droits réservés.</p>
                     </div>
                 </div>
             </div>
@@ -189,8 +193,6 @@
 
         
         <script src="../../assets/js/switchProjectPage.js"></script>
-        
-        <script src="../../assets/js/animationTitleLetterProjectPage.js"></script>
 
         <script src="../../assets/js/jquery-3.5.1.min.js"></script>
         
@@ -209,6 +211,7 @@
         <script src="../../assets/js/topbar-virtual.js"></script>
         
         <script src="../../assets/js/getAndSetImgHeight.js"></script>
+        <script src="../../assets/js/i18n.js"></script>
     </body>
 </html>
 

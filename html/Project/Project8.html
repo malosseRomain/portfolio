@@ -1,13 +1,13 @@
 
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
     <head>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         
         <meta http-equiv="X-UA-Compatible" content="ie=edge">
             
-        <title>Projet encyclopédie Harry POTTER</title>
+        <title data-i18n="title.p8">Projet encyclopédie Harry POTTER</title>
         
         <link rel="shortcut icon" href="../../assets/favicon.ico" type="image/x-icon">
 
@@ -38,27 +38,31 @@
         <div class="vg-page page-home page-project" id="home" style="background-image: url(../../assets/img/bg_image_1.jpg); background-size: cover; background-repeat: no-repeat; background-position: center center;">        <!-- Navbar -->
             <div class="navbar navbar-expand-lg navbar-dark sticky" >
             <div class="container">
-                <a href="" class="navbar-brand width">Encyclopédie Harry POTTER</a>
+                <a href="../../index.html" class="navbar-brand width" data-i18n="p8.brand">Encyclopédie Harry Potter</a>
                 <button class="navbar-toggler" data-toggle="collapse" data-target="#main-navbar" aria-expanded="true">
                 <span class="ti-menu"></span>
                 </button>
                 <div class="collapse navbar-collapse" id="main-navbar">
                 <ul class="navbar-nav center">
                     <li class="nav-item">
-                        <a class="nav-link nav-color" id="prevProject"><i class="fas fa-arrow-left"></i> précédent</a>
+                        <a class="nav-link nav-color" id="prevProject" data-i18n-html="proj.prev"><i class="fas fa-arrow-left"></i> précédent</a>
                     </li>
                     <li class="nav-item">
-                        <a class="nav-link nav-color-home" id="backToHome">projet</a>
+                        <a class="nav-link nav-color-home" id="backToHome" href="../../index.html#projets" data-i18n="proj.center">projets</a>
                     </li>
                     <li class="nav-item">
-                        <a class="nav-link nav-color" id="nextProject">suivant <i class="fas fa-arrow-right"></i></a>
+                        <a class="nav-link nav-color" id="nextProject" data-i18n-html="proj.next">suivant <i class="fas fa-arrow-right"></i></a>
                     </li>
 
                 </ul>
+                <div class="lang-switch" role="group" aria-label="Language switcher">
+                    <button type="button" class="lang-btn active" data-lang="fr" title="Français">FR</button>
+                    <button type="button" class="lang-btn" data-lang="en" title="English">EN</button>
+                </div>
                 <button class="btn btn-fab btn-theme no-shadow">RM</button>
-                <a href="../../index.html" class="nav-link nav-color close-icon">
+                <a href="../../index.html#projets" class="nav-link nav-color close-icon">
                     <i class="fas fa-times fa-2x"></i>
-                    <span class="tooltip-text">Fermer les détails du projet</span>
+                    <span class="tooltip-text" data-i18n="proj.closeTooltip">Fermer les détails du projet</span>
                 </a>
                 </div>
             </div>
@@ -66,32 +70,32 @@
 
         <!-- Main content section -->
         <div class="main-content">
-            <h1 class="wow fadeInDown">Conception d'une Encyclopédie Virtuelle sur l'Univers de Harry Potter</h1>
+            <h1 class="wow fadeInDown" data-i18n="p8.h1">Conception d'une Encyclopédie Virtuelle sur l'Univers de Harry Potter</h1>
             <div class="container">
                 <div class="grid-container">
                     <div class="line-container">
                         <div class="text-container left wow fadeInLeft">
-                            <p>
+                            <p data-i18n-html="p8.block1">
                                 Dans le cadre de ma formation à l'IUT du Puy-en-Velay, j'ai participé à un projet de développement d'un site web utilisant Vue.js et Vite.js.
                                 <br><br>L'objectif était de créer une encyclopédie virtuelle répertoriant toutes les données sur l'univers de Harry Potter, en se basant sur une API externe fournissant des informations complètes sur les films, les personnages, les livres et les potions de cette univers.
                             </p>
                         </div>
                         <div class="image-container wow zoomIn">
                             <div class="img-place img-right" data-src="../../assets/img/Projetcs/Project8/Img1.jpg" data-fancybox>
-                                <img class="img-project" src="../../assets/img/Projetcs/Project8/Img1.jpg" alt="">
-                                <p style="text-align: center;">Image représentant l'acceuil du site web</p>
+                                <img class="img-project" src="../../assets/img/Projetcs/Project8/Img1.jpg" alt="Page d'accueil de l'Encyclopédie Harry Potter en Vue.js">
+                                <p style="text-align: center;" data-i18n="p8.img1">Image représentant l’accueil du site web</p>
                             </div>
                         </div>
                     </div>
                     <div class="line-container" id="line-container-reverse">
                         <div class="image-container wow zoomIn">
                             <div class="img-place img-left" data-src="../../assets/img/Projetcs/Project8/Img2.jpg" data-fancybox>
-                                <img class="img-project" src="../../assets/img/Projetcs/Project8/Img2.jpg" alt="">
-                                <p style="text-align: center;">Image représentant l'utilisation de la barre de recherche</p>
+                                <img class="img-project" src="../../assets/img/Projetcs/Project8/Img2.jpg" alt="Recherche dynamique dans l'Encyclopédie Harry Potter">
+                                <p style="text-align: center;" data-i18n="p8.img2">Image représentant l’utilisation de la barre de recherche</p>
                             </div>
                         </div>
                         <div class="text-container right wow fadeInRight">
-                            <p>
+                            <p data-i18n-html="p8.block2">
                                 Le projet s'est déroulé sur plusieurs mois et a comporté plusieurs phases de développement.
                                 <br>Tout d'abord, j'ai configuré l'environnement de développement en utilisant Vite.js pour un démarrage rapide et une gestion efficace des modules.
                                 <br>Ensuite, j'ai intégré Vue.js pour créer une interface utilisateur réactive et dynamique.
@@ -103,7 +107,7 @@
                     </div>
                     <div class="line-container">
                         <div class="text-container left wow fadeInLeft">
-                            <p>
+                            <p data-i18n-html="p8.block3">
                                 Ce projet m'a permis de renforcer mes compétences en développement web, notamment en découvrant Vue.js et Vite.js mais aussi en m'améliorant en back-end et front-end avec le css par exemple.
                                 <br><br>J'ai appris à configurer un projet avec Vite.js et à tirer parti de ses avantages en termes de vitesse et d'efficacité.
                                 <br><br>De plus, j'ai acquis de l'expérience en intégration d'API, en gestion de la pagination et de barre de recherche. Mais surtout en création d'interfaces utilisateur responsives pour garantir une expérience utilisateur optimale sur différents appareils.
@@ -111,14 +115,14 @@
                         </div>
                         <div class="image-container wow zoomIn">
                             <div class="img-place img-right" data-src="../../assets/img/Projetcs/Project8/Img3.jpg" data-fancybox>
-                                <img class="img-project" src="../../assets/img/Projetcs/Project8/Img3.jpg" alt="">
-                                <p style="text-align: center;">Image représentant l'affichage du système de pagination</p>
+                                <img class="img-project" src="../../assets/img/Projetcs/Project8/Img3.jpg" alt="Système de pagination de l'Encyclopédie Harry Potter">
+                                <p style="text-align: center;" data-i18n="p8.img3">Image représentant l’affichage du système de pagination</p>
                             </div>
                         </div>
                     </div>
                 </div>
 
-                <p class="conclusion">
+                <p class="conclusion" data-i18n-html="p8.conclusion">
                     Ce projet de développement d'une encyclopédie virtuelle sur l'univers de Harry Potter a été une expérience enrichissante et formatrice.
                     <br>Il m'a permis de consolider mes connaissances en développement web moderne et de développer de nouvelles compétences techniques.
                     <br>J'ai appris à concevoir une interface utilisateur intuitive et réactive, à intégrer et manipuler des données provenant d'une API externe, et à mettre en place des fonctionnalités essentielles telles que la pagination et la recherche.
@@ -128,47 +132,47 @@
             </div>
         </div>
         <div class="button-container">
-            <a href=https://github.com/malosseRomain/Encyclopedie-HarryPotter class="btn btn-theme-outline" target="_blank">
-                Télécharger le projet
+            <a href="https://github.com/malosseRomain/Encyclopedie-HarryPotter" class="btn btn-theme-outline" target="_blank" rel="noopener noreferrer" data-i18n-html="proj.viewGithub">
+                <i class="fab fa-github"></i> Voir sur GitHub
             </a>
         </div>
 
         <!-- Footer -->
         <div class="vg-footer vg-footer-project-page">
-            <h2 class="text-center">Portfolio MALOSSE Romain</h2>
+            <h2 class="text-center" data-i18n="footer.portfolioTitle">Portfolio MALOSSE Romain</h2>
             <div class="container">
                 <div class="row">
                     <div class="col-lg-4 py-3 responsive">
                         <div class="footer-info">
-                            <p>Où me trouver</p>
+                            <p data-i18n="footer.where">Où me trouver</p>
                                 <hr class="divider">
-                            <p class="fs-large fg-white" style="text-align: left;"> Le-Puy-en-Velay, 43000 Aiguilhe France</p>
+                            <p class="fs-large fg-white" style="text-align: left;">Le Puy-en-Velay / Clermont-Ferrand, France</p>
                         </div>
                     </div>
                     <div class="col-md-6 col-lg-3 py-3" style="display: flex; justify-content: center;">
                     <div class="float-lg-right">
-                        <p>Me suivre</p>
+                        <p data-i18n="footer.follow">Me suivre</p>
                         <hr class="divider">
                         <ul class="list-unstyled">
-                        <li><a href="https://www.linkedin.com/in/romain-malosse/" target="_blank">LinkedIn</a></li>
-                        <li><a href="https://github.com/malosseRomain" target="_blank">Github</a></li>
+                        <li><a href="https://www.linkedin.com/in/romain-malosse/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+                        <li><a href="https://github.com/malosseRomain" target="_blank" rel="noopener noreferrer">GitHub</a></li>
                         </ul>
                     </div>
                     </div>
                     <div class="col-md-6 col-lg-3 py-3">
                     <div class="float-lg-right">
-                        <p>Me contacter</p>
+                        <p data-i18n="footer.contact">Me contacter</p>
                         <hr class="divider">
                         <ul class="list-unstyled">
-                        <li>romain.malosse43@icloud.com</li>
-                        <li>+603264848</li>
+                        <li><a href="mailto:romain.malosse43@icloud.com">romain.malosse43@icloud.com</a></li>
+                        <li>+33 6 03 26 48 48</li>
                             </ul>
                     </div>
                     </div>
                 </div>
                 <div class="row justify-content-center mt-3">
                     <div class="col-12">
-                        <p class="text-center mb-0 mt-4">Copyright &copy;2024. Tout droits réservés.
+                        <p class="text-center mb-0 mt-4" data-i18n="footer.copyright2026">Copyright &copy;2026 Romain Malosse. Tous droits réservés.</p>
                     </div>
                 </div>
             </div>
@@ -176,8 +180,6 @@
                 
 
         <script src="../../assets/js/switchProjectPage.js"></script>
-
-        <script src="../../assets/js/animationTitleLetterProjectPage.js"></script>
 
         <script src="../../assets/js/jquery-3.5.1.min.js"></script>
         
@@ -196,6 +198,7 @@
         <script src="../../assets/js/topbar-virtual.js"></script>
 
         <script src="../../assets/js/getAndSetImgHeight.js"></script>
+        <script src="../../assets/js/i18n.js"></script>
 
     </body>
 

@@ -1,13 +1,13 @@
 
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
     <head>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         
         <meta http-equiv="X-UA-Compatible" content="ie=edge">
             
-        <title>Plan du site</title>
+        <title data-i18n="title.legal">Mentions légales</title>
         
         <link rel="shortcut icon" href="../assets/favicon.ico" type="image/x-icon">
 
@@ -34,97 +34,93 @@
             <!-- Navbar -->
             <div class="navbar navbar-expand-lg navbar-dark" style="background-color: #171925;" >
             <div class="container">
-                <a href="" class="navbar-brand">Ascii Art</a>
+                <a href="../index.html" class="navbar-brand" data-i18n="annex.brand.legal">Mentions légales</a>
                 <button class="navbar-toggler" data-toggle="collapse" data-target="#main-navbar" aria-expanded="true">
                 <span class="ti-menu"></span>
                 </button>
                 <div class="collapse navbar-collapse" id="main-navbar">
-                <ul class="navbar-nav ml-auto">
-                    <li class="nav-item">
-                        <a href="../index.html" class="nav-link nav-color close-icon">
-                            <i class="fas fa-times fa-2x"></i>
-                            <span class="tooltip-text">Revenir à l'acceuil</span>
-                        </a>
-                    </li>
-                </ul>
-                <ul class="nav ml-auto">
-                    <li class="nav-item">
-                        <button class="btn btn-fab btn-theme no-shadow">RM</button>
-                    </li>
-                </ul>
+                <div class="lang-switch ml-auto" role="group" aria-label="Language switcher">
+                    <button type="button" class="lang-btn active" data-lang="fr" title="Français">FR</button>
+                    <button type="button" class="lang-btn" data-lang="en" title="English">EN</button>
+                </div>
+                <button class="btn btn-fab btn-theme no-shadow">RM</button>
+                <a href="../index.html" class="nav-link nav-color close-icon">
+                    <i class="fas fa-times fa-2x"></i>
+                    <span class="tooltip-text" data-i18n="annex.backHome">Revenir à l’accueil</span>
+                </a>
                 </div>
             </div>
         </div> <!-- End Navbar -->
 
         <!-- Legal Notice Section -->
         <div class="main-content">
-          <h1>Mentions Légales</h1>
-          <p><strong>Propriétaire du site :</strong></p>
-          <p>Nom : Romain Malosse<br>
-          Adresse : Le-Puy-en-Velay, 43000 Aiguilhe France<br>
+          <h1 data-i18n="legal.h1">Mentions Légales</h1>
+          <p data-i18n-html="legal.ownerTitle"><strong>Propriétaire du site :</strong></p>
+          <p data-i18n-html="legal.ownerBody">Nom : Romain Malosse<br>
+          Adresse : Le Puy-en-Velay / Clermont-Ferrand, France<br>
           Email : romain.malosse43@icloud.com<br>
-          Téléphone : +603264848</p>
+          Téléphone : +33 6 03 26 48 48</p>
 
-          <p><strong>Hébergement :</strong></p>
-          <p>Nom de l'hébergeur : Github<br>
+          <p data-i18n-html="legal.hostTitle"><strong>Hébergement :</strong></p>
+          <p data-i18n-html="legal.hostBody">Nom de l’hébergeur : GitHub Pages (GitHub, Inc.)<br>
           Adresse : 88 Colin P. Kelly Jr St, San Francisco, CA 94107, États-Unis<br>
-          Contact/Support : <a href="https://support.github.com" target="_blank">https://support.github.com</a></p>
+          Contact / Support : <a href="https://support.github.com" target="_blank" rel="noopener noreferrer">https://support.github.com</a></p>
 
-          <p><strong>Développement :</strong></p>
-          <p>Nom : Romain Malosse<br>
-          Adresse : Le-Puy-en-Velay, 43000 Aiguilhe France<br>
+          <p data-i18n-html="legal.devTitle"><strong>Développement :</strong></p>
+          <p data-i18n-html="legal.devBody">Nom : Romain Malosse<br>
+          Adresse : Le Puy-en-Velay / Clermont-Ferrand, France<br>
           Email : romain.malosse43@icloud.com<br>
-          Téléphone : +603264848</p>        
+          Téléphone : +33 6 03 26 48 48</p>        
 
-          <p><strong>Conditions d'utilisation :</strong></p>
-          <p>L'utilisation de ce site est soumise aux lois et règlements en vigueur. En accédant à ce site, vous acceptez les présentes conditions d'utilisation.</p>
+          <p data-i18n-html="legal.termsTitle"><strong>Conditions d’utilisation :</strong></p>
+          <p data-i18n="legal.termsBody">L’utilisation de ce site est soumise aux lois et règlements en vigueur. En accédant à ce site, vous acceptez les présentes conditions d’utilisation.</p>
 
-          <p><strong>Protection des données personnelles :</strong></p>
-          <p>Les informations recueillies sur ce site me sont uniquement destinées afin de vous répondre et ne seront pas partagées avec des tiers sans votre consentement. Elles sont conformément soumises à la loi "Informatique et Libertés" du 6 janvier 1978 modifiée, et au Règlement Général sur la Protection des Données (RGPD) du 27 avril 2016. Vous disposez d'un droit d'accès, de rectification et de suppression des données vous concernant en me contactant à l'adresse suivante : romain.malosse43@icloud.com.</p>
+          <p data-i18n-html="legal.gdprTitle"><strong>Protection des données personnelles :</strong></p>
+          <p data-i18n="legal.gdprBody">Les informations recueillies sur ce site me sont uniquement destinées afin de vous répondre et ne seront pas partagées avec des tiers sans votre consentement. Elles sont soumises à la loi « Informatique et Libertés » du 6 janvier 1978 modifiée et au Règlement Général sur la Protection des Données (RGPD) du 27 avril 2016. Vous disposez d’un droit d’accès, de rectification et de suppression des données vous concernant en me contactant à l’adresse suivante : romain.malosse43@icloud.com.</p>
 
-          <p><strong>Propriété intellectuelle :</strong></p>
-          <p>Tous les contenus présents sur ce site (textes, images, logos, etc.) sont protégés par le droit d'auteur. Toute reproduction, distribution, modification ou utilisation de ces contenus sans autorisation préalable est interdite.</p>
+          <p data-i18n-html="legal.ipTitle"><strong>Propriété intellectuelle :</strong></p>
+          <p data-i18n="legal.ipBody">Tous les contenus présents sur ce site (textes, images, captures, logos, code source) sont protégés par le droit d’auteur. Toute reproduction, distribution, modification ou utilisation de ces contenus sans autorisation préalable est interdite.</p>
 
-          <p><strong>Responsabilité :</strong></p>
-          <p>Je ne saurait être tenu responsable des dommages directs ou indirects résultant de l'utilisation de ce site ou de l'impossibilité d'y accéder.</p>
+          <p data-i18n-html="legal.liabilityTitle"><strong>Responsabilité :</strong></p>
+          <p data-i18n="legal.liabilityBody">Je ne saurais être tenu responsable des dommages directs ou indirects résultant de l’utilisation de ce site ou de l’impossibilité d’y accéder.</p>
         </div>
 
         <!-- Footer -->
         <div class="vg-footer vg-footer-project-page">
-            <h2 class="text-center">Portfolio MALOSSE Romain</h2>
+            <h2 class="text-center" data-i18n="footer.portfolioTitle">Portfolio MALOSSE Romain</h2>
             <div class="container">
                 <div class="row">
                     <div class="col-lg-4 py-3 responsive">
                         <div class="footer-info">
-                            <p>Où me trouver</p>
+                            <p data-i18n="footer.where">Où me trouver</p>
                                 <hr class="divider">
-                            <p class="fs-large fg-white" style="text-align: left;"> Le-Puy-en-Velay, 43000 Aiguilhe France</p>
+                            <p class="fs-large fg-white" style="text-align: left;">Le Puy-en-Velay / Clermont-Ferrand, France</p>
                         </div>
                     </div>
                     <div class="col-md-6 col-lg-3 py-3" style="display: flex; justify-content: center;">
                     <div class="float-lg-right">
-                        <p>Me suivre</p>
+                        <p data-i18n="footer.follow">Me suivre</p>
                         <hr class="divider">
                         <ul class="list-unstyled">
-                        <li><a href="https://www.linkedin.com/in/romain-malosse/" target="_blank">LinkedIn</a></li>
-                        <li><a href="https://github.com/malosseRomain" target="_blank">Github</a></li>
+                        <li><a href="https://www.linkedin.com/in/romain-malosse/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+                        <li><a href="https://github.com/malosseRomain" target="_blank" rel="noopener noreferrer">GitHub</a></li>
                         </ul>
                     </div>
                     </div>
                     <div class="col-md-6 col-lg-3 py-3">
                     <div class="float-lg-right">
-                        <p>Me contacter</p>
+                        <p data-i18n="footer.contact">Me contacter</p>
                         <hr class="divider">
                         <ul class="list-unstyled">
-                        <li>romain.malosse43@icloud.com</li>
-                        <li>+603264848</li>
+                        <li><a href="mailto:romain.malosse43@icloud.com">romain.malosse43@icloud.com</a></li>
+                        <li>+33 6 03 26 48 48</li>
                             </ul>
                     </div>
                     </div>
                 </div>
                 <div class="row justify-content-center mt-3">
                     <div class="col-12">
-                        <p class="text-center mb-0 mt-4">Copyright &copy;2024. Tout droits réservés.
+                        <p class="text-center mb-0 mt-4" data-i18n="footer.copyright2026">Copyright &copy;2026 Romain Malosse. Tous droits réservés.</p>
                     </div>
                 </div>
             </div>
@@ -147,6 +143,7 @@
         <script src="../assets/js/topbar-virtual.js"></script>
  
         <script src="../assets/js/getAndSetImgHeight.js"></script>
+        <script src="../assets/js/i18n.js"></script>
 
     </body>
 

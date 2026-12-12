@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="fr">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta http-equiv="X-UA-Compatible" content="ie=edge">
+        <meta name="description" content="Architecture Big Data & Bases NoSQL (MongoDB, Redis, ElasticSearch 8, Kibana, k6, InfluxDB, Grafana, Docker Compose) sur 50 000 documents par Romain Malosse.">
+
+        <title data-i18n="title.p10">Projet Big Data &amp; NoSQL – MongoDB, Redis, ElasticSearch &amp; k6</title>
+
+        <link rel="shortcut icon" href="../../assets/favicon.ico" type="image/x-icon">
+        <link rel="stylesheet" type="text/css" href="../../assets/css/bootstrap.css">
+        <link rel="stylesheet" type="text/css" href="../../assets/css/virtual.css">
+        <link rel="stylesheet" type="text/css" href="../../assets/css/topbar.virtual.css">
+        <link rel="stylesheet" type="text/css" href="../../assets/css/themify-icons.css">
+        <link rel="stylesheet" type="text/css" href="../../assets/vendor/fancybox/css/jquery.fancybox.min.css">
+        <link rel="stylesheet" type="text/css" href="../../assets/vendor/animate/animate.css">
+        <link rel="stylesheet" type="text/css" href="../../assets/css/ProjectsPageStyle.css">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    </head>
+
+    <body class="theme-red">
+
+        <!-- Back to top button -->
+        <div class="btn-back_to_top">
+            <span class="ti-arrow-up"></span>
+        </div>
+
+        <div class="vg-page page-home page-project" id="home" style="background-image: url(../../assets/img/bg_image_1.jpg); background-size: cover; background-repeat: no-repeat; background-position: center center;">
+            <!-- Navbar -->
+            <div class="navbar navbar-expand-lg navbar-dark sticky">
+                <div class="container">
+                    <a href="../../index.html" class="navbar-brand width" data-i18n="p10.brand">Big Data &amp; NoSQL</a>
+                    <button class="navbar-toggler" data-toggle="collapse" data-target="#main-navbar" aria-expanded="true">
+                        <span class="ti-menu"></span>
+                    </button>
+                    <div class="collapse navbar-collapse" id="main-navbar">
+                        <ul class="navbar-nav center">
+                            <li class="nav-item">
+                                <a class="nav-link nav-color" id="prevProject" data-i18n-html="proj.prev"><i class="fas fa-arrow-left"></i> précédent</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link nav-color-home" id="backToHome" href="../../index.html#projets" data-i18n="proj.center">projets</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link nav-color" id="nextProject" data-i18n-html="proj.next">suivant <i class="fas fa-arrow-right"></i></a>
+                            </li>
+                        </ul>
+                        <div class="lang-switch" role="group" aria-label="Language switcher">
+                            <button type="button" class="lang-btn active" data-lang="fr" title="Français">FR</button>
+                            <button type="button" class="lang-btn" data-lang="en" title="English">EN</button>
+                        </div>
+                        <button class="btn btn-fab btn-theme no-shadow">RM</button>
+                        <a href="../../index.html#projets" class="nav-link nav-color close-icon">
+                            <i class="fas fa-times fa-2x"></i>
+                            <span class="tooltip-text" data-i18n="proj.closeTooltip">Fermer les détails du projet</span>
+                        </a>
+                    </div>
+                </div>
+            </div> <!-- End Navbar -->
+
+            <!-- Main content section -->
+            <div class="main-content">
+                <h1 class="wow fadeInDown" data-i18n="p10.h1">Architecture Big Data &amp; Persistance Polyglotte NoSQL : MongoDB, Redis, ElasticSearch 8 &amp; Benchmarking k6</h1>
+                <div class="container">
+                    <div class="grid-container">
+                        <div class="line-container">
+                            <div class="text-container left wow fadeInLeft">
+                                <div data-i18n-html="p10.block1" style="text-align: justify;">
+                                    Réalisé en 2<sup>e</sup> année de cycle ingénieur à l’<b>ISIMA</b>, ce projet met en œuvre une architecture <b>NoSQL polyglotte de 11 conteneurs orchestrés sous Docker Compose</b> pour exploiter, accélérer et indexer un catalogue Open Data de <b>50 017 manuscrits patrimoniaux</b> :
+                                    <ul class="project-list">
+                                        <li><b>MongoDB (Stockage primaire orienté documents) :</b> Gestion BSON complète (CRUD), normalisation des <code>ObjectId</code> et pagination serveur (100 documents/page), réduisant la charge réseau de <b>99 %</b> (74 Ko contre 12,3 Mo de HTML brut).</li>
+                                        <li><b>Redis 7 (Cache en mémoire vive à deux niveaux) :</b> Court-circuit HTML brut (<code>tp:html:v{version}:page:{p}</code>) contournant MongoDB et Twig lors d’un <i>Cache Hit</i>, doublé d’une <b>invalidation atomique en O(1)</b> par incrément de clé de version (<code>INCR tp:list:version</code>) éliminant tout phénomène de <i>Cache Thrashing</i>.</li>
+                                        <li><b>Observabilité &amp; Tests de charge (k6, InfluxDB, Grafana) :</b> Sous une charge de <b>60 utilisateurs simultanés (VUs)</b>, l’ajout de Redis réduit la <b>latence médiane de -30,4 %</b> (637 ms vs 916 ms) et augmente le <b>débit de +21,3 %</b> avec <b>0 % d’erreur</b>.</li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="image-container wow zoomIn">
+                                <div class="img-place img-right" data-src="../../assets/img/Projetcs/Project10/Img1_Architecture_Benchmark.png" data-fancybox>
+                                    <img class="img-project" src="../../assets/img/Projetcs/Project10/Img1_Architecture_Benchmark.png" alt="Architecture Docker 11 conteneurs et résultats du benchmark k6 avec et sans cache Redis">
+                                    <p style="text-align: center;" data-i18n="p10.img1">Architecture Docker (11 services) et gains mesurés par k6 / Grafana sur 50 017 documents (60 VUs)</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="line-container" id="line-container-reverse">
+                            <div class="image-container wow zoomIn">
+                                <div class="img-place img-left" data-src="../../assets/img/Projetcs/Project10/Img2_ElasticSearch_Fuzziness.png" data-fancybox>
+                                    <img class="img-project" src="../../assets/img/Projetcs/Project10/Img2_ElasticSearch_Fuzziness.png" alt="Recherche tolérante aux fautes ElasticSearch dans l'application (Paskal retrouve Blaise Pascal)">
+                                    <p style="text-align: center;" data-i18n="p10.img2">Recherche plein texte tolérante aux fautes (« Paskal » remonte instantanément les 30 ouvrages de « Blaise Pascal »)</p>
+                                </div>
+                            </div>
+                            <div class="text-container right wow fadeInRight">
+                                <div data-i18n-html="p10.block2" style="text-align: justify;">
+                                    Pour offrir une recherche textuelle instantanée sur les 50 000 ouvrages sans solliciter MongoDB par des expressions régulières coûteuses, nous avons intégré <b>ElasticSearch 8</b> :
+                                    <ul class="project-list">
+                                        <li><b>Indexation massive par lots (Bulk API) :</b> Script CLI indexant l’intégralité de la collection MongoDB par paquets de 500 documents tout en conservant l’identifiant BSON <code>_id</code> partagé entre les deux moteurs.</li>
+                                        <li><b>Analyse linguistique française (Stemming) :</b> Configuration d’un analyseur <code>french</code> gérant nativement la racinisation (singuliers/pluriels), l’élision et les accents.</li>
+                                        <li><b>Pondération &amp; Fuzziness :</b> Requêtes DSL <code>multi_match</code> combinant priorité au titre (<code>titre^2</code>) et distance de Levenshtein automatique (<code>fuzziness: 'AUTO'</code>).</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="line-container">
+                            <div class="text-container left wow fadeInLeft">
+                                <p data-i18n-html="p10.block3">
+                                    Un enjeu central des architectures distribuées réside dans la <b>cohérence inter-bases</b> (théorème CAP et synchronisation applicative).
+                                    <br><br>Chaque opération d’écriture (création, modification ou suppression d’un manuscrit) orchestre en temps réel : la persistance primaire dans <b>MongoDB</b>, la répercussion immédiate dans l’index <b>ElasticSearch</b>, la purge ciblée de la fiche unitaire dans <b>Redis</b> et l’invalidation O(1) des listes paginées.
+                                    <br><br>L’écosystème d’administration complet — <b>Kibana Dev Tools</b> pour le profilage des requêtes DSL, <b>ElasticVue</b> pour la supervision des shards, <b>Redis Commander</b> pour l’inspection des TTL et <b>Grafana / InfluxDB</b> pour la télémétrie temps réel — garantit une observabilité totale de la stack.
+                                </p>
+                            </div>
+                            <div class="image-container wow zoomIn">
+                                <div class="img-place img-right" data-src="../../assets/img/Projetcs/Project10/Img3_Kibana_DSL.png" data-fancybox>
+                                    <img class="img-project" src="../../assets/img/Projetcs/Project10/Img3_Kibana_DSL.png" alt="Console Kibana Dev Tools exécutant une requête multi_match avec boost et fuzziness">
+                                    <p style="text-align: center;" data-i18n="p10.img3">Console Kibana Dev Tools : profilage d’une requête DSL multi_match exécutée en 11 ms</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <p class="conclusion" data-i18n-html="p10.conclusion">
+                        Au-delà de l’interface web volontairement minimaliste (PHP 8.3 / Twig), la valeur de ce projet réside dans <b>l’articulation complémentaire de briques Big Data, NoSQL et Observabilité</b> en environnement conteneurisé.
+                        <br>Il m’a permis de diagnostiquer et résoudre des problématiques concrètes d’ingénierie de production : élimination du <i>Cache Thrashing</i> sous charge, dimensionnement mémoire, invalidation en temps constant O(1), indexation <i>bulk</i> et validation par télémétrie <b>k6 / InfluxDB / Grafana</b>.
+                    </p>
+                </div>
+            </div>
+
+            <div class="button-container">
+                <a href="https://gitlab.isima.fr/romalosse/big-data" class="btn btn-theme-outline" target="_blank" rel="noopener noreferrer" data-i18n-html="proj.viewGitlab">
+                    <i class="fab fa-gitlab"></i> Voir sur GitLab
+                </a>
+            </div>
+
+            <!-- Footer -->
+            <div class="vg-footer vg-footer-project-page">
+                <h2 class="text-center" data-i18n="footer.portfolioTitle">Portfolio MALOSSE Romain</h2>
+                <div class="container">
+                    <div class="row">
+                        <div class="col-lg-4 py-3 responsive">
+                            <div class="footer-info">
+                                <p data-i18n="footer.where">Où me trouver</p>
+                                <hr class="divider">
+                                <p class="fs-large fg-white" style="text-align: left;">Le Puy-en-Velay / Clermont-Ferrand, France</p>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-3 py-3" style="display: flex; justify-content: center;">
+                            <div class="float-lg-right">
+                                <p data-i18n="footer.follow">Me suivre</p>
+                                <hr class="divider">
+                                <ul class="list-unstyled">
+                                    <li><a href="https://www.linkedin.com/in/romain-malosse/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+                                    <li><a href="https://github.com/malosseRomain" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-3 py-3">
+                            <div class="float-lg-right">
+                                <p data-i18n="footer.contact">Me contacter</p>
+                                <hr class="divider">
+                                <ul class="list-unstyled">
+                                    <li><a href="mailto:romain.malosse43@icloud.com">romain.malosse43@icloud.com</a></li>
+                                    <li>+33 6 03 26 48 48</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="row justify-content-center mt-3">
+                        <div class="col-12">
+                            <p class="text-center mb-0 mt-4" data-i18n="footer.copyright2026">Copyright &copy;2026 Romain Malosse. Tous droits réservés.</p>
+                        </div>
+                    </div>
+                </div>
+            </div> <!-- End footer -->
+        </div>
+
+        <script src="../../assets/js/switchProjectPage.js"></script>
+        <script src="../../assets/js/jquery-3.5.1.min.js"></script>
+        <script src="../../assets/js/bootstrap.bundle.min.js"></script>
+        <script src="../../assets/vendor/owl-carousel/owl.carousel.min.js"></script>
+        <script src="../../assets/vendor/isotope/isotope.pkgd.min.js"></script>
+        <script src="../../assets/vendor/nice-select/js/jquery.nice-select.min.js"></script>
+        <script src="../../assets/vendor/fancybox/js/jquery.fancybox.min.js"></script>
+        <script src="../../assets/vendor/wow/wow.min.js"></script>
+        <script src="../../assets/js/topbar-virtual.js"></script>
+        <script src="../../assets/js/getAndSetImgHeight.js"></script>
+        <script src="../../assets/js/i18n.js"></script>
+    </body>
+</html>

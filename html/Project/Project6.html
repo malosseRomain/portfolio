@@ -1,13 +1,13 @@
 
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
     <head>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         
         <meta http-equiv="X-UA-Compatible" content="ie=edge">
             
-        <title>Projet Platformer 2D</title>
+        <title data-i18n="title.p6">Projet Platformer 2D</title>
         
         <link rel="shortcut icon" href="../../assets/favicon.ico" type="image/x-icon">
 
@@ -38,27 +38,31 @@
         <div class="vg-page page-home page-project" id="home" style="background-image: url(../../assets/img/bg_image_1.jpg); background-size: cover; background-repeat: no-repeat; background-position: center center;">        <!-- Navbar -->
             <div class="navbar navbar-expand-lg navbar-dark sticky" >
             <div class="container">
-                <a href="" class="navbar-brand width">Platformer 2D</a>
+                <a href="../../index.html" class="navbar-brand width" data-i18n="p6.brand">Platformer 2D</a>
                 <button class="navbar-toggler" data-toggle="collapse" data-target="#main-navbar" aria-expanded="true">
                 <span class="ti-menu"></span>
                 </button>
                 <div class="collapse navbar-collapse" id="main-navbar">
                 <ul class="navbar-nav center">
                     <li class="nav-item">
-                        <a class="nav-link nav-color" id="prevProject"><i class="fas fa-arrow-left"></i> précédent</a>
+                        <a class="nav-link nav-color" id="prevProject" data-i18n-html="proj.prev"><i class="fas fa-arrow-left"></i> précédent</a>
                     </li>
                     <li class="nav-item">
-                        <a class="nav-link nav-color-home" id="backToHome">projet</a>
+                        <a class="nav-link nav-color-home" id="backToHome" href="../../index.html#projets" data-i18n="proj.center">projets</a>
                     </li>
                     <li class="nav-item">
-                        <a class="nav-link nav-color" id="nextProject">suivant <i class="fas fa-arrow-right"></i></a>
+                        <a class="nav-link nav-color" id="nextProject" data-i18n-html="proj.next">suivant <i class="fas fa-arrow-right"></i></a>
                     </li>
 
                 </ul>
+                <div class="lang-switch" role="group" aria-label="Language switcher">
+                    <button type="button" class="lang-btn active" data-lang="fr" title="Français">FR</button>
+                    <button type="button" class="lang-btn" data-lang="en" title="English">EN</button>
+                </div>
                 <button class="btn btn-fab btn-theme no-shadow">RM</button>
-                <a href="../../index.html" class="nav-link nav-color close-icon">
+                <a href="../../index.html#projets" class="nav-link nav-color close-icon">
                     <i class="fas fa-times fa-2x"></i>
-                    <span class="tooltip-text">Fermer les détails du projet</span>
+                    <span class="tooltip-text" data-i18n="proj.closeTooltip">Fermer les détails du projet</span>
                 </a>
                 </div>
             </div>
@@ -66,12 +70,12 @@
 
         <!-- Main content section -->
         <div class="main-content">
-            <h1 class="wow fadeInDown">Conception d'un Jeu de Plateforme en 2D sur Unity</h1>
+            <h1 class="wow fadeInDown" data-i18n="p6.h1">Conception d'un Jeu de Plateforme en 2D sur Unity</h1>
             <div class="container">
                 <div class="grid-container">
                     <div class="line-container">
                         <div class="text-container left wow fadeInLeft">
-                            <p>
+                            <p data-i18n-html="p6.block1">
                                 Durant mon parcours à l'IUT du Puy-en-Velay, j'ai pu crée un jeu de plateforme en 2D.
                                 <br><br>Ce projet a été une opportunité pour moi de découvrir le moteur de jeu Unity et d'approfondir mes compétences en programmation grâce à la découverte du langage C#.
                                 <br><br>L'objectif était de concevoir un jeu engageant et dynamique, tout en explorant les possibilités offertes par les outils de développement de jeux vidéo.
@@ -79,20 +83,20 @@
                         </div>
                         <div class="image-container wow zoomIn">
                             <div class="img-place img-right" data-src="../../assets/img/Projetcs/Project6/Img.jpg" data-fancybox>
-                                <img class="img-project" src="../../assets/img/Projetcs/Project6/Img.jpg" alt="">
-                                <p style="text-align: center;">Image représentant le choix du niveau en début de partie du jeu</p>
+                                <img class="img-project" src="../../assets/img/Projetcs/Project6/Img.jpg" alt="Menu de sélection des niveaux du Platformer 2D">
+                                <p style="text-align: center;" data-i18n="p6.img1">Image représentant le choix du niveau en début de partie du jeu</p>
                             </div>
                         </div>
                     </div>
                     <div class="line-container" id="line-container-reverse">                        
                         <div class="image-container wow zoomIn">
                             <div class="img-place img-left" data-src="../../assets/img/Projetcs/Project6/Img2.jpg" data-fancybox>
-                                <img class="img-project" src="../../assets/img/Projetcs/Project6/Img2.jpg" alt="">
-                                <p style="text-align: center;">Image représentant le jeu en pause durant un niveau</p>
+                                <img class="img-project" src="../../assets/img/Projetcs/Project6/Img2.jpg" alt="Menu pause pendant un niveau du Platformer 2D">
+                                <p style="text-align: center;" data-i18n="p6.img2">Image représentant le jeu en pause durant un niveau</p>
                             </div>
                         </div>
                         <div class="text-container right wow fadeInRight">
-                            <p>
+                            <p data-i18n-html="p6.block2">
                                 Durant la période de mars 2023 à juin 2023, j'ai progressé à travers plusieurs étapes clés de développement.
                                 <br>J'ai d'abord pris le temps de me familiariser avec Unity et C#, en explorant les fonctionnalités de base du moteur de jeu et en apprenant les concepts fondamentaux de la programmation.
                                 <br>Ensuite, j'ai travaillé sur la conception du jeu de plateforme, en développant des mécaniques de jeu variées telles que des modes de combat avec des monstres et des boss, des items, une barre de vie, et des systèmes de niveaux et de sauvegarde.
@@ -102,7 +106,7 @@
                     </div>
                     <div class="line-container">
                         <div class="text-container left wow fadeInLeft">
-                            <p>
+                            <p data-i18n-html="p6.block3">
                                 Ce projet m'a permis de développer un large éventail de compétences en programmation et en conception de jeux vidéo.
                                 <br>J'ai approfondi ma maîtrise du langage C# en travaillant sur des aspects avancés tels que la gestion des mouvements du personnage, la détection de collisions et la mise en place de mécanismes de jeu complexes.
                                 <br>De plus, j'ai amélioré mes compétences en gestion de l'interface utilisateur et des animations, en créant des interfaces intuitives et des animations fluides pour enrichir l'expérience de jeu.
@@ -111,14 +115,14 @@
                         </div>
                         <div class="image-container wow zoomIn">
                             <div class="img-place img-right" data-src="../../assets/img/Projetcs/Project6/Img3.jpg" data-fancybox>
-                                <img class="img-project" src="../../assets/img/Projetcs/Project6/Img3.jpg" alt="">
-                                <p style="text-align: center;">Image représentant une intéraction avec un marchand de potions</p>
+                                <img class="img-project" src="../../assets/img/Projetcs/Project6/Img3.jpg" alt="Interaction avec le marchand de potions dans Platformer 2D">
+                                <p style="text-align: center;" data-i18n="p6.img3">Image représentant une interaction avec un marchand de potions</p>
                             </div>
                         </div>
                     </div>
                 </div>
 
-                <p class="conclusion">
+                <p class="conclusion" data-i18n-html="p6.conclusion">
                     Ce projet de création d'un jeu de plateforme en 2D a été une expérience enrichissante et formatrice pour moi.
                     <br>Il m'a permis de consolider mes connaissances en développement de jeux vidéo et de développer de nouvelles compétences techniques et m'a motivé à continuer à me développer en tant que développeur de jeux vidéo.
                     <br><br>Pour ce projet, j'ai respecté les consignes fournies qui demandaient un jeu en 2D. Cependant, il reste des points à améliorer, tels que les animations, le level design et l'ajout de nouveaux niveaux. De plus, certains bugs persistent au niveau de la récupération des items (potions), qui ne fonctionnent pas à chaque fois que l'on appuie sur la touche indiquée.
@@ -126,47 +130,47 @@
             </div>
         </div>
         <div class="button-container">
-            <a href=https://github.com/malosseRomain/plaformer_2D class="btn btn-theme-outline" target="_blank">
-                Télécharger le projet
+            <a href="https://github.com/malosseRomain/plaformer_2D" class="btn btn-theme-outline" target="_blank" rel="noopener noreferrer" data-i18n-html="proj.viewGithub">
+                <i class="fab fa-github"></i> Voir sur GitHub
             </a>
         </div>
 
         <!-- Footer -->
         <div class="vg-footer vg-footer-project-page">
-            <h2 class="text-center">Portfolio MALOSSE Romain</h2>
+            <h2 class="text-center" data-i18n="footer.portfolioTitle">Portfolio MALOSSE Romain</h2>
             <div class="container">
                 <div class="row">
                     <div class="col-lg-4 py-3 responsive">
                         <div class="footer-info">
-                            <p>Où me trouver</p>
+                            <p data-i18n="footer.where">Où me trouver</p>
                                 <hr class="divider">
-                            <p class="fs-large fg-white" style="text-align: left;"> Le-Puy-en-Velay, 43000 Aiguilhe France</p>
+                            <p class="fs-large fg-white" style="text-align: left;">Le Puy-en-Velay / Clermont-Ferrand, France</p>
                         </div>
                     </div>
                     <div class="col-md-6 col-lg-3 py-3" style="display: flex; justify-content: center;">
                     <div class="float-lg-right">
-                        <p>Me suivre</p>
+                        <p data-i18n="footer.follow">Me suivre</p>
                         <hr class="divider">
                         <ul class="list-unstyled">
-                        <li><a href="https://www.linkedin.com/in/romain-malosse/" target="_blank">LinkedIn</a></li>
-                        <li><a href="https://github.com/malosseRomain" target="_blank">Github</a></li>
+                        <li><a href="https://www.linkedin.com/in/romain-malosse/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+                        <li><a href="https://github.com/malosseRomain" target="_blank" rel="noopener noreferrer">GitHub</a></li>
                         </ul>
                     </div>
                     </div>
                     <div class="col-md-6 col-lg-3 py-3">
                     <div class="float-lg-right">
-                        <p>Me contacter</p>
+                        <p data-i18n="footer.contact">Me contacter</p>
                         <hr class="divider">
                         <ul class="list-unstyled">
-                        <li>romain.malosse43@icloud.com</li>
-                        <li>+603264848</li>
+                        <li><a href="mailto:romain.malosse43@icloud.com">romain.malosse43@icloud.com</a></li>
+                        <li>+33 6 03 26 48 48</li>
                             </ul>
                     </div>
                     </div>
                 </div>
                 <div class="row justify-content-center mt-3">
                     <div class="col-12">
-                        <p class="text-center mb-0 mt-4">Copyright &copy;2024. Tout droits réservés.
+                        <p class="text-center mb-0 mt-4" data-i18n="footer.copyright2026">Copyright &copy;2026 Romain Malosse. Tous droits réservés.</p>
                     </div>
                 </div>
             </div>
@@ -174,8 +178,6 @@
 
         
         <script src="../../assets/js/switchProjectPage.js"></script>
-
-        <script src="../../assets/js/animationTitleLetterProjectPage.js"></script>
 
         <script src="../../assets/js/jquery-3.5.1.min.js"></script>
         
@@ -194,6 +196,7 @@
         <script src="../../assets/js/topbar-virtual.js"></script>
 
         <script src="../../assets/js/getAndSetImgHeight.js"></script>
+        <script src="../../assets/js/i18n.js"></script>
 
     </body>
 

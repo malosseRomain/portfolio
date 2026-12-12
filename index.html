@@ -1,50 +1,47 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  
   <meta http-equiv="X-UA-Compatible" content="ie=edge">
-    
-  <title>Portfolio Romain MALOSSE</title>
+  <meta name="description" content="Portfolio de Romain Malosse – Élève-Ingénieur Logiciel à l'ISIMA (Clermont Auvergne INP) & Data/Automation Analyst en alternance. C++, Python, Angular, React, MongoDB, Redis, ElasticSearch, Databricks, Docker. En recherche de stage SWE / SRE Été 2027.">
+  <meta name="author" content="Romain Malosse">
+
+  <!-- OpenGraph / LinkedIn Preview -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Romain Malosse – Software Engineer Portfolio">
+  <meta property="og:description" content="Élève-Ingénieur Informatique (ISIMA) | C++, DSP, Full-Stack Web, Data Engineering (Databricks/PySpark) & Green IT. Seeking Summer 2027 SWE / SRE Internship.">
+  <meta property="og:url" content="https://malosseromain.github.io/portfolio/">
+  <meta property="og:image" content="https://malosseromain.github.io/portfolio/assets/img/Main_Page/ZzaZzam.png">
+
+  <title data-i18n="title.index">Portfolio Romain MALOSSE – Élève-Ingénieur Logiciel</title>
 
   <link rel="shortcut icon" href="assets/favicon.ico" type="image/x-icon">
-  
   <link rel="stylesheet" type="text/css" href="assets/css/themify-icons.css">
-  
   <link rel="stylesheet" type="text/css" href="assets/css/bootstrap.css">
-
   <link rel="stylesheet" type="text/css" href="assets/vendor/animate/animate.css">
-  
   <link rel="stylesheet" type="text/css" href="assets/vendor/owl-carousel/owl.carousel.css">
-  
-  <link rel="stylesheet" type="text/css" href="assets/vendor/perfect-scrollbar/css/perfect-scrollbar.css">
-  
   <link rel="stylesheet" type="text/css" href="assets/vendor/nice-select/css/nice-select.css">
-  
   <link rel="stylesheet" type="text/css" href="assets/vendor/fancybox/css/jquery.fancybox.min.css">
-  
   <link rel="stylesheet" type="text/css" href="assets/css/virtual.css">
-  
   <link rel="stylesheet" type="text/css" href="assets/css/topbar.virtual.css">
 </head>
 <body class="theme-red">
-  
+
   <!-- Back to top button -->
-  <div class="btn-back_to_top">
+  <div class="btn-back_to_top" title="Back to top">
     <span class="ti-arrow-up"></span>
   </div>
-  
+
   <!-- Setting button -->
   <div class="config">
     <div class="template-config">
-      <!-- Settings -->
       <div class="d-block">
-        <button class="btn btn-fab btn-sm" id="sideel" title="Settings"><span class="ti-settings"></span></button>
+        <button class="btn btn-fab btn-sm" id="sideel" title="Paramètres" data-i18n-title="settings.title"><span class="ti-settings"></span></button>
       </div>
     </div>
     <div class="set-menu">
-      <p>Select Color</p>
+      <p data-i18n="settings.selectColor">Couleur du thème</p>
       <div class="color-bar" data-toggle="selected">
         <span class="color-item bg-theme-red selected" data-class="theme-red"></span>
         <span class="color-item bg-theme-blue" data-class="theme-blue"></span>
@@ -52,118 +49,119 @@
         <span class="color-item bg-theme-orange" data-class="theme-orange"></span>
         <span class="color-item bg-theme-purple" data-class="theme-purple"></span>
       </div>
-      <!-- <select class="custom-select d-block my-2" id="change-page">
-        <option value="">Choose Page</option>
-        <option value="index">Topbar</option>
-        <option value="index-2">Minibar</option>
-      </select> -->
     </div>
   </div>
 
-  <!-- Navbar -->
+  <!-- Navbar & Hero -->
   <div class="vg-page page-home" id="home" style="background-image: url(assets/img/bg_image_1.jpg)">
-    <div class="navbar navbar-expand-lg navbar-dark sticky" >
+    <div class="navbar navbar-expand-lg navbar-dark sticky">
       <div class="container">
-        <button class="navbar-toggler" data-toggle="collapse" data-target="#main-navbar" aria-expanded="true">
+        <button class="navbar-toggler" data-toggle="collapse" data-target="#main-navbar" aria-expanded="false" aria-label="Toggle navigation">
           <span class="ti-menu"></span>
         </button>
         <div class="collapse navbar-collapse" id="main-navbar">
-          <ul class="navbar-nav ml-auto">
+          <ul class="navbar-nav">
             <li class="nav-item active">
-              <a href="#home" class="nav-link" data-animate="scrolling">Accueil</a>
+              <a href="#home" class="nav-link" data-animate="scrolling" data-i18n="nav.home">Accueil</a>
             </li>
             <li class="nav-item">
-              <a href="#about" class="nav-link" data-animate="scrolling">À propos de moi</a>
+              <a href="#about" class="nav-link" data-animate="scrolling" data-i18n="nav.about">À propos</a>
             </li>
             <li class="nav-item">
-              <a href="#skills" class="nav-link" data-animate="scrolling">Compétences</a>
+              <a href="#skills" class="nav-link" data-animate="scrolling" data-i18n="nav.skills">Compétences</a>
             </li>
             <li class="nav-item dropdown" onmouseover="this.classList.add('show'); this.querySelector('.dropdown-menu').classList.add('show');" onmouseout="this.classList.remove('show'); this.querySelector('.dropdown-menu').classList.remove('show');">
-              <a href="#projets" class="nav-link dropdown-toggle" data-animate="scrolling">Projets</a>
+              <a href="#projets" class="nav-link dropdown-toggle" data-animate="scrolling" data-i18n="nav.projects">Projets</a>
               <ul class="dropdown-menu">
-                <li><a class="dropdown-item project-link" href="html/Project/Project1.html" target="_blank">Ascii Art</a></li>
-                <li><a class="dropdown-item project-link" href="html/Project/Project2.html" target="_blank">Refonte de site</a></li>
-                <li><a class="dropdown-item project-link" href="html/Project/Project3.html" target="_blank">Comparaison algorithmique</a></li>
-                <li><a class="dropdown-item project-link" href="html/Project/Project4.html" target="_blank">Remindr</a></li>
-                <li><a class="dropdown-item project-link" href="html/Project/Project5.html" target="_blank">DreadCastle</a></li>
-                <li><a class="dropdown-item project-link" href="html/Project/Project6.html" target="_blank">Platformer 2D</a></li>
-                <li><a class="dropdown-item project-link" href="html/Project/Project7.html" target="_blank">TetraBlock</a></li>
-                <li><a class="dropdown-item project-link" href="html/Project/Project8.html" target="_blank">Encyclopédie Harry Potter</a></li>
+                <li><a class="dropdown-item project-link" href="html/Project/Project9.html" data-i18n="nav.p9">ZzaZzam (C++ &amp; DSP)</a></li>
+                <li><a class="dropdown-item project-link" href="html/Project/Project10.html" data-i18n="nav.p10">Big Data &amp; NoSQL (Docker)</a></li>
+                <li><a class="dropdown-item project-link" href="html/Project/Project11.html" data-i18n="nav.p11">Angular &amp; Sécurité OIDC</a></li>
+                <li><a class="dropdown-item project-link" href="html/Project/Project7.html" data-i18n="nav.p7">TetraBlock</a></li>
+                <li><a class="dropdown-item project-link" href="html/Project/Project4.html" data-i18n="nav.p4">Remindr</a></li>
+                <li><a class="dropdown-item project-link" href="html/Project/Project8.html" data-i18n="nav.p8">Encyclopédie Harry Potter</a></li>
+                <li><a class="dropdown-item project-link" href="html/Project/Project5.html" data-i18n="nav.p5">DreadCastle</a></li>
+                <li><a class="dropdown-item project-link" href="html/Project/Project1.html" data-i18n="nav.p1">ASCII Art</a></li>
+                <li><a class="dropdown-item project-link" href="html/Project/Project3.html" data-i18n="nav.p3">Comparaison algorithmique</a></li>
+                <li><a class="dropdown-item project-link" href="html/Project/Project6.html" data-i18n="nav.p6">Platformer 2D</a></li>
+                <li><a class="dropdown-item project-link" href="html/Project/Project2.html" data-i18n="nav.p2">Refonte de site</a></li>
               </ul>
             </li>
             <li class="nav-item">
-              <a href="#NR" class="nav-link" data-animate="scrolling">NR</a>
+              <a href="#NR" class="nav-link" data-animate="scrolling" data-i18n="nav.nr">Green IT</a>
             </li>
             <li class="nav-item">
-              <a href="#parcours" class="nav-link" data-animate="scrolling">Parcours</a>
+              <a href="#parcours" class="nav-link" data-animate="scrolling" data-i18n="nav.parcours">Parcours</a>
             </li>
             <li class="nav-item">
-              <a href="#contact" class="nav-link" data-animate="scrolling">Contact</a>
+              <a href="#contact" class="nav-link" data-animate="scrolling" data-i18n="nav.contact">Contact</a>
             </li>
-            <button class="btn btn-fab btn-theme no-shadow">RM</button>
+          </ul>
+          <div class="lang-switch" role="group" aria-label="Language switcher">
+            <button type="button" class="lang-btn active" data-lang="fr" title="Français">FR</button>
+            <button type="button" class="lang-btn" data-lang="en" title="English">EN</button>
+          </div>
+          <button class="btn btn-fab btn-theme no-shadow" type="button" aria-label="Romain Malosse">RM</button>
         </div>
       </div>
     </div> <!-- End Navbar -->
 
     <!-- Caption header -->
     <div class="caption-header text-center wow zoomInDown">
-      <h5 class="fw-normal">Bienvenue</h5>
-      <h1 class="fw-light mb-4">Je suis <b class="fg-theme">Romain</b> Malosse</h1>
-      <div class="badge"> Développeur logiciel/web et jeux vidéo</div>
+      <h5 class="fw-normal" data-i18n="hero.welcome">Bienvenue</h5>
+      <h1 class="fw-light mb-4" data-i18n-html="hero.iam">Je suis <b class="fg-theme">Romain</b> Malosse</h1>
+      <div class="badge" data-i18n="hero.role">Élève-Ingénieur Logiciel | Recherche Stage SWE / SRE Été 2027 (Juin – Août)</div>
     </div> <!-- End Caption header -->
-    <div class="floating-button"><span class="ti-mouse"></span></div>
+    <div class="floating-button" title="Découvrir"><span class="ti-mouse"></span></div>
   </div>
-  
+
   <!-- About -->
-  <div class="vg-page page-about add-padding-about-project-contact"  style="margin-top: -150px;">
-    <div id="about" style="margin-bottom: 80px;"></div>
-    <div class="container py-5">
-      <div class="text-center wow fadeInUp">
-        <div class="badge badge-subhead">À propos de moi</div>
+  <div class="vg-page page-about section-anchor py-5" id="about">
+    <div class="container py-4">
+      <div class="text-center wow fadeInUp mb-4">
+        <div class="badge badge-subhead" data-i18n="about.badge">À propos de moi</div>
       </div>
-      <div class="row">
+      <div class="row align-items-center">
         <div class="col-lg-4 py-3">
-          <div class="img-place wow fadeInUpzoomIn">
-            <div class="img-place" data-src="assets/img/Selfie.webp" data-fancybox>
-              <img src="assets/img/Selfie.webp" alt="">
-            </div>
+          <div class="img-place wow zoomIn" data-src="assets/img/Selfie.webp" data-fancybox>
+            <img src="assets/img/Selfie.webp" alt="Portrait de Romain Malosse">
           </div>
         </div>
-        <div class="col-lg-6 offset-lg-1 wow fadeInRight" style="margin-top: 3vh;">
-          <h3 class="fg-theme mb-3">Développeur logiciel/web et jeux vidéo</h3>
-          <p class="text-muted">Je suis <b>technicien supérieur en informatique</b> et je suis <b>passionné par le développement</b> web, logiciel et les jeux vidéo. Je suis actuellement en formation en BUT Informatique Graphique à l'IUT de Clermont-Auvergne, site du Puy-en-Velay. Je suis également en alternance dans l'entreprise Logapro à Bourgoin Jallieu (38).</p>
+        <div class="col-lg-7 offset-lg-1 wow fadeInRight">
+          <h3 class="fg-theme mb-3" data-i18n="about.heading">Élève-Ingénieur en Informatique (ISIMA) &amp; Apprenti Data / Logiciel</h3>
+          <p class="text-muted" data-i18n-html="about.bio">
+            Je suis <b>élève-ingénieur en informatique à l’ISIMA – Clermont Auvergne INP</b> (filière FISA) et <b>Data &amp; Statistical Analyst – Plateforme d’Automatisation en alternance à la CAF de la Haute-Loire</b>. Diplômé d’un <b>BUT Informatique</b> (Informatique Graphique &amp; Éco-conception) et fort d’une première alternance en <b>ingénierie logicielle C++ / Direct2D chez Logapro</b>, je conçois des systèmes performants allant des moteurs bas niveau aux pipelines data et applications web modernes. Je recherche actuellement un <b>stage SWE / SRE de 3 mois pour l’été 2027 (Juin – Août)</b>.
+          </p>
           <ul class="theme-list">
-            <li><b>Lieu de naissance :</b> Le-Puy-en-Velay (43), FR</li>
-            <li><b>Domicile :</b> Aiguilhe (43), FR</li>
-            <li><b>Age :</b> 20</li>
+            <li data-i18n-html="about.location"><b>Localisation :</b> Le Puy-en-Velay / Clermont-Ferrand, France</li>
+            <li data-i18n-html="about.education"><b>Formation actuelle :</b> Diplôme d’Ingénieur ISIMA – Clermont Auvergne INP (2025 – 2028)</li>
+            <li data-i18n-html="about.languages"><b>Langues :</b> Français (Natif), Anglais (B2), Espagnol (A2)</li>
+            <li data-i18n-html="about.mobility"><b>Mobilité :</b> Permis B &amp; Véhicule personnel</li>
           </ul>
-          <button class="btn btn-theme" data-toggle="modal" data-target="#downloadCvModal">Examiner le CV</button>
+          <div class="mt-3">
+            <button class="btn btn-theme" data-toggle="modal" data-target="#downloadCvModal" data-i18n="about.viewCv">Examiner le CV</button>
+            <a href="#contact" class="btn btn-theme-outline" data-animate="scrolling" data-i18n="about.contactBtn">Me contacter</a>
+          </div>
 
           <!-- Modal to choose language of resume -->
           <div class="modal fade" id="downloadCvModal" tabindex="-1" role="dialog" aria-labelledby="downloadCvModalLabel" aria-hidden="true">
-            <div class="modal-dialog" role="document">
+            <div class="modal-dialog modal-lg" role="document">
               <div class="modal-content">
-                <!-- Titre principal du modal -->
                 <div class="modal-header">
-                  <h4 class="modal-title w-100 text-center" id="downloadCvModalLabel">Aperçu du CV</h4>
+                  <h4 class="modal-title w-100 text-center" id="downloadCvModalLabel" data-i18n="cv.modalTitle">Aperçu du CV</h4>
                   <button type="button" class="close" data-dismiss="modal" aria-label="Close">
                     <span aria-hidden="true">&times;</span>
                   </button>
                 </div>
-
-                <!-- Contenu du modal -->
                 <div class="modal-body text-center">
-                  <img id="cvImage" src="assets/img/CV.jpg" alt="CV Image" style="max-width: 100%; display: block; margin: 0 auto;">
+                  <img id="cvImage" src="assets/img/CV.jpg" alt="Aperçu du CV de Romain Malosse" style="max-width: 100%; display: block; margin: 0 auto; border-radius: 6px; box-shadow: 0 4px 16px rgba(0,0,0,0.12);">
                 </div>
-
-                <!-- Pied du modal avec le choix de langue et le bouton de téléchargement -->
                 <div class="modal-footer flex-column">
-                  <h5 class="w-100 text-center">Choisissez la langue du CV</h5>
+                  <h5 class="w-100 text-center" data-i18n="cv.chooseLang">Choisissez la langue du CV</h5>
                   <div class="d-flex justify-content-center">
-                    <button id="btnFr" class="btn btn-primary mx-2">Français</button>
-                    <button id="btnEn" class="btn btn-secondary mx-2">Anglais</button>
+                    <button id="btnFr" type="button" class="btn btn-primary mx-2" data-i18n="cv.fr">Français</button>
+                    <button id="btnEn" type="button" class="btn btn-secondary mx-2" data-i18n="cv.en">Anglais</button>
                   </div>
-                  <a id="downloadCvLink" class="btn btn-theme mt-3" download>Téléchargez le CV</a>
+                  <a id="downloadCvLink" href="assets/img/CV.pdf" class="btn btn-theme mt-3" download data-i18n="cv.download">Télécharger le CV (PDF)</a>
                 </div>
               </div>
             </div>
@@ -172,580 +170,679 @@
       </div>
     </div>
   </div>
-  <!--End About -->
+  <!-- End About -->
 
-  <!-- Skills Section with Modals -->
-  <div class="add-padding-skills-nr-parcours" id="skills"> </div>
-  <div class="container py-5">
-    <div class="text-center wow fadeInUp">
-      <div class="badge badge-subhead">Compétences</div>
-    </div>
-    <div class="row py-3">
-      <div class="col-md-6">
-        <div class="px-lg-3">
-          <h4 class="wow fadeInLeft" style="text-align: center;">Professionnelles</h4>
-          
-          <div class="progress-wrapper wow fadeInLeft">
-            <span class="caption">C++</span>
-            <button class="btn btn-info btn-sm" data-toggle="modal" data-target="#modalCplusplus">+</button>
-            <div class="progress">
-              <div class="progress-bar" role="progressbar" style="width: 80%;"></div>
-            </div>
-          </div>
-          
-          <div class="progress-wrapper wow fadeInLeft">
-            <span class="caption">PYTHON</span>
-            <button class="btn btn-info btn-sm" data-toggle="modal" data-target="#modalPython">+</button>
-            <div class="progress">
-              <div class="progress-bar" role="progressbar" style="width: 70%;"></div>
-            </div>
-          </div>
-          
-          <div class="progress-wrapper wow fadeInLeft">
-            <span class="caption">PHP</span>
-            <button class="btn btn-info btn-sm" data-toggle="modal" data-target="#modalPHP">+</button>
-            <div class="progress">
-              <div class="progress-bar" role="progressbar" style="width: 75%;"></div>
-            </div>
-          </div>
-          
-          <div class="progress-wrapper wow fadeInLeft">
-            <span class="caption">HTML / CSS</span>
-            <button class="btn btn-info btn-sm" data-toggle="modal" data-target="#modalHTMLCSS">+</button>
-            <div class="progress">
-              <div class="progress-bar" role="progressbar" style="width: 70%;"></div>
+  <!-- Skills Section with Categorized Tags & Modals -->
+  <div class="vg-page section-anchor py-5" id="skills">
+    <div class="container">
+      <div class="text-center wow fadeInUp mb-4">
+        <div class="badge badge-subhead" data-i18n="skills.badge">Compétences</div>
+        <p class="text-muted mt-2" data-i18n="skills.hint">Cliquez sur les compétences marquées d’un « + » pour découvrir des réalisations concrètes.</p>
+      </div>
+      <div class="row py-2">
+        <div class="col-lg-6 mb-4">
+          <h4 class="wow fadeInLeft text-center mb-4" data-i18n="skills.pro">Compétences Techniques</h4>
+
+          <div class="skill-category-card wow fadeInLeft">
+            <div class="skill-category-title" data-i18n="skills.cat.languages">Langages</div>
+            <div class="skill-tags">
+              <button type="button" class="skill-tag skill-tag-interactive" data-toggle="modal" data-target="#modalCplusplus">C++ <span class="tag-info">+</span></button>
+              <button type="button" class="skill-tag skill-tag-interactive" data-toggle="modal" data-target="#modalPython">Python <span class="tag-info">+</span></button>
+              <button type="button" class="skill-tag skill-tag-interactive" data-toggle="modal" data-target="#modalUnity">C# <span class="tag-info">+</span></button>
+              <button type="button" class="skill-tag skill-tag-interactive" data-toggle="modal" data-target="#modalSQL">SQL <span class="tag-info">+</span></button>
+              <button type="button" class="skill-tag skill-tag-interactive" data-toggle="modal" data-target="#modalPHP">PHP <span class="tag-info">+</span></button>
+              <span class="skill-tag">JavaScript</span>
+              <span class="skill-tag">TypeScript</span>
+              <span class="skill-tag">Bash</span>
             </div>
           </div>
 
-          <div class="progress-wrapper wow fadeInLeft">
-            <span class="caption">SQL / MongoDB</span>
-            <button class="btn btn-info btn-sm" data-toggle="modal" data-target="#modalSQL">+</button>
-            <div class="progress">
-              <div class="progress-bar" role="progressbar" style="width: 75%;" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100"></div>
+          <div class="skill-category-card wow fadeInLeft">
+            <div class="skill-category-title" data-i18n="skills.cat.systems">Systèmes, Sécurité &amp; Backend</div>
+            <div class="skill-tags">
+              <button type="button" class="skill-tag skill-tag-interactive" data-toggle="modal" data-target="#modalCplusplus">Boost.Asio / Beast <span class="tag-info">+</span></button>
+              <span class="skill-tag">libpqxx</span>
+              <span class="skill-tag">Direct2D (Accélération GPU)</span>
+              <button type="button" class="skill-tag skill-tag-interactive" data-toggle="modal" data-target="#modalAngular">OAuth2 / OIDC (Keycloak) <span class="tag-info">+</span></button>
+              <button type="button" class="skill-tag skill-tag-interactive" data-toggle="modal" data-target="#modalNodeJS">Node.js / Express <span class="tag-info">+</span></button>
+              <span class="skill-tag">REST APIs</span>
+              <span class="skill-tag">WebSockets</span>
+              <span class="skill-tag">DDD / TDD / BDD</span>
             </div>
           </div>
 
-          <div class="progress-wrapper wow fadeInLeft">
-            <span class="caption">3DS Max</span>
-            <button class="btn btn-info btn-sm" data-toggle="modal" data-target="#modal3DSMax">+</button>
-            <div class="progress">
-              <div class="progress-bar" role="progressbar" style="width: 60%;" aria-valuenow="60" aria-valuemin="0" aria-valuemax="100"></div>
+          <div class="skill-category-card wow fadeInLeft">
+            <div class="skill-category-title" data-i18n="skills.cat.frontend">Frontend &amp; Web</div>
+            <div class="skill-tags">
+              <button type="button" class="skill-tag skill-tag-interactive" data-toggle="modal" data-target="#modalAngular">Angular &amp; Material <span class="tag-info">+</span></button>
+              <button type="button" class="skill-tag skill-tag-interactive" data-toggle="modal" data-target="#modalReact">React &amp; Web Audio API <span class="tag-info">+</span></button>
+              <button type="button" class="skill-tag skill-tag-interactive" data-toggle="modal" data-target="#modalVueJS">Vue.js / Nuxt.js <span class="tag-info">+</span></button>
+              <span class="skill-tag">Zod &amp; RxJS</span>
+              <span class="skill-tag">Vite</span>
+              <button type="button" class="skill-tag skill-tag-interactive" data-toggle="modal" data-target="#modalHTMLCSS">HTML5 / CSS3 <span class="tag-info">+</span></button>
             </div>
           </div>
 
-          <div class="progress-wrapper wow fadeInLeft">
-            <span class="caption">Unity / C#</span>
-            <button class="btn btn-info btn-sm" data-toggle="modal" data-target="#modalUnity">+</button>
-            <div class="progress">
-              <div class="progress-bar" role="progressbar" style="width: 85%;" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100"></div>
+          <div class="skill-category-card wow fadeInLeft">
+            <div class="skill-category-title" data-i18n="skills.cat.data">Big Data, NoSQL &amp; Analytics</div>
+            <div class="skill-tags">
+              <button type="button" class="skill-tag skill-tag-interactive" data-toggle="modal" data-target="#modalData">Databricks &amp; PySpark <span class="tag-info">+</span></button>
+              <button type="button" class="skill-tag skill-tag-interactive" data-toggle="modal" data-target="#modalBigData">MongoDB <span class="tag-info">+</span></button>
+              <button type="button" class="skill-tag skill-tag-interactive" data-toggle="modal" data-target="#modalBigData">Redis <span class="tag-info">+</span></button>
+              <button type="button" class="skill-tag skill-tag-interactive" data-toggle="modal" data-target="#modalBigData">ElasticSearch &amp; Kibana <span class="tag-info">+</span></button>
+              <button type="button" class="skill-tag skill-tag-interactive" data-toggle="modal" data-target="#modalData">Power BI <span class="tag-info">+</span></button>
+              <span class="skill-tag">Power Automate</span>
             </div>
           </div>
 
-          <div class="progress-wrapper wow fadeInLeft">
-            <span class="caption">Vue.js/Nuxt.js</span>
-            <button class="btn btn-info btn-sm" data-toggle="modal" data-target="#modalVueJS">+</button>
-            <div class="progress">
-              <div class="progress-bar" role="progressbar" style="width: 60%;" aria-valuenow="60" aria-valuemin="0" aria-valuemax="100"></div>
-            </div>
-          </div>
-
-          <div class="progress-wrapper wow fadeInLeft">
-            <span class="caption">Node.js</span>
-            <button class="btn btn-info btn-sm" data-toggle="modal" data-target="#modalNodeJS">+</button>
-            <div class="progress">
-              <div class="progress-bar" role="progressbar" style="width: 60%;" aria-valuenow="60" aria-valuemin="0" aria-valuemax="100"></div>
+          <div class="skill-category-card wow fadeInLeft">
+            <div class="skill-category-title" data-i18n="skills.cat.devops">DevOps, Observabilité, SQL &amp; 3D</div>
+            <div class="skill-tags">
+              <button type="button" class="skill-tag skill-tag-interactive" data-toggle="modal" data-target="#modalBigData">Docker &amp; Compose <span class="tag-info">+</span></button>
+              <button type="button" class="skill-tag skill-tag-interactive" data-toggle="modal" data-target="#modalBigData">Grafana &amp; InfluxDB <span class="tag-info">+</span></button>
+              <button type="button" class="skill-tag skill-tag-interactive" data-toggle="modal" data-target="#modalBigData">k6 (Load Testing) <span class="tag-info">+</span></button>
+              <span class="skill-tag">Linux</span>
+              <span class="skill-tag">CI/CD</span>
+              <span class="skill-tag">PostgreSQL / MySQL</span>
+              <span class="skill-tag">Git / GitHub / GitLab</span>
+              <button type="button" class="skill-tag skill-tag-interactive" data-toggle="modal" data-target="#modalUnity">Unity <span class="tag-info">+</span></button>
+              <button type="button" class="skill-tag skill-tag-interactive" data-toggle="modal" data-target="#modal3DSMax">3ds Max <span class="tag-info">+</span></button>
             </div>
           </div>
         </div>
-      </div>
-      
-      <div class="col-md-6">
-        <div class="px-lg-3">
-          <h4 class="wow fadeInRight" style="text-align: center;">Personnelles</h4>
-          
-          <div class="progress-wrapper wow fadeInRight">
-            <span class="caption">Calme et Patient</span>
-            <div class="progress heiht" >
-              <div class="progress-bar" style="width: 100%;"><h5 class="personnel-progress-bar"><p id="txt">Acquis grâce à des expériences professionnelles mais aussi des jeux de patience et de logique comme les échecs.</p></h5></div>
-            </div>
+
+        <div class="col-lg-6">
+          <h4 class="wow fadeInRight text-center mb-4" data-i18n="skills.personal">Savoir-être &amp; Certifications</h4>
+
+          <div class="soft-skill-card wow fadeInRight">
+            <h5 data-i18n="skills.cert.title">Certifications Cybersécurité &amp; Green IT</h5>
+            <p data-i18n-html="skills.cert.desc">Titulaire des certifications <b>CyberEdu (Cybersécurité ANSSI)</b> et <b>INR (Institut du Numérique Responsable)</b>, j’intègre la sécurité applicative et l’éco-conception dès l’architecture logicielle.</p>
           </div>
 
-          <div class="progress-wrapper wow fadeInRight">
-            <span class="caption">Autonome</span>
-            <div class="progress heiht">
-              <div class="progress-bar" style="width: 100%;"><h5 class="personnel-progress-bar"><p id="txt">Depuis tout petit j'ai appris à me gérer et me développer tout seul pour le travail scolaire ou personnel.</p></h5></div>
-            </div>
+          <div class="soft-skill-card wow fadeInRight">
+            <h5 data-i18n="skills.soft1.title">Esprit Analytique &amp; Sang-froid</h5>
+            <p data-i18n="skills.soft1.desc">Forgé par l’algorithmique, l’optimisation bas niveau en C++ et la pratique des échecs, j’aborde le débogage de systèmes complexes avec méthode et patience.</p>
           </div>
 
-          <div class="progress-wrapper wow fadeInRight">
-            <span class="caption">Curieux</span>
-            <div class="progress heiht">
-              <div class="progress-bar" style="width: 100%;"><h5 class="personnel-progress-bar"><p id="txt">Ma passion pour l'informatique et les nouvelles technologies me pousse à toujours apprendre et explorer de nouvelles compétences.</p></h5></div>
-            </div>
+          <div class="soft-skill-card wow fadeInRight">
+            <h5 data-i18n="skills.soft2.title">Autonomie &amp; Responsabilité</h5>
+            <p data-i18n="skills.soft2.desc">Habitué à piloter des chantiers techniques de bout en bout en entreprise, de la migration d’un moteur graphique Direct2D chez Logapro aux pipelines ETL Databricks à la CAF.</p>
           </div>
 
-          <div class="progress-wrapper wow fadeInRight">
-            <span class="caption">Capacité relationnelle</span>
-            <div class="progress heiht">
-              <div class="progress-bar" style="width: 100%;"><h5 class="personnel-progress-bar"><p id="txt">Développé grâce au contact de personnes, notamment durant mon stage d'observation au collège.</p></h5></div>
-            </div>
+          <div class="soft-skill-card wow fadeInRight">
+            <h5 data-i18n="skills.soft3.title">Curiosité Technique Polyvalente</h5>
+            <p data-i18n="skills.soft3.desc">Passionné par l’ensemble de la pile informatique, j’explore aussi bien le traitement numérique du signal (DSP) et l’accélération GPU que l’architecture Cloud &amp; Data.</p>
+          </div>
+
+          <div class="soft-skill-card wow fadeInRight">
+            <h5 data-i18n="skills.soft4.title">Travail d’équipe &amp; Relation Métier</h5>
+            <p data-i18n="skills.soft4.desc">Développé lors des déploiements logiciels sur sites industriels clients (Logapro), en tant que Scrum Master sur des projets Agile, et aux côtés des directions métier (CAF).</p>
           </div>
         </div>
       </div>
     </div>
   </div>
 
-  <!-- Modals -->
-  <div class="modal fade" id="modalCplusplus" tabindex="-1" role="dialog">
+  <!-- Skill Modals -->
+  <div class="modal fade" id="modalCplusplus" tabindex="-1" role="dialog" aria-hidden="true">
     <div class="modal-dialog" role="document">
       <div class="modal-content">
         <div class="modal-header">
-          <h5 class="modal-title">C++</h5>
-          <button type="button" class="close" data-dismiss="modal">&times;</button>
+          <h5 class="modal-title" data-i18n="modal.cpp.title">C++ &amp; Programmation Système</h5>
+          <button type="button" class="close" data-dismiss="modal" aria-label="Close">&times;</button>
         </div>
-        <div class="modal-body">
-          Maîtrise du langage C++ grâce au portage d'une application de GDI+ vers Direct2D et au développement d'un logiciel de conversion d'images en ASCII art.
+        <div class="modal-body" data-i18n-html="modal.cpp.body">
+          Solide maîtrise du <b>C++ moderne</b> à travers l’architecture du moteur de reconnaissance acoustique <b>ZzaZzam</b> (serveur asynchrone <b>Boost.Asio / Boost.Beast</b>, connecteur PostgreSQL <b>libpqxx</b>, corrélation croisée DSP), la migration industrielle d’un moteur de rendu de GDI+ vers <b>Direct2D</b> avec accélération GPU et cache SVG chez Logapro, ainsi qu’un convertisseur d’images en ASCII Art.
         </div>
       </div>
     </div>
   </div>
 
-  <div class="modal fade" id="modalPython" tabindex="-1" role="dialog">
+  <div class="modal fade" id="modalPython" tabindex="-1" role="dialog" aria-hidden="true">
     <div class="modal-dialog" role="document">
       <div class="modal-content">
         <div class="modal-header">
-          <h5 class="modal-title">Python</h5>
-          <button type="button" class="close" data-dismiss="modal">&times;</button>
+          <h5 class="modal-title" data-i18n="modal.python.title">Python &amp; Calcul Scientifique</h5>
+          <button type="button" class="close" data-dismiss="modal" aria-label="Close">&times;</button>
         </div>
-        <div class="modal-body">
-          Maîtrise du langage Python grâce au développement d'une simulation qui illustre les interactions du célèbre modèle mathématique « proie-prédateur ». En savoir plus sur
-          <a href="https://www.linkedin.com/feed/update/urn:li:activity:7275167596809785344/" target="_blank" class="button">
-             LinkedIn.
-        </a>
+        <div class="modal-body" data-i18n-html="modal.python.body">
+          Utilisation quotidienne de <b>Python (PySpark)</b> en alternance à la CAF pour l’ingénierie de pipelines de données distribués sous Databricks, ainsi que pour le développement d’une simulation interactive du modèle mathématique « proie-prédateur » (<a href="https://www.linkedin.com/feed/update/urn:li:activity:7275167596809785344/" target="_blank" rel="noopener noreferrer">voir sur LinkedIn</a>).
         </div>
       </div>
     </div>
   </div>
 
-  <div class="modal fade" id="modalPHP" tabindex="-1" role="dialog">
+  <div class="modal fade" id="modalData" tabindex="-1" role="dialog" aria-hidden="true">
     <div class="modal-dialog" role="document">
       <div class="modal-content">
         <div class="modal-header">
-          <h5 class="modal-title">Php</h5>
-          <button type="button" class="close" data-dismiss="modal">&times;</button>
+          <h5 class="modal-title" data-i18n="modal.data.title">Databricks, PySpark &amp; Power BI</h5>
+          <button type="button" class="close" data-dismiss="modal" aria-label="Close">&times;</button>
         </div>
-        <div class="modal-body">
-          Maîtrise du langage php grâce au développement d'un micro service de gestion de drive sécurisé pour un entreprise.
+        <div class="modal-body" data-i18n-html="modal.data.body">
+          Conception et industrialisation de pipelines <b>ETL scalables sous Databricks et PySpark</b> à la CAF de la Haute-Loire, couplés à des tableaux de bord <b>Power BI</b> automatisés en temps réel et des workflows <b>Power Automate</b> pour le pilotage décisionnel et budgétaire.
         </div>
       </div>
     </div>
   </div>
 
-  <div class="modal fade" id="modalHTMLCSS" tabindex="-1" role="dialog">
+  <div class="modal fade" id="modalReact" tabindex="-1" role="dialog" aria-hidden="true">
     <div class="modal-dialog" role="document">
       <div class="modal-content">
         <div class="modal-header">
-          <h5 class="modal-title">Html et css</h5>
-          <button type="button" class="close" data-dismiss="modal">&times;</button>
+          <h5 class="modal-title" data-i18n="modal.react.title">React &amp; Web Audio API</h5>
+          <button type="button" class="close" data-dismiss="modal" aria-label="Close">&times;</button>
         </div>
-        <div class="modal-body">
-          Maîtrise du langage php grâce au développement de ce portfolio et de plusieurs autres sites web.
-        </a>
+        <div class="modal-body" data-i18n-html="modal.react.body">
+          Développement du client web de <b>ZzaZzam</b> en <b>React</b> en exploitant la <b>Web Audio API</b> pour la capture et le prétraitement de flux audio PCM en direct depuis le microphone, interfacé avec une passerelle Node.js et le moteur C++.
         </div>
       </div>
     </div>
   </div>
 
-  <div class="modal fade" id="modalSQL" tabindex="-1" role="dialog">
+  <div class="modal fade" id="modalPHP" tabindex="-1" role="dialog" aria-hidden="true">
     <div class="modal-dialog" role="document">
       <div class="modal-content">
         <div class="modal-header">
-          <h5 class="modal-title">Sql</h5>
-          <button type="button" class="close" data-dismiss="modal">&times;</button>
+          <h5 class="modal-title" data-i18n="modal.php.title">PHP &amp; Architecture Microservices</h5>
+          <button type="button" class="close" data-dismiss="modal" aria-label="Close">&times;</button>
         </div>
-        <div class="modal-body">
-          Maîtrise du langage sql grâce au développement de base de données pour mes divers site web comme celui de gestion de rappels et de groupes ou un projet d'assitant nutritionnel.
-        </a>
+        <div class="modal-body" data-i18n-html="modal.php.body">
+          Développement en <b>PHP</b> d’un microservice de drive cloud sécurisé (<b>Drive Manager</b> chez Logipro) gérant le stockage distribué, les permissions et la synchronisation de métadonnées selon les approches <b>DDD, TDD et BDD</b>.
         </div>
       </div>
     </div>
   </div>
 
-  <div class="modal fade" id="modal3DSMax" tabindex="-1" role="dialog">
+  <div class="modal fade" id="modalHTMLCSS" tabindex="-1" role="dialog" aria-hidden="true">
     <div class="modal-dialog" role="document">
       <div class="modal-content">
         <div class="modal-header">
-          <h5 class="modal-title">3DSMax</h5>
-          <button type="button" class="close" data-dismiss="modal">&times;</button>
+          <h5 class="modal-title" data-i18n="modal.htmlcss.title">HTML5 &amp; CSS3</h5>
+          <button type="button" class="close" data-dismiss="modal" aria-label="Close">&times;</button>
         </div>
-        <div class="modal-body">
-          Maîtrise du langage 3DSMax grâce au développement de plusieur modèle 3D comme un papillon, un requin ou un lampadaire.
+        <div class="modal-body" data-i18n="modal.htmlcss.body">
+          Maîtrise des standards HTML5 et CSS3 (Flexbox, Grid, design responsive et accessibilité) à travers la conception de ce portfolio bilingue et de multiples applications web.
         </div>
       </div>
     </div>
   </div>
 
-  <div class="modal fade" id="modalUnity" tabindex="-1" role="dialog">
+  <div class="modal fade" id="modalSQL" tabindex="-1" role="dialog" aria-hidden="true">
     <div class="modal-dialog" role="document">
       <div class="modal-content">
         <div class="modal-header">
-          <h5 class="modal-title">Unity</h5>
-          <button type="button" class="close" data-dismiss="modal">&times;</button>
+          <h5 class="modal-title" data-i18n="modal.sql.title">SQL &amp; Bases de données</h5>
+          <button type="button" class="close" data-dismiss="modal" aria-label="Close">&times;</button>
         </div>
-        <div class="modal-body">
-          Maîtrise du langage Unity grâce au développement de nombreux jeux vidéo comme un escape game ou un jeu de plateforme en 2D.
+        <div class="modal-body" data-i18n-html="modal.sql.body">
+          Conception et optimisation de schémas relationnels (<b>PostgreSQL, MySQL</b>) et NoSQL (<b>MongoDB</b>) : index inversé d’empreintes acoustiques via <code>libpqxx</code> pour <b>ZzaZzam</b>, ORM Prisma pour <b>RemindR</b>, et bases de données analytiques.
         </div>
       </div>
     </div>
   </div>
 
-  <div class="modal fade" id="modalVueJS" tabindex="-1" role="dialog">
+  <div class="modal fade" id="modal3DSMax" tabindex="-1" role="dialog" aria-hidden="true">
     <div class="modal-dialog" role="document">
       <div class="modal-content">
         <div class="modal-header">
-          <h5 class="modal-title">Vue.js et Nuxt.js</h5>
-          <button type="button" class="close" data-dismiss="modal">&times;</button>
+          <h5 class="modal-title" data-i18n="modal.3dsmax.title">Modélisation 3D – 3ds Max</h5>
+          <button type="button" class="close" data-dismiss="modal" aria-label="Close">&times;</button>
         </div>
-        <div class="modal-body">
-          Maîtrise du langage VueJS grâce au développement d'un encyclopédie sur l'univers d'Harry Potter et un projet d'assistant nutritionnel permettant aux utilisateurs d'analyser leur alimentation et de suivre leurs apports nutritionnels.
+        <div class="modal-body" data-i18n="modal.3dsmax.body">
+          Pratique du logiciel de modélisation et d’animation 3ds Max lors de ma spécialisation en Informatique Graphique à travers la création de plusieurs assets 3D (papillon, requin, mobilier urbain).
         </div>
       </div>
     </div>
   </div>
-  
-  <div class="modal fade" id="modalNodeJS" tabindex="-1" role="dialog">
+
+  <div class="modal fade" id="modalUnity" tabindex="-1" role="dialog" aria-hidden="true">
     <div class="modal-dialog" role="document">
       <div class="modal-content">
         <div class="modal-header">
-          <h5 class="modal-title">Node.js</h5>
-          <button type="button" class="close" data-dismiss="modal">&times;</button>
+          <h5 class="modal-title" data-i18n="modal.unity.title">Moteur Unity &amp; C#</h5>
+          <button type="button" class="close" data-dismiss="modal" aria-label="Close">&times;</button>
         </div>
-        <div class="modal-body">
-          Maîtrise du langage NodeJS grâce au développement d'une application web de gestion de rappels et de groupes.
+        <div class="modal-body" data-i18n-html="modal.unity.body">
+          Maîtrise de <b>C#</b> et du moteur <b>Unity</b> à travers le développement de jeux variés : <b>TetraBlock</b> (jeu inclusif éco-conçu avec audio spatialisé pour joueurs malvoyants), <b>DreadCastle</b> (Escape Game 3D à génération procédurale) et un jeu de plateforme 2D.
         </div>
       </div>
     </div>
   </div>
-  <!-- End skills -->
 
+  <div class="modal fade" id="modalVueJS" tabindex="-1" role="dialog" aria-hidden="true">
+    <div class="modal-dialog" role="document">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title" data-i18n="modal.vuejs.title">Vue.js, Nuxt.js &amp; Vite</h5>
+          <button type="button" class="close" data-dismiss="modal" aria-label="Close">&times;</button>
+        </div>
+        <div class="modal-body" data-i18n="modal.vuejs.body">
+          Maîtrise de l’écosystème Vue.js / Nuxt.js / Vite à travers le développement d’une encyclopédie interactive connectée à une API REST sur l’univers de Harry Potter et d’une application d’assistant nutritionnel.
+        </div>
+      </div>
+    </div>
+  </div>
 
-  <!-- projets page -->
-  <div class="add-padding-about-project-contact" id="projets"> </div>
-  <div class="vg-page page-projets">
+  <div class="modal fade" id="modalNodeJS" tabindex="-1" role="dialog" aria-hidden="true">
+    <div class="modal-dialog" role="document">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title" data-i18n="modal.nodejs.title">Node.js &amp; Express</h5>
+          <button type="button" class="close" data-dismiss="modal" aria-label="Close">&times;</button>
+        </div>
+        <div class="modal-body" data-i18n-html="modal.nodejs.body">
+          Conception de backends et passerelles API en <b>Node.js / Express</b> : API Gateway temps réel pour le moteur de reconnaissance musicale <b>ZzaZzam</b> et application collaborative MVC <b>RemindR</b> (Prisma &amp; MySQL).
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal fade" id="modalBigData" tabindex="-1" role="dialog" aria-hidden="true">
+    <div class="modal-dialog" role="document">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title" data-i18n="modal.bigdata.title">Big Data, NoSQL &amp; Observabilité</h5>
+          <button type="button" class="close" data-dismiss="modal" aria-label="Close">&times;</button>
+        </div>
+        <div class="modal-body" data-i18n-html="modal.bigdata.body">
+          Déploiement sous <b>Docker Compose (11 conteneurs)</b> d’une architecture polyglotte sur <b>50 017 documents</b> : stockage primaire <b>MongoDB</b>, cache mémoire à deux niveaux <b>Redis 7</b> avec invalidation O(1), moteur plein texte <b>ElasticSearch 8 &amp; Kibana</b> (stemming français &amp; fuzziness), et benchmarking sous charge via <b>k6, InfluxDB et Grafana</b> (-30,4 % de latence médiane à 60 VUs).
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal fade" id="modalAngular" tabindex="-1" role="dialog" aria-hidden="true">
+    <div class="modal-dialog" role="document">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title" data-i18n="modal.angular.title">Angular 22, Keycloak (OAuth2 / OIDC) &amp; Zod</h5>
+          <button type="button" class="close" data-dismiss="modal" aria-label="Close">&times;</button>
+        </div>
+        <div class="modal-body" data-i18n-html="modal.angular.body">
+          Développement d’une application de gestion scolaire sécurisée en <b>Angular 22</b> (architecture 100 % <b>Signals</b>, Standalone Components, <b>Angular Material</b>) intégrant l’authentification déléguée <b>OpenID Connect / OAuth2 via Keycloak</b>, le contrôle d’accès par rôles (<b>RBAC &amp; CanActivateFn</b>), la validation stricte des formulaires par <b>Zod 4</b>, ainsi que des directives et pipes personnalisés.
+        </div>
+      </div>
+    </div>
+  </div>
+  <!-- End Skills -->
+
+  <!-- Projects Section -->
+  <div class="vg-page page-projets section-anchor py-5" id="projets">
     <div class="container">
       <div class="text-center wow fadeInUp">
-        <div class="badge badge-subhead">Projets</div>
+        <div class="badge badge-subhead" data-i18n="projects.badge">Projets</div>
       </div>
       <div class="filterable-button py-3 wow fadeInUp" data-toggle="selected">
-        <button class="btn btn-theme-outline selected" data-filter="*">Tout</button>
-        <button class="btn btn-theme-outline" data-filter=".jeux_video">Jeux vidéo</button>
-        <button class="btn btn-theme-outline" data-filter=".logiciels_programmes">Logiciels/Programmes</button>
-        <button class="btn btn-theme-outline" data-filter=".web">Web</button>
-        <button class="btn btn-theme-outline" data-filter=".analyse">Analyse</button>
+        <button class="btn btn-theme-outline selected" data-filter="*" data-i18n="projects.filter.all">Tout</button>
+        <button class="btn btn-theme-outline" data-filter=".logiciels_programmes" data-i18n="projects.filter.software">Systèmes &amp; Logiciels</button>
+        <button class="btn btn-theme-outline" data-filter=".web" data-i18n="projects.filter.web">Web</button>
+        <button class="btn btn-theme-outline" data-filter=".jeux_video" data-i18n="projects.filter.games">Jeux vidéo</button>
+        <button class="btn btn-theme-outline" data-filter=".analyse" data-i18n="projects.filter.analysis">Analyse &amp; UX</button>
       </div>
 
       <div class="gridder my-3">
-        <div class="grid-item logiciels_programmes analyse wow zoomIn project-link">
-          <a href="html/Project/Project1.html" target="_blank">
-            <div class="img-place" data-src="assets/img/Main_Page/Ascii_art.png">
-              <img src="assets/img/Main_Page/Ascii_art.png" alt="">
+        <!-- Project 9: ZzaZzam (Featured 1st) -->
+        <div class="grid-item logiciels_programmes web wow zoomIn project-link">
+          <a href="html/Project/Project9.html">
+            <div class="img-place" data-src="assets/img/Main_Page/ZzaZzam.png">
+              <img src="assets/img/Main_Page/ZzaZzam.png" alt="ZzaZzam – Moteur C++ de reconnaissance musicale et DSP">
               <div class="img-caption">
-                <h5 class="fg-theme">Ascii Art</h5>
-                <p>Logiciel de conversion d'image</p>
+                <h5 class="fg-theme" data-i18n="projects.card9.title">ZzaZzam</h5>
+                <p data-i18n="projects.card9.desc">Moteur C++ de reconnaissance musicale (Boost.Asio, DSP, React)</p>
               </div>
             </div>
           </a>
         </div>
-        <div class="grid-item analyse wow zoomIn project-link">
-          <a href="html/Project/Project2.html" target="_blank">
-            <div class="img-place" data-src="assets/img/Main_Page/Conservatoir.png">
-              <img src="assets/img/Main_Page/Conservatoir.png" alt="">
+
+        <!-- Project 10: Big Data & Bases NoSQL (Featured 2nd) -->
+        <div class="grid-item logiciels_programmes web analyse wow zoomIn project-link">
+          <a href="html/Project/Project10.html">
+            <div class="img-place" data-src="assets/img/Main_Page/BigData_NoSQL.png">
+              <img src="assets/img/Main_Page/BigData_NoSQL.png" alt="Architecture Big Data & NoSQL : MongoDB, Redis, ElasticSearch, k6 et Grafana">
               <div class="img-caption">
-                <h5 class="fg-theme">Refonte de site</h5>
-                <p>Recueil et analyse des besoins clients</p>
+                <h5 class="fg-theme" data-i18n="projects.card10.title">Big Data &amp; NoSQL</h5>
+                <p data-i18n="projects.card10.desc">Stack MongoDB, Redis, ElasticSearch 8, k6 &amp; Grafana sous Docker</p>
               </div>
             </div>
           </a>
         </div>
-        <div class="grid-item logiciels_programmes wow zoomIn project-link">
-          <a href="html/Project/Project3.html" target="_blank">
-            <div class="img-place" data-src="assets/img/Main_Page/Graphique2.jpg">
-              <img src="assets/img/Main_Page/Graphique_tri.jpg" alt="">
+
+        <!-- Project 11: Angular & Sécurité Web OIDC (Featured 3rd) -->
+        <div class="grid-item web logiciels_programmes wow zoomIn project-link">
+          <a href="html/Project/Project11.html">
+            <div class="img-place" data-src="assets/img/Main_Page/Angular_Secu.png">
+              <img src="assets/img/Main_Page/Angular_Secu.png" alt="Application Angular 22 sécurisée avec Keycloak OpenID Connect, RBAC et Zod">
               <div class="img-caption">
-                <h5 class="fg-theme">Comparaison algorithmique</h5>
-                <p>Comparaison de la vitesse d'algorithme de tri</p>
+                <h5 class="fg-theme" data-i18n="projects.card11.title">Angular &amp; Sécurité OIDC</h5>
+                <p data-i18n="projects.card11.desc">Application Angular 22, Keycloak (OAuth2/OIDC), RBAC &amp; Zod</p>
               </div>
             </div>
           </a>
         </div>
-        <div class="grid-item web wow zoomIn project-link">
-          <a href="html/Project/Project4.html" target="_blank">
-            <div class="img-place" data-src="assets/img/Main_Page/Remindr.jpg">
-              <img src="assets/img/Main_Page/Remindr.jpg" alt="">
-              <div class="img-caption">
-                <h5 class="fg-theme">Remindr</h5>
-                <p>Site web de gestion de rappels et de groupes</p>
-              </div>
-            </div>
-          </a>
-        </div>
+
+        <!-- Project 7: TetraBlock (Featured 2nd - on ATS CV) -->
         <div class="grid-item jeux_video wow zoomIn project-link">
-          <a href="html/Project/Project5.html" target="_blank">
-            <div class="img-place" data-src="assets/img/Main_Page/DreadCastle.jpg">
-              <img src="assets/img/Main_Page/DreadCastle.jpg" alt="">
-              <div class="img-caption">
-                <h5 class="fg-theme">DreadCastle</h5>
-                <p>Escape Game sur le thème de l'horreur</p>
-              </div>
-            </div>
-          </a>
-        </div>
-        <div class="grid-item jeux_video wow zoomIn project-link">
-          <a href="html/Project/Project6.html" target="_blank">
-            <div class="img-place" data-src="assets/img/Main_Page/Platformer.jpg">
-              <img src="assets/img/Main_Page/Platformer.jpg" alt="">
-              <div class="img-caption">
-                <h5 class="fg-theme">Platformer 2D</h5>
-                <p>Jeux de plateforme en 2D</p>
-              </div>
-            </div>
-          </a>
-        </div>
-        <div class="grid-item jeux_video wow zoomIn project-link">
-          <a href="html/Project/Project7.html" target="_blank">
+          <a href="html/Project/Project7.html">
             <div class="img-place" data-src="assets/img/Main_Page/Accueil_TetraBlock.jpg">
-              <img src="assets/img/Main_Page/Accueil_TetraBlock.jpg" alt="">
+              <img src="assets/img/Main_Page/Accueil_TetraBlock.jpg" alt="TetraBlock – Jeu vidéo accessible et éco-conçu">
               <div class="img-caption">
-                <h5 class="fg-theme">TetraBlock</h5>
-                <p>Jeu accessible aux personnes avec un handicap visuel</p>
+                <h5 class="fg-theme" data-i18n="projects.card7.title">TetraBlock</h5>
+                <p data-i18n="projects.card7.desc">Jeu accessible aux personnes malvoyantes &amp; éco-conçu (Unity/C#)</p>
               </div>
             </div>
           </a>
         </div>
+
+        <!-- Project 4: Remindr -->
         <div class="grid-item web wow zoomIn project-link">
-          <a href="html/Project/Project8.html" target="_blank">
-            <div class="img-place" data-src="assets/img/Main_Page/Encyclopedie_Harry_Potter.jpg">
-              <img src="assets/img/Main_Page/Encyclopedie_Harry_Potter.jpg" alt="">
+          <a href="html/Project/Project4.html">
+            <div class="img-place" data-src="assets/img/Main_Page/Remindr.jpg">
+              <img src="assets/img/Main_Page/Remindr.jpg" alt="Remindr – Application web Node.js de gestion de rappels">
               <div class="img-caption">
-                <h5 class="fg-theme">Encyclopédie Harry Potter</h5>
-                <p>Encyclopédie sur l'univers d'Harry Potter</p>
+                <h5 class="fg-theme" data-i18n="projects.card4.title">Remindr</h5>
+                <p data-i18n="projects.card4.desc">Application web collaborative de rappels (Node.js, Express, Prisma)</p>
+              </div>
+            </div>
+          </a>
+        </div>
+
+        <!-- Project 8: Encyclopédie Harry Potter -->
+        <div class="grid-item web wow zoomIn project-link">
+          <a href="html/Project/Project8.html">
+            <div class="img-place" data-src="assets/img/Main_Page/Encyclopedie_Harry_Potter.jpg">
+              <img src="assets/img/Main_Page/Encyclopedie_Harry_Potter.jpg" alt="Encyclopédie Harry Potter en Vue.js et Vite">
+              <div class="img-caption">
+                <h5 class="fg-theme" data-i18n="projects.card8.title">Encyclopédie Harry Potter</h5>
+                <p data-i18n="projects.card8.desc">Application web Vue.js &amp; Vite connectée à une API REST</p>
+              </div>
+            </div>
+          </a>
+        </div>
+
+        <!-- Project 5: DreadCastle -->
+        <div class="grid-item jeux_video wow zoomIn project-link">
+          <a href="html/Project/Project5.html">
+            <div class="img-place" data-src="assets/img/Main_Page/DreadCastle.jpg">
+              <img src="assets/img/Main_Page/DreadCastle.jpg" alt="DreadCastle – Escape Game 3D procédural sous Unity">
+              <div class="img-caption">
+                <h5 class="fg-theme" data-i18n="projects.card5.title">DreadCastle</h5>
+                <p data-i18n="projects.card5.desc">Escape Game 3D procédural sur le thème de l’horreur (Unity/C#)</p>
+              </div>
+            </div>
+          </a>
+        </div>
+
+        <!-- Project 1: ASCII Art -->
+        <div class="grid-item logiciels_programmes wow zoomIn project-link">
+          <a href="html/Project/Project1.html">
+            <div class="img-place" data-src="assets/img/Main_Page/Ascii_art.png">
+              <img src="assets/img/Main_Page/Ascii_art.png" alt="Programme C++ de conversion d'images en ASCII Art">
+              <div class="img-caption">
+                <h5 class="fg-theme" data-i18n="projects.card1.title">ASCII Art</h5>
+                <p data-i18n="projects.card1.desc">Logiciel C++ de traitement et conversion d’images</p>
+              </div>
+            </div>
+          </a>
+        </div>
+
+        <!-- Project 3: Comparaison algorithmique -->
+        <div class="grid-item logiciels_programmes analyse wow zoomIn project-link">
+          <a href="html/Project/Project3.html">
+            <div class="img-place" data-src="assets/img/Main_Page/Graphique_tri.jpg">
+              <img src="assets/img/Main_Page/Graphique_tri.jpg" alt="Benchmark C++ de performances d'algorithmes de tri">
+              <div class="img-caption">
+                <h5 class="fg-theme" data-i18n="projects.card3.title">Comparaison algorithmique</h5>
+                <p data-i18n="projects.card3.desc">Benchmark C++ de complexité d’algorithmes de tri</p>
+              </div>
+            </div>
+          </a>
+        </div>
+
+        <!-- Project 6: Platformer 2D -->
+        <div class="grid-item jeux_video wow zoomIn project-link">
+          <a href="html/Project/Project6.html">
+            <div class="img-place" data-src="assets/img/Main_Page/Platformer.jpg">
+              <img src="assets/img/Main_Page/Platformer.jpg" alt="Platformer 2D développé sur Unity en C#">
+              <div class="img-caption">
+                <h5 class="fg-theme" data-i18n="projects.card6.title">Platformer 2D</h5>
+                <p data-i18n="projects.card6.desc">Jeu d’action-plateforme en 2D sur Unity</p>
+              </div>
+            </div>
+          </a>
+        </div>
+
+        <!-- Project 2: Refonte de site -->
+        <div class="grid-item analyse wow zoomIn project-link">
+          <a href="html/Project/Project2.html">
+            <div class="img-place" data-src="assets/img/Main_Page/Conservatoir.png">
+              <img src="assets/img/Main_Page/Conservatoir.png" alt="Étude UX et recueil des besoins pour la refonte d'un site de conservatoire">
+              <div class="img-caption">
+                <h5 class="fg-theme" data-i18n="projects.card2.title">Refonte de site</h5>
+                <p data-i18n="projects.card2.desc">Recueil des besoins clients, personas &amp; architecture UX</p>
               </div>
             </div>
           </a>
         </div>
       </div> <!-- End gridder -->
-      <!-- <div class="text-center wow fadeInUp">
-        <a href="javascript:void(0)" class="btn btn-theme">Charger plus de projets</a>
-      </div> -->
     </div>
-  </div> <!-- End projets page -->
+  </div> <!-- End Projects -->
 
   <!-- Numérique responsable -->
-  <div class="add-padding-skills-nr-parcours" id="NR"></div>
-    <div class="container py-5">
+  <div class="vg-page section-anchor py-5" id="NR">
+    <div class="container">
       <div class="text-center wow fadeInUp">
-        <div 
-          class="badge badge-subhead">Numérique responsable
-        </div>
+        <div class="badge badge-subhead" data-i18n="nr.badge">Numérique responsable (Green IT)</div>
       </div>
-      <div class="row py-3">
-        <p>
-          <br>L’importance du <b>numérique responsable</b> a été un <b>axe majeur de ma formation</b> à l’IUT Informatique Graphique du Puy en Velay, soulignant la nécessité d'associer le progrès technologique avec la durabilité environnementale. De plus, j'ai pu <b>acquérir la certification INR</b> (Institut Numérique Responsable), attestant de <b>mes connaissances dans le domaine du numérique responsable</b>. Vous pouvez retrouver <b>mon certificat</b> en cliquant sur le bouton <a href="assets/img/Main_Page/Certificat_INR.pdf" target="_blank">ici</a>.
-          <br><br>Dans cet esprit, j'ai <b>participé à l'atelier '2 tonnes'</b>, qui a illustré l'urgence de réduire mon empreinte carbone.
-          <br>Cette atelier, sous forme de <b>jeu interactif</b>, avait pour <b>but de me sensibiliser à l'impact environnemental</b> de mes actions quotidiennes, avec comme <b>objectif crucial</b> de me guider vers une <b>empreinte carbone de 2 tonnes par an</b> d'ici 2050.
-          <br>Cette expérience ludique a permis de montrer comment des changements personnels et collectifs peuvent <b>contribuer à un avenir plus durable</b>.
-          <br><br>Par ailleurs, j'ai également pu <b>réaliser une 'Fresque du Numérique'</b> durant ma formation, mais aussi une <b>'Fresque du Climat'</b> et une <b>deuxième 'Fresque du Numérique'</b> lors de mon stage en entreprise.
-          <br>En décomposant les différents aspects du numérique, de la production d'appareils à leur recyclage, cette activité a mis en lumière les <b>défis et les interêts de la transition numérique écologique</b>.
-          <br><br>Ces méthodes d'apprentissage par le jeu ont non seulement <b>enrichi ma compréhension du numérique responsable</b>, mais ont également <b>renforcé mon engagement</b> en tant que futur professionnel de l'informatique à <b>adopter et promouvoir des pratiques plus durables</b> dans mon domaine.
+      <div class="row py-3 px-3">
+        <p data-i18n-html="nr.text">
+          <br>L’importance du <b>numérique responsable</b> constitue un <b>pilier fort de mon parcours d’ingénieur</b>, initié lors de ma spécialisation à l’IUT Clermont-Auvergne du Puy-en-Velay afin d’associer performance logicielle et sobriété environnementale. J’ai obtenu la <b>certification INR</b> (Institut du Numérique Responsable), attestant de ma maîtrise des enjeux d’éco-conception logicielle. Vous pouvez consulter <b>mon certificat</b> en cliquant <a href="assets/img/Main_Page/Certificat_INR.pdf" target="_blank" rel="noopener noreferrer">ici</a>.
+          <br><br>Dans cet esprit, j’ai <b>participé à l’atelier « 2tonnes »</b>, une simulation interactive mettant en évidence l’urgence climatique et les leviers d’action individuels et collectifs permettant de tendre vers une <b>empreinte carbone de 2 tonnes par an</b> d’ici 2050.
+          <br><br>J’ai également pris part à plusieurs ateliers <b>« Fresque du Numérique »</b> et <b>« Fresque du Climat »</b> en formation comme en entreprise chez Logipro. En décomposant l’ensemble du cycle de vie du numérique — de l’extraction des ressources à la fin de vie des équipements et à l’optimisation du code — ces ateliers renforcent mon engagement quotidien à <b>concevoir des logiciels sobres, optimisés et durables</b>.
         </p>
       </div>
       <div class="row py-3">
-        <div class="col-md-6 wow zoomIn">
-          <div class="img-place" data-src="assets\img\Main_Page\FresqueClimat.jpg" data-fancybox data-caption="<h5 class='fg-theme'>Fresque du climat</h5> <p>Image représentant la fresque du climat que j'ai pu réaliser au sein de l'entreprise Logipro</p>">
-            <img class="img-red-style" src="assets\img\Main_Page\FresqueClimat.jpg" alt="">
-            <p style="text-align: center;">Image représentant la fresque du climat que j'ai pu réaliser au sein de l'entreprise Logipro</p>
+        <div class="col-md-6 mb-4 wow zoomIn">
+          <div class="img-place" data-src="assets/img/Main_Page/FresqueClimat.jpg" data-fancybox data-i18n-caption="nr.img1.fancybox" data-caption="<h5 class='fg-theme'>Fresque du Climat</h5> <p>Atelier Fresque du Climat réalisé au sein de l'entreprise Logipro</p>">
+            <img class="img-red-style" src="assets/img/Main_Page/FresqueClimat.jpg" alt="Atelier Fresque du Climat réalisé chez Logipro" style="width: 100%; height: 320px; object-fit: cover;">
+            <p class="mt-2 text-muted" style="text-align: center;" data-i18n="nr.img1.caption">Atelier Fresque du Climat réalisé au sein de l’entreprise Logipro</p>
           </div>
         </div>
-        <div class="col-md-6 wow zoomIn">
-          <div class="img-place" data-src="assets\img\Main_Page\FresqueNumerique.jpg" data-fancybox data-caption="<h5 class='fg-theme'>Fresque du numérique</h5> <p>Image représentant la fresque du numérique que j'ai pu réaliser au sein de l'entreprise Logipro</p>">
-            <img class="img-red-style" src="assets\img\Main_Page\FresqueNumerique.jpg" alt="">
-            <p style="text-align: center;">Image représentant la fresque du numérique que j'ai pu réaliser au sein de l'entreprise Logipro</p>
+        <div class="col-md-6 mb-4 wow zoomIn">
+          <div class="img-place" data-src="assets/img/Main_Page/FresqueNumerique.jpg" data-fancybox data-i18n-caption="nr.img2.fancybox" data-caption="<h5 class='fg-theme'>Fresque du Numérique</h5> <p>Atelier Fresque du Numérique réalisé au sein de l'entreprise Logipro</p>">
+            <img class="img-red-style" src="assets/img/Main_Page/FresqueNumerique.jpg" alt="Atelier Fresque du Numérique réalisé chez Logipro" style="width: 100%; height: 320px; object-fit: cover;">
+            <p class="mt-2 text-muted" style="text-align: center;" data-i18n="nr.img2.caption">Atelier Fresque du Numérique réalisé au sein de l’entreprise Logipro</p>
           </div>
         </div>
       </div>
     </div>
+  </div>
   <!-- End Numérique responsable -->
 
-
   <!-- Parcours -->
-  <div class="add-padding-skills-nr-parcours" id="parcours" style="scroll-margin-top: 1092px;"></div> <!-- je ne comprend pas comment cela peux marcher mais le décalage s'applique que si on utilise l'ancre depuis la page plan du site -->
-  <div class="container pt-5" id="test">
-  <div class="text-center wow fadeInUp">
-    <div class="badge badge-subhead">Parcours</div>
-  </div>
-  <div class="row">
-    <div class="col-md-6 wow fadeInRight">
-      <h2 class="fw-normal">formation</h2>
-      <ul class="timeline mt-4 pr-md-5">
-        <li>
-          <div class="title">2022 - current</div>
-          <div class="details">
-            <h5>BUT INFORMATIQUE GRAPHIQUE</h5>
-            <small class="fg-theme">IUT Clermont-Auvergne, site du Puy-en-Velay (43)</small>
-            <p>Approfondissement des compétences en conception graphique et développement informatique.</p>
-          </div>
-        </li>
-        <li>
-          <div class="title">2019 - 2022</div>
-          <div class="details">
-            <h5>BACCALAURÉAT GÉNÉRALE <h6>(MENTION : BIEN)</h6></h5>
-            <small class="fg-theme">Lycée publique Simone Weil, Le Puy-en-Velay (43)</small>
-            <p>Spécialités Numérique et Sciences Informatiques (NSI) et Mathématiques <br> Options biotechnologie et étude comportemental du Blol</p>
-          </div>
-        </li>
-      </ul>
-    </div>
+  <div class="vg-page section-anchor py-5" id="parcours">
+    <div class="container">
+      <div class="text-center wow fadeInUp mb-4">
+        <div class="badge badge-subhead" data-i18n="parcours.badge">Parcours</div>
+      </div>
+      <div class="row">
+        <div class="col-md-6 wow fadeInRight">
+          <h2 class="fw-normal" data-i18n="parcours.edu.heading">Formation</h2>
+          <ul class="timeline mt-4 pr-md-5">
+            <li>
+              <div class="title" data-i18n="parcours.edu0.date">2025 - 2028</div>
+              <div class="details">
+                <h5 data-i18n="parcours.edu0.title">DIPLÔME D’INGÉNIEUR EN INFORMATIQUE (FISA)</h5>
+                <small class="fg-theme" data-i18n="parcours.edu0.place">ISIMA – Clermont Auvergne INP, Clermont-Ferrand (63)</small>
+                <p data-i18n="parcours.edu0.desc">Cycle ingénieur en alternance. Cours clés : Systèmes d’exploitation, Algorithmes &amp; Graphes, Traitement Numérique du Signal (DSP), Réseaux Sécurisés, Cryptologie.</p>
+              </div>
+            </li>
+            <li>
+              <div class="title" data-i18n="parcours.edu1.date">2022 - 2025</div>
+              <div class="details">
+                <h5 data-i18n="parcours.edu1.title">BUT INFORMATIQUE – INFORMATIQUE GRAPHIQUE</h5>
+                <small class="fg-theme" data-i18n="parcours.edu1.place">IUT Clermont-Auvergne, site du Puy-en-Velay (43)</small>
+                <p data-i18n="parcours.edu1.desc">Parcours Réalisation d’Applications : Informatique graphique, simulation 3D, algorithmes visuels et éco-conception logicielle (Green IT).</p>
+              </div>
+            </li>
+            <li>
+              <div class="title" data-i18n="parcours.edu2.date">2019 - 2022</div>
+              <div class="details">
+                <h5 data-i18n-html="parcours.edu2.title">BACCALAURÉAT GÉNÉRAL <h6>(MENTION BIEN)</h6></h5>
+                <small class="fg-theme" data-i18n="parcours.edu2.place">Lycée public Simone Weil, Le Puy-en-Velay (43)</small>
+                <p data-i18n-html="parcours.edu2.desc">Spécialités Numérique et Sciences Informatiques (NSI) et Mathématiques.<br>Options Biotechnologies et étude comportementale du Blob (partenariat CNES).</p>
+              </div>
+            </li>
+          </ul>
+        </div>
 
-    <div class="col-md-6 wow fadeInRight" data-wow-delay="200ms">
-      <h2 class="fw-normal">Experience</h2>
-      <ul class="timeline mt-4 pr-md-5">
-        <li>
-          <div class="title">2024 - Current</div>
-          <div class="details">
-            <h5>Développement logiciel</h5>
-            <small class="fg-theme">Logapro, Bourgoin Jallieu (38) (alternance)</small>
-            <p>Portage du logiciel interne de l'entreprise de GDI+ à <b>Direct2D</b> avec le C++, dans le but d'ajouter la fonctionnalité de traitement des fichiers avec l'extension ".svg".</p></div> 
-        </li>
-        <li>
-          <div class="title">2024 - 2024</div>
-          <div class="details">
-            <h5>Développement logiciel</h5>
-            <small class="fg-theme">Logipro, Le Puy-en-Velay (43) (stage)</small>
-            <p>Développement d'un projet nommé <b>Drive Manager</b>, qui est un micro service de gestion de drive sécurisé.</p>
-          </div>
-        </li>
-      </ul>
-    </div>
-  </div>
-</div> <!-- End Parcours -->
-  
-
-  
-<!-- Contact --> 
-<div class="add-padding-about-project-contact" id="contact" style="scroll-margin-top: 1092px;"></div>
-<div class="vg-page" > </div>
-  <div class="container-fluid">
-    <div class="text-center wow fadeInUp">
-      <div class="badge badge-subhead">Contact</div>
-    </div>
-    <h1 class="text-center fw-normal wow fadeInUp">Entrer en contact</h1>
-    <div class="row add-bottom-space">
-      <div class="col-lg-7 px-0 pr-lg-3 wow zoomIn">
-        <div class="vg-maps">
-          <div id="google-maps" style="width: 100%; height: 100%;"></div>
+        <div class="col-md-6 wow fadeInRight" data-wow-delay="200ms">
+          <h2 class="fw-normal" data-i18n="parcours.exp.heading">Expérience</h2>
+          <ul class="timeline mt-4 pr-md-5">
+            <li>
+              <div class="title" data-i18n="parcours.exp0.date">2025 - 2028</div>
+              <div class="details">
+                <h5 data-i18n="parcours.exp0.title">Data &amp; Statistical Analyst – Automatisation</h5>
+                <small class="fg-theme" data-i18n="parcours.exp0.place">CAF de la Haute-Loire, Le Puy-en-Velay (43) (alternance)</small>
+                <p data-i18n-html="parcours.exp0.desc">Ingénierie de pipelines ETL scalables sous <b>Databricks</b> et <b>PySpark</b>, déploiement de tableaux de bord <b>Power BI</b> temps réel pour la direction et automatisation de workflows financiers via <b>Power Automate</b>.</p>
+              </div>
+            </li>
+            <li>
+              <div class="title" data-i18n="parcours.exp1.date">2024 - 2025</div>
+              <div class="details">
+                <h5 data-i18n="parcours.exp1.title">Ingénieur Logiciel</h5>
+                <small class="fg-theme" data-i18n="parcours.exp1.place">Logapro (Plateforme CATS), Bourgoin-Jallieu (38) (alternance)</small>
+                <p data-i18n-html="parcours.exp1.desc">Migration du moteur de rendu de supervision industrielle de GDI+ vers <b>Direct2D</b> en C++ (accélération GPU), mise en cache mémoire d’assets vectoriels <code>.svg</code> et déploiements logiciels sur sites clients.</p>
+              </div>
+            </li>
+            <li>
+              <div class="title" data-i18n="parcours.exp2.date">Avr - Juin 2024</div>
+              <div class="details">
+                <h5 data-i18n="parcours.exp2.title">Stagiaire Ingénieur Logiciel</h5>
+                <small class="fg-theme" data-i18n="parcours.exp2.place">Logipro, Le Puy-en-Velay (43) (stage)</small>
+                <p data-i18n-html="parcours.exp2.desc">Développement en PHP du microservice cloud sécurisé <b>Drive Manager</b> (stockage distribué, permissions, métadonnées) selon les pratiques <b>DDD, TDD et BDD</b>.</p>
+              </div>
+            </li>
+          </ul>
         </div>
       </div>
-      <div class="col-lg-5">
-        <form id="contactForm" class="vg-contact-form" method="POST" action="assets\MailSenderScript\contact.php">
+    </div>
+  </div> <!-- End Parcours -->
+
+  <!-- Contact -->
+  <div class="vg-page section-anchor py-5" id="contact">
+    <div class="container">
+      <div class="text-center wow fadeInUp">
+        <div class="badge badge-subhead" data-i18n="contact.badge">Contact</div>
+      </div>
+      <h1 class="text-center fw-normal wow fadeInUp mb-4" data-i18n="contact.heading">Entrer en contact</h1>
+      <div class="contact-card-wrapper wow fadeInUp">
+        <div class="contact-info-pills">
+          <a href="mailto:romain.malosse43@icloud.com" class="contact-pill">
+            <span class="ti-email fg-theme"></span> romain.malosse43@icloud.com
+          </a>
+          <span class="contact-pill">
+            <span class="ti-location-pin fg-theme"></span> Le Puy-en-Velay / Clermont-Ferrand
+          </span>
+          <a href="https://www.linkedin.com/in/romain-malosse/" target="_blank" rel="noopener noreferrer" class="contact-pill">
+            <span class="ti-linkedin fg-theme"></span> LinkedIn
+          </a>
+        </div>
+
+        <form id="contactForm" class="vg-contact-form" novalidate>
           <div class="form-row">
-            <div class="col-12 mt-3 wow fadeInUp">
-              <input class="form-control" type="text" name="Name" id="name" placeholder="Prénom">
+            <div class="col-12 mt-3">
+              <input class="form-control" type="text" name="name" id="name" placeholder="Votre nom" data-i18n-placeholder="contact.name" required>
             </div>
-            <div class="col-6 mt-3 wow fadeInUp">
-              <input class="form-control" type="text" name="Email" id="email" placeholder="Adresse mail">
+            <div class="col-md-6 mt-3">
+              <input class="form-control" type="email" name="email" id="email" placeholder="Adresse e-mail" data-i18n-placeholder="contact.email" required>
             </div>
-            <div class="col-6 mt-3 wow fadeInUp">
-              <input class="form-control" type="text" name="Subject" id="subject" placeholder="Sujet">
+            <div class="col-md-6 mt-3">
+              <input class="form-control" type="text" name="subject" id="subject" placeholder="Sujet" data-i18n-placeholder="contact.subject" required>
             </div>
-            <div class="col-12 mt-3 wow fadeInUp">
-              <textarea class="form-control" name="Message" id="message" rows="7" placeholder="Entrer votre message ici."></textarea>
+            <div class="col-12 mt-3">
+              <textarea class="form-control" name="message" id="message" rows="6" placeholder="Entrez votre message ici..." data-i18n-placeholder="contact.message" required></textarea>
             </div>
-            <button type="button" class="btn btn-theme mt-3 wow fadeInUp ml-1" onclick="deleteTextContactForm()">Envoyer le message</button>
+            <!-- Anti-spam honeypot for FormSubmit -->
+            <input type="text" name="_honey" id="contactHoney" style="display:none" tabindex="-1" autocomplete="off">
+            <div class="col-12 text-center mt-3">
+              <button type="submit" id="contactSubmitBtn" class="btn btn-theme px-5" data-i18n="contact.send">Envoyer le message</button>
+            </div>
           </div>
         </form>
-        <div id="contactAlertMessage" style="display: none;" class="alert alert-danger mt-3">
-          Veuillez remplir tous les champs avant d'envoyer le message.
+
+        <div id="contactAlertMessage" style="display: none;" class="alert alert-danger mt-3" data-i18n="contact.alertEmpty">
+          Veuillez remplir tous les champs avant d’envoyer le message.
         </div>
-        <div id="contactErrorMessage" style="display: none;" class="alert alert-danger mt-3">
-          Cette fonctionnalité n'est pas prise en charge par l'hébergeur.
+        <div id="contactEmailAlert" style="display: none;" class="alert alert-danger mt-3" data-i18n="contact.alertEmail">
+          Veuillez saisir une adresse e-mail valide.
+        </div>
+        <div id="contactErrorMessage" style="display: none;" class="alert alert-danger mt-3" data-i18n="contact.alertError">
+          Une erreur réseau est survenue lors de l’envoi. Vous pouvez m’écrire directement à romain.malosse43@icloud.com.
+        </div>
+        <div id="contactSuccessMessage" style="display: none;" class="alert-success-custom mt-3" data-i18n="contact.alertSuccess">
+          Votre message a bien été envoyé ! Je vous répondrai dans les plus brefs délais.
         </div>
       </div>
     </div>
   </div>
- <!-- End Contact -->
+  <!-- End Contact -->
 
   <!-- Footer -->
-<div class="vg-footer">
-  <div class="container">
-    <div class="row">
-      <div class="col-lg-4 py-3 responsive">
-        <div class="footer-info">
-          <p>Où me trouver ?</p>
-          <hr class="divider">
-          <p class="fs-large fg-white"> Aiguilhe, 43000 France</p>
+  <div class="vg-footer">
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-4 py-3 responsive">
+          <div class="footer-info">
+            <p data-i18n="footer.whereQuestion">Où me trouver ?</p>
+            <hr class="divider">
+            <p class="fs-large fg-white">Le Puy-en-Velay / Clermont-Ferrand, France</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3 py-3" style="display: flex; justify-content: center; margin-right: 6vw;">
+          <div class="float-lg-right">
+            <p data-i18n="footer.follow">Me suivre</p>
+            <hr class="divider">
+            <ul class="list-unstyled">
+              <li><a href="https://www.linkedin.com/in/romain-malosse/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+              <li><a href="https://github.com/malosseRomain" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3 py-3">
+          <div class="float-lg-right">
+            <p data-i18n="footer.contact">Me contacter</p>
+            <hr class="divider">
+            <ul class="list-unstyled">
+              <li><a href="mailto:romain.malosse43@icloud.com">romain.malosse43@icloud.com</a></li>
+              <li>+33 6 03 26 48 48</li>
+            </ul>
+          </div>
         </div>
       </div>
-      <div class="col-md-6 col-lg-3 py-3" style="display: flex; justify-content: center; margin-right: 6vw;">
-        <div class="float-lg-right">
-          <p>Me suivre</p>
-          <hr class="divider">
-          <ul class="list-unstyled">
-            <li><a href="https://www.linkedin.com/in/romain-malosse/" target="_blank">LinkedIn</a></li>
-            <li><a href="https://github.com/malosseRomain" target="_blank">Github</a></li>
-          </ul>
+      <div class="col-12">
+        <div class="text-center mb-0 mt-4">
+          <a href="html/Plan_du_site.html" class="btn-site-map btn-link" data-i18n="footer.sitemap">Plan du site</a> |
+          <a href="html/Mention_legale.html" class="btn-legal-notice btn-link" data-i18n="footer.legal">Mentions légales</a>
         </div>
-      </div>
-      <div class="col-md-6 col-lg-3 py-3">
-        <div class="float-lg-right">
-          <p>Me contacter</p>
-          <hr class="divider">
-          <ul class="list-unstyled">
-            <li>romain.malosse43@icloud.com</li>
-            <!-- <li>06 03 26 48 </li> -->
-          </ul>
-        </div>
+        <p class="text-center mb-0 mt-4" data-i18n="footer.copyright2026">Copyright &copy;2026 Romain Malosse. Tous droits réservés.</p>
       </div>
     </div>
-    <div class="col-12">
-      <div class="text-center mb-0 mt-4">
-        <a href="html/Plan_du_site.html" class="btn-site-map btn-link" target="_blank">Plan du site</a> | 
-        <a href="html/Mention_legale.html" class="btn-legal-notice btn-link" target="_blank">Mentions légales</a>
-      </div>
-      <p class="text-center mb-0 mt-4">Copyright &copy;2025. Tout droits réservés.</p>
-    </div>
-  </div>
-</div> <!-- End footer -->
+  </div> <!-- End footer -->
 
- 
   <script src="assets/js/jquery-3.5.1.min.js"></script>
-    
   <script src="assets/js/bootstrap.bundle.min.js"></script>
-    
   <script src="assets/vendor/owl-carousel/owl.carousel.min.js"></script>
-      
   <script src="assets/vendor/isotope/isotope.pkgd.min.js"></script>
-    
   <script src="assets/vendor/nice-select/js/jquery.nice-select.min.js"></script>
-    
   <script src="assets/vendor/fancybox/js/jquery.fancybox.min.js"></script>
-
   <script src="assets/vendor/wow/wow.min.js"></script>
-
   <script src="assets/vendor/animateNumber/jquery.animateNumber.min.js"></script>
-
   <script src="assets/vendor/waypoints/jquery.waypoints.min.js"></script>
-
-  <script src="assets/js/google-maps.js"></script>
-    
   <script src="assets/js/topbar-virtual.js"></script>
-
   <script src="assets/js/CvModalChanges.js"></script>
-
+  <script src="assets/js/i18n.js"></script>
   <script src="assets/js/ContactForm.js"></script>
-
   <script src="assets/js/KeepScrollPos.js"></script>
-
-  <script async defer src="https://maps.googleapis.com/maps/api/js?key=AIzaSyAIA_zqjFMsJM_sxP9-6Pde5vVCTyJmUHM&callback=initMap"></script>
-
 </body>
 </html>

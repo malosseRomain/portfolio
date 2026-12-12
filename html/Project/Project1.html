@@ -1,13 +1,13 @@
 
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
     <head>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         
         <meta http-equiv="X-UA-Compatible" content="ie=edge">
             
-        <title>Projet Ascii Art</title>
+        <title data-i18n="title.p1">Projet Ascii Art</title>
         
         <link rel="shortcut icon" href="../../assets/favicon.ico" type="image/x-icon">
 
@@ -38,27 +38,30 @@
         <div class="vg-page page-home page-project" id="home" style="background-image: url(../../assets/img/bg_image_1.jpg); background-size: cover; background-repeat: no-repeat; background-position: center center;">        <!-- Navbar -->
             <div class="navbar navbar-expand-lg navbar-dark sticky">
             <div class="container">
-                <a href="" class="navbar-brand">Ascii Art</a>
+                <a href="../../index.html" class="navbar-brand" data-i18n="p1.brand">ASCII Art</a>
                 <button class="navbar-toggler" data-toggle="collapse" data-target="#main-navbar" aria-expanded="true">
                 <span class="ti-menu"></span>
                 </button>
                 <div class="collapse navbar-collapse" id="main-navbar">
                 <ul class="navbar-nav center">
                     <li class="nav-item">
-                        <a class="nav-link nav-color" id="prevProject"><i class="fas fa-arrow-left"></i> précédent</a>
+                        <a class="nav-link nav-color" id="prevProject" data-i18n-html="proj.prev"><i class="fas fa-arrow-left"></i> précédent</a>
                     </li>
                     <li class="nav-item">
-                        <a class="nav-link nav-color-home" id="backToHome">projet</a>
+                        <a class="nav-link nav-color-home" id="backToHome" href="../../index.html#projets" data-i18n="proj.center">projets</a>
                     </li>
                     <li class="nav-item">
-                        <a class="nav-link nav-color" id="nextProject">suivant <i class="fas fa-arrow-right"></i></a>
+                        <a class="nav-link nav-color" id="nextProject" data-i18n-html="proj.next">suivant <i class="fas fa-arrow-right"></i></a>
                     </li>
                 </ul>
-                <button class="btn btn-fab btn-theme no-shadow alignment">RM</button>
-                <!-- Exemple de bouton de retour sur index.html -->
-                <a href="../../index.html" class="nav-link nav-color close-icon">
+                <div class="lang-switch" role="group" aria-label="Language switcher">
+                    <button type="button" class="lang-btn active" data-lang="fr" title="Français">FR</button>
+                    <button type="button" class="lang-btn" data-lang="en" title="English">EN</button>
+                </div>
+                <button class="btn btn-fab btn-theme no-shadow">RM</button>
+                <a href="../../index.html#projets" class="nav-link nav-color close-icon">
                     <i class="fas fa-times fa-2x"></i>
-                    <span class="tooltip-text">Fermer les détails du projet</span>
+                    <span class="tooltip-text" data-i18n="proj.closeTooltip">Fermer les détails du projet</span>
                 </a>
                 </div>
             </div>
@@ -66,12 +69,12 @@
 
         <!-- Main content section -->
         <div class="main-content">
-            <h1 class="wow fadeInDown">Conception d'un programme de traitement d'images permettant de les transformer en ASCII Art.</h1>
+            <h1 class="wow fadeInDown" data-i18n="p1.h1">Conception d'un programme de traitement d'images permettant de les transformer en ASCII Art.</h1>
             <div class="container">
                 <div class="grid-container">
                     <div class="line-container">
                         <div class="text-container left wow fadeInLeft">
-                            <p>
+                            <p data-i18n-html="p1.block1">
                                 Le but de ce projet consiste à satisfaire les besoins d’un client, en créant un programme. 
                                 <br><br>À travers ce projet, j’ai donc développé un programme en langage C++, qui permet de convertir une image en noir et blanc, en ASCII Art. 
                                 <br><br>Cette technique implique la substitution de chaque pixel de l'image d'origine par un caractère numérique du clavier, choisi dans la console lorsqu'on lance le programme. Ceci vas créer une palette répertoriant ces caractères numériques . 
@@ -80,8 +83,8 @@
                         </div>
                         <div class="image-container wow zoomIn">
                             <div class="img-place img-right" data-src="../../assets/img/Projetcs/Project1/Img1.png" data-fancybox>
-                                <img class="img-project" src="../../assets/img/Projetcs/Project1/Img1.png" alt="">
-                                <p style="text-align: center;">Image de base avant le passage dans le logiciel de traitement</p>
+                                <img class="img-project" src="../../assets/img/Projetcs/Project1/Img1.png" alt="Image originale avant conversion ASCII Art">
+                                <p style="text-align: center;" data-i18n="p1.img1">Image de base avant le passage dans le logiciel de traitement</p>
                             </div>
                         </div>
                     </div>
@@ -89,12 +92,12 @@
                     <div class="line-container" id="line-container-reverse">
                         <div class="image-container wow zoomIn">
                             <div class="img-place img-left" data-src="../../assets/img/Projetcs/Project1/Img2.png" data-fancybox>
-                                <img class="img-project" src="../../assets/img/Projetcs/Project1/Img2.png" alt="">
-                                <p style="text-align: center;">Image transformée en Ascii Art par le logiciel</p>
+                                <img class="img-project" src="../../assets/img/Projetcs/Project1/Img2.png" alt="Rendu de l'image convertie en ASCII Art dans la console">
+                                <p style="text-align: center;" data-i18n="p1.img2">Image transformée en ASCII Art par le logiciel</p>
                             </div>
                         </div>
                         <div class="text-container wow fadeInRight">
-                            <p>
+                            <p data-i18n-html="p1.block2">
                                 Pour cet exemple nous avons la palette de caractères numériques suivante : 
                                 <br>"WW" ; "ww" ; "ll" ; "ii" ; "::" ; ",," ; ".."
                                 <br><br>Pour obtenir le résultat attendu à ce projet, j'ai fait face à plusieurs étapes.
@@ -107,7 +110,7 @@
                     </div>
                     <div class="line-container">
                         <div class="text-container wow fadeInLeft">
-                            <p>
+                            <p data-i18n-html="p1.block3">
                                 Également, en plus de l’exécution dans la console, le programme crée un fichier texte en parallèle et y stock le résultat de l’image convertie en ASCII Art.
                                 <br><br>En suivant le même exemple que ci-dessus voilà le résultat du fichier texte obtenue avec l'image en ascii art :
                                 <br><br>Mais pour satisfaire le besoin client, il a fallu rendre accessible à n'importe qui ce programme. Pour cela je lui ai permis de directement demander à l'utilisateur quelle image il veux convertir.
@@ -115,14 +118,14 @@
                         </div>
                         <div class="image-container wow zoomIn">
                             <div class="img-place img-right" data-src="../../assets/img/Projetcs/Project1/Img3.png" data-fancybox>
-                                <img class="img-project" src="../../assets/img/Projetcs/Project1/Img3.png" alt="">
-                                <p style="text-align: center;">Image enregistrer sous forme de fichier texte</p>
+                                <img class="img-project" src="../../assets/img/Projetcs/Project1/Img3.png" alt="Fichier texte généré contenant l'image en ASCII Art">
+                                <p style="text-align: center;" data-i18n="p1.img3">Image enregistrée sous forme de fichier texte</p>
                             </div>
                         </div>
                     </div>
                 </div>
 
-                <p class="conclusion">
+                <p class="conclusion" data-i18n-html="p1.conclusion">
                     Ce projet m'a permis de mobiliser de nombreuses compétences. En effet, pour réaliser ce programme, il était essentiel d'avoir des compétences en manipulation d'images et de fichiers via un algorithme. Cela impliquait donc les capacités de traitement et d'utilisation d’un fichier, comme lire son contenu, créer un nouveau fichier pour y stocker ces informations etc...
                     <br>Mais aussi d’en obtenir de nouvelles, car pour ce qui est du traitement d'images, je n'en avais encore jamais fait. J’ai donc dû apprendre comment lire spécifiquement un fichier image et récupérer les valeurs de chaque pixel puis de les traiter en fonction d'une palette de caractères.
                     <br>Je pense que globalement mon programme répond au besoin client. Cependant, il reste encore des éléments à corriger et améliorer ainsi que des fonctionnalités à rajouter. Par exemple, je pourrais ajouter la possibilité de réduire la taille de l'image finale ou permettre à l’utilisateur d’insérer sa propre palette. Ce sont des fonctions auxquelles je n’ai pas eu le temps de réfléchir ou que je n’ai pas eu le temp de réussir à implémenter de ce fait je sais que mon programme reste encore grandement améliorable.
@@ -130,47 +133,47 @@
             </div>
         </div>
         <div class="button-container">
-            <a href="../../assets/projectsToDownload/Projet_Askii_Art.zip" class="btn btn-theme-outline" download>
-                Télécharger le projet
+            <a href="../../assets/projectsToDownload/Projet_Askii_Art.zip" class="btn btn-theme-outline" download data-i18n-html="proj.downloadZip">
+                <i class="fas fa-download"></i> Télécharger le projet (.zip)
             </a>
         </div>
 
         <!-- Footer -->
         <div class="vg-footer vg-footer-project-page">
-            <h2 class="text-center">Portfolio MALOSSE Romain</h2>
+            <h2 class="text-center" data-i18n="footer.portfolioTitle">Portfolio MALOSSE Romain</h2>
             <div class="container">
                 <div class="row">
                     <div class="col-lg-4 py-3 responsive">
                         <div class="footer-info">
-                            <p>Où me trouver</p>
+                            <p data-i18n="footer.where">Où me trouver</p>
                                 <hr class="divider">
-                            <p class="fs-large fg-white" style="text-align: left;"> Le-Puy-en-Velay, 43000 Aiguilhe France</p>
+                            <p class="fs-large fg-white" style="text-align: left;">Le Puy-en-Velay / Clermont-Ferrand, France</p>
                         </div>
                     </div>
                     <div class="col-md-6 col-lg-3 py-3" style="display: flex; justify-content: center;">
                     <div class="float-lg-right">
-                        <p>Me suivre</p>
+                        <p data-i18n="footer.follow">Me suivre</p>
                         <hr class="divider">
                         <ul class="list-unstyled">
-                        <li><a href="https://www.linkedin.com/in/romain-malosse/" target="_blank">LinkedIn</a></li>
-                        <li><a href="https://github.com/malosseRomain" target="_blank">Github</a></li>
+                        <li><a href="https://www.linkedin.com/in/romain-malosse/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+                        <li><a href="https://github.com/malosseRomain" target="_blank" rel="noopener noreferrer">GitHub</a></li>
                         </ul>
                     </div>
                     </div>
                     <div class="col-md-6 col-lg-3 py-3">
                     <div class="float-lg-right">
-                        <p>Me contacter</p>
+                        <p data-i18n="footer.contact">Me contacter</p>
                         <hr class="divider">
                         <ul class="list-unstyled">
-                        <li>romain.malosse43@icloud.com</li>
-                        <li>+603264848</li>
+                        <li><a href="mailto:romain.malosse43@icloud.com">romain.malosse43@icloud.com</a></li>
+                        <li>+33 6 03 26 48 48</li>
                             </ul>
                     </div>
                     </div>
                 </div>
                 <div class="row justify-content-center mt-3">
                     <div class="col-12">
-                        <p class="text-center mb-0 mt-4">Copyright &copy;2024. Tout droits réservés.
+                        <p class="text-center mb-0 mt-4" data-i18n="footer.copyright2026">Copyright &copy;2026 Romain Malosse. Tous droits réservés.</p>
                     </div>
                 </div>
             </div>
@@ -195,6 +198,7 @@
             
         <script src="../../assets/js/topbar-virtual.js"></script>
  
-        <script src="../../assets/js/getAndSetImgHeight.js"></script>      
+        <script src="../../assets/js/getAndSetImgHeight.js"></script>
+        <script src="../../assets/js/i18n.js"></script>
     </body>
 </html>
