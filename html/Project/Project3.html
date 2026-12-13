@@ -35,11 +35,11 @@
             <span class="ti-arrow-up"></span>
         </div>
             
-        <div class="vg-page page-home page-project" id="home" style="background-image: url(../../assets/img/bg_image_1.jpg); background-size: cover; background-repeat: no-repeat; background-position: center center;">        <!-- Navbar -->
+        <div class="vg-page page-home page-project" id="home" style="background-image: url(../../assets/img/bg_hero_custom.jpg); background-size: cover; background-repeat: no-repeat; background-position: center center;">        <!-- Navbar -->
             <div class="navbar navbar-expand-lg navbar-dark sticky" >
             <div class="container">
                 <a href="../../index.html" class="navbar-brand width" data-i18n="p3.brand">Comparaison algorithmique</a>
-                <button class="navbar-toggler" data-toggle="collapse" data-target="#main-navbar" aria-expanded="true">
+                <button class="navbar-toggler" data-toggle="collapse" data-target="#main-navbar" aria-expanded="false">
                 <span class="ti-menu"></span>
                 </button>
                 <div class="collapse navbar-collapse" id="main-navbar">
@@ -59,7 +59,7 @@
                     <button type="button" class="lang-btn active" data-lang="fr" title="Français">FR</button>
                     <button type="button" class="lang-btn" data-lang="en" title="English">EN</button>
                 </div>
-                <button class="btn btn-fab btn-theme no-shadow">RM</button>
+                <a href="../../index.html" class="btn btn-fab btn-theme no-shadow" aria-label="Accueil">RM</a>
                 <a href="../../index.html#projets" class="nav-link nav-color close-icon">
                     <i class="fas fa-times fa-2x"></i>
                     <span class="tooltip-text" data-i18n="proj.closeTooltip">Fermer les détails du projet</span>
@@ -75,11 +75,11 @@
                 <div class="grid-container">
                     <div class="line-container">
                         <div class="text-container left wow fadeInLeft">
-                            <p data-i18n-html="p3.block1">
+                            <div data-i18n-html="p3.block1">
                                 Ce projet a pour but d’implémenter un programme en C++ permettant de comparer différents algorithmiques qui servent à trier des tableaux de valeurs. 
                                 <br><br>Les algorithmes à implémenter sont le tri par sélection, le tri à bulles, le tri à bulles optimisé, le tri à peigne et le tri rapide mais également d’autres algorithmes de notre choix.
                                 <br><br>L'objectif est de mesurer et comparer les performances de chaque algorithme en termes de efficacités et vitesses d'exécution (en nombre de comparaisons) et en complexité algorithmique, pour déterminer quel algorithme est le plus adapté en fonction des spécificités des données d'entrée et des objectifs à atteindre.
-                            </p>
+                            </div>
                         </div>
                         <div class="image-container wow zoomIn">
                             <div class="img-place img-right" data-src="../../assets/img/Projetcs/Project3/AffichageConsole.png" data-fancybox>
@@ -96,7 +96,7 @@
                             </div>
                         </div>
                         <div class="text-container right wow fadeInRight">
-                            <p data-i18n-html="p3.block2">
+                            <div data-i18n-html="p3.block2">
                                 Tout d’abord pour cela, un fichier contenant un ensemble de fonctions pour faire des tests comme une fonction de vérification de tri nous a été donné. 
                                 Ensuite, nous avons donc implémenté tous les tris demandés ainsi que d’autres de notre choix à partir du pseudo code trouvé sur Wikipédia. Mais nous avons aussi dû trouver la complexité algorithmique O(n), de chacun des tris.
 
@@ -113,7 +113,7 @@
                                 Enfin, cette courbe pour déterminer visuellement leur allure (à un facteur constant près).
 
                                 <br><br>Voici ce que cela donne sur certaines parties du tableau :
-                            </p>
+                            </div>
                         </div>
                     </div>
                     <div class="line-container">
@@ -136,10 +136,10 @@
                         </div>
                     </div>  
                 </div>
-                <p class="conclusion" data-i18n-html="p3.conclusion">
+                <div class="conclusion" data-i18n-html="p3.conclusion">
                     Je pense avoir bien réussi ce projet bien que certain point n’ont pas totalement était appréhender ou d’autres reste à améliorer, comme la vérification de chaque algorithme de tri que nous avons oublié d’effectuer.
                     <br> Mais aussi la clarté de mes graphiques qui reste à revoir car les données ne sont pas assez précises pour être bien étudiées.
-                </p>
+                </div>
             </div>
         </div>
         <div class="button-container">
@@ -150,12 +150,12 @@
 
         <!-- Footer -->
         <div class="vg-footer vg-footer-project-page">
-            <h2 class="text-center" data-i18n="footer.portfolioTitle">Portfolio MALOSSE Romain</h2>
+            <h2 class="text-center" data-i18n="footer.portfolioTitle">Portfolio – Romain Malosse</h2>
             <div class="container">
                 <div class="row">
                     <div class="col-lg-4 py-3 responsive">
                         <div class="footer-info">
-                            <p data-i18n="footer.where">Où me trouver</p>
+                            <p data-i18n="footer.whereQuestion">Où me trouver ?</p>
                                 <hr class="divider">
                             <p class="fs-large fg-white" style="text-align: left;">Le Puy-en-Velay / Clermont-Ferrand, France</p>
                         </div>
@@ -176,7 +176,7 @@
                         <hr class="divider">
                         <ul class="list-unstyled">
                         <li><a href="mailto:romain.malosse43@icloud.com">romain.malosse43@icloud.com</a></li>
-                        <li>+33 6 03 26 48 48</li>
+                        <li><a href="../../index.html#contact" data-i18n="footer.contactFormLink">Formulaire de contact</a></li>
                             </ul>
                     </div>
                     </div>

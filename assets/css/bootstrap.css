@@ -4712,32 +4712,54 @@ input[type="button"].btn-block {
 }
 
 .close-icon {
-  position: absolute;
-  right: -5px;
-  top: 50%;
-  transform: translateY(-50%);
-  color: #fff; /* Couleur de l'icône */
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 42px;
+  height: 42px;
+  margin-left: 14px;
+  padding: 0 !important;
+  border-radius: 50%;
+  background-color: rgba(255, 255, 255, 0.12);
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  color: #fff !important;
+  flex-shrink: 0;
+  transition: background-color 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
+}
+
+.close-icon i {
+  font-size: 1.2rem;
+  line-height: 1;
 }
 
 .close-icon:hover {
-  color: #ff0000; /* Couleur de l'icône au survol */
+  background-color: #ef3724;
+  border-color: #ef3724;
+  color: #fff !important;
+  transform: scale(1.06);
 }
 
 .tooltip-text {
   visibility: hidden;
-  width: 140px;
-  background-color: black;
+  white-space: nowrap;
+  width: max-content;
+  max-width: 240px;
+  background-color: rgba(23, 25, 37, 0.95);
   color: #fff;
   text-align: center;
   border-radius: 6px;
-  padding: 5px 0;
+  padding: 6px 12px;
+  font-size: 12.5px;
+  font-weight: 500;
   position: absolute;
-  z-index: 1;
-  bottom: -75px;
-  left: 10%;
+  z-index: 1050;
+  top: calc(100% + 10px);
+  right: 0;
   opacity: 0;
-  transform: translateX(-75%);
-  transition: opacity 0.3s;
+  pointer-events: none;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.28);
+  transition: opacity 0.2s ease;
 }
 
 .close-icon:hover .tooltip-text {

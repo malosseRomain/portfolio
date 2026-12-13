@@ -1,12 +1,51 @@
 $(function() {
+  window.equalizeProjectCards = function() {
+    var captions = document.querySelectorAll('.gridder .grid-item .img-caption');
+    if (!captions.length) return;
+    captions.forEach(function(el) {
+      el.style.height = 'auto';
+    });
+    if (window.innerWidth < 768) return;
+    var maxH = 0;
+    captions.forEach(function(el) {
+      if (el.offsetParent !== null && el.offsetHeight > maxH) {
+        maxH = el.offsetHeight;
+      }
+    });
+    if (maxH > 0) {
+      captions.forEach(function(el) {
+        el.style.height = maxH + 'px';
+      });
+    }
+  };
+
+  window.equalizeProjectCards();
+
   var $grid = $('.gridder').isotope({
     itemSelector: '.grid-item',
+    layoutMode: 'fitRows',
     percentPosition: true
   });
+
+  var relayoutTimer = null;
+  function refreshProjectGrid() {
+    window.equalizeProjectCards();
+    if ($grid.length && $grid.data('isotope')) {
+      $grid.isotope('layout');
+    }
+  }
+
+  $(window).on('load', refreshProjectGrid);
+  $(window).on('resize', function() {
+    clearTimeout(relayoutTimer);
+    relayoutTimer = setTimeout(refreshProjectGrid, 80);
+  });
+  $('.gridder img').on('load', refreshProjectGrid);
   
   // filter items on button click
   $('.filterable-button').on( 'click', 'button', function() {
     var filterValue = $(this).attr('data-filter');
+    window.equalizeProjectCards();
     $grid.isotope({ filter: filterValue });
   });
   
@@ -69,97 +108,153 @@ $(function() {
 
 $(document).ready(function () {
   
-  /* Sticky nvigation */
-  
+  /* Permanent fixed navigation & active section scrollspy */
   var sticky = {
     $sticky: $('.sticky'),
     offsets: [],
     targets: [],
-    stickyTop: null,
-    
+
     set: function () {
       var self = this;
-      
       var windowTop = Math.floor($(window).scrollTop());
-      
+
       self.offsets = [];
       self.targets = [];
-      
-      // Get current top position of sticky element
-      self.stickyTop = self.$sticky.data('offset') ? self.$sticky.css('position', 'absolute').data('offset') : self.$sticky.css('position', 'absolute').offset().top;
-      
-      // Cache all targets and their top positions
-      self.$sticky.find('a').map(function () {
+
+      self.$sticky.css({ position: 'fixed', top: 0 });
+
+      // Cache all section targets and their top positions
+      self.$sticky.find('.navbar-nav > .nav-item > a').map(function () {
         var $el = $(this),
-        href = $el.data('target') || $el.attr('href'),
-        $href = /^#./.test(href) && $(href);
-        
+          href = $el.data('target') || $el.attr('href'),
+          $href = /^#./.test(href) && $(href);
+
         return $href && $href.length && $href.is(':visible') ? [[$href[0].getBoundingClientRect().top + windowTop, href]] : null;
       })
-      .sort(function (a, b) { return a[0] - b[0] })
+      .sort(function (a, b) { return a[0] - b[0]; })
       .each(function () {
         self.offsets.push(this[0]);
         self.targets.push(this[1]);
       });
     },
-    
+
     update: function () {
       var self = this;
-      
       var windowTop = Math.floor($(window).scrollTop());
-      var $stickyLinks = self.$sticky.find('.navbar-nav .nav-item').removeClass('active');
-      var stickyPosition = 'fixed';
+      var $stickyLinks = self.$sticky.find('.navbar-nav > .nav-item').removeClass('active');
       var currentIndex = 0;
-      
-      // Toggle fixed position depending on visibility
-      if ($(window).width() < 800 || $(window).height() < 500 || self.stickyTop > windowTop) {
-        stickyPosition = 'absolute';
-        self.$sticky.removeClass('floating');
-        
-      } else {
-        
-        for (var i = self.offsets.length; i--;) {
-          if (windowTop >= self.offsets[i] - 2 && (self.offsets[i + 1] === undefined || windowTop <= self.offsets[i + 1] + 2)) {
-            currentIndex = i;
-            
-            break;
-          }
-        }
-        
-      }
-      
-      self.$sticky.css({ 'position': stickyPosition});
-      
-      if(stickyPosition == 'absolute') {
-        self.$sticky.removeClass('floating');
-      }
-      else {
+
+      self.$sticky.css({ position: 'fixed', top: 0 });
+      if (windowTop > 20) {
         self.$sticky.addClass('floating');
+      } else {
+        self.$sticky.removeClass('floating');
       }
-      
-      $stickyLinks.eq(currentIndex).addClass('active');
+
+      for (var i = self.offsets.length; i--;) {
+        if (windowTop >= self.offsets[i] - 90 && (self.offsets[i + 1] === undefined || windowTop < self.offsets[i + 1] - 90)) {
+          currentIndex = i;
+          break;
+        }
+      }
+
+      if ($stickyLinks.length) {
+        $stickyLinks.eq(currentIndex).addClass('active');
+      }
     },
-    
+
     init: function () {
       var self = this;
-      
+
       $(window).on('resize', function () {
         self.set();
-        
         self.update();
       });
-      
+
       $(window).on('scroll', function () {
         self.update();
       });
-      
+
       $(window).trigger('resize');
     }
-  }
-  
-  if($('.navbar').hasClass('sticky')) {
+  };
+
+  if ($('.navbar').hasClass('sticky')) {
     sticky.init();
   }
+
+  /* Responsive dropdown submenu (Desktop hover vs Mobile/Zoomed accordion) */
+  var $navDropdowns = $('.navbar .nav-item.dropdown');
+
+  $navDropdowns.on('mouseenter', function () {
+    if (window.innerWidth >= 992) {
+      $(this).addClass('show').find('.dropdown-menu').first().addClass('show');
+    }
+  }).on('mouseleave', function () {
+    if (window.innerWidth >= 992) {
+      $(this).removeClass('show').find('.dropdown-menu').first().removeClass('show');
+    }
+  });
+
+  $navDropdowns.children('.dropdown-toggle').on('click', function (e) {
+    if (window.innerWidth < 992) {
+      e.preventDefault();
+      e.stopImmediatePropagation();
+      var $parent = $(this).parent('.nav-item.dropdown');
+      var $menu = $parent.find('.dropdown-menu').first();
+      var isOpen = $parent.hasClass('show');
+      $parent.toggleClass('show', !isOpen);
+      $menu.toggleClass('show', !isOpen);
+      $(this).attr('aria-expanded', String(!isOpen));
+      return false;
+    }
+  });
+
+  // Close mobile collapse menu after clicking an internal section link
+  $(document).on('click', '#main-navbar a[data-animate="scrolling"]:not(.dropdown-toggle), #main-navbar .dropdown-item[data-animate="scrolling"]', function () {
+    if (window.innerWidth < 992) {
+      $('#main-navbar').collapse('hide');
+    }
+  });
+
+  // Lock background page scroll & route wheel scrolling exclusively into the unfolded header
+  var $mainNav = $('#main-navbar');
+
+  $mainNav.on('show.bs.collapse shown.bs.collapse', function () {
+    if (window.innerWidth < 992) {
+      $('body').addClass('nav-drawer-open');
+    }
+  }).on('hide.bs.collapse hidden.bs.collapse', function () {
+    $('body').removeClass('nav-drawer-open');
+  });
+
+  $(window).on('resize', function () {
+    if (window.innerWidth >= 992) {
+      $('body').removeClass('nav-drawer-open');
+    }
+  });
+
+  // Close unfolded mobile/zoomed header when clicking outside the navbar
+  $(document).on('click', function (e) {
+    if (window.innerWidth < 992 && $mainNav.hasClass('show') && !$(e.target).closest('.navbar').length) {
+      $mainNav.collapse('hide');
+    }
+  });
+
+  // Intercept wheel / trackpad scroll while header drawer or desktop dropdown is unfolded
+  window.addEventListener('wheel', function (e) {
+    var navEl = document.getElementById('main-navbar');
+    if (window.innerWidth < 992 && navEl && navEl.classList.contains('show')) {
+      e.preventDefault();
+      navEl.scrollTop += e.deltaY;
+      return;
+    }
+    var openDropdown = e.target && e.target.closest ? e.target.closest('.navbar .dropdown-menu.show') : null;
+    if (openDropdown) {
+      e.preventDefault();
+      openDropdown.scrollTop += e.deltaY;
+    }
+  }, { passive: false });
   
 });
 

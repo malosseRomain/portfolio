@@ -4,17 +4,17 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta http-equiv="X-UA-Compatible" content="ie=edge">
-  <meta name="description" content="Portfolio de Romain Malosse – Élève-Ingénieur Logiciel à l'ISIMA (Clermont Auvergne INP) & Data/Automation Analyst en alternance. C++, Python, Angular, React, MongoDB, Redis, ElasticSearch, Databricks, Docker. En recherche de stage SWE / SRE Été 2027.">
+  <meta name="description" content="Portfolio de Romain Malosse – Élève-Ingénieur en Informatique à l'ISIMA (Clermont Auvergne INP) & Apprenti Data à la CAF. Python, PySpark, Databricks, Machine Learning, C++, Angular, Big Data NoSQL, GitLab CI/CD & Docker.">
   <meta name="author" content="Romain Malosse">
 
   <!-- OpenGraph / LinkedIn Preview -->
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Romain Malosse – Software Engineer Portfolio">
-  <meta property="og:description" content="Élève-Ingénieur Informatique (ISIMA) | C++, DSP, Full-Stack Web, Data Engineering (Databricks/PySpark) & Green IT. Seeking Summer 2027 SWE / SRE Internship.">
+  <meta property="og:title" content="Romain Malosse – Computer Science & Data Engineering Portfolio">
+  <meta property="og:description" content="Élève-Ingénieur Informatique (ISIMA) & Apprenti Data (CAF) | Python, Databricks/PySpark, Machine Learning, C++, Full-Stack Web, DevOps CI/CD & Green IT.">
   <meta property="og:url" content="https://malosseromain.github.io/portfolio/">
   <meta property="og:image" content="https://malosseromain.github.io/portfolio/assets/img/Main_Page/ZzaZzam.png">
 
-  <title data-i18n="title.index">Portfolio Romain MALOSSE – Élève-Ingénieur Logiciel</title>
+  <title data-i18n="title.index">Portfolio Romain Malosse – Élève-Ingénieur Informatique &amp; Apprenti Data</title>
 
   <link rel="shortcut icon" href="assets/favicon.ico" type="image/x-icon">
   <link rel="stylesheet" type="text/css" href="assets/css/themify-icons.css">
@@ -53,7 +53,7 @@
   </div>
 
   <!-- Navbar & Hero -->
-  <div class="vg-page page-home" id="home" style="background-image: url(assets/img/bg_image_1.jpg)">
+  <div class="vg-page page-home" id="home" style="background-image: url(assets/img/bg_hero_custom.jpg); background-size: cover; background-position: center;">
     <div class="navbar navbar-expand-lg navbar-dark sticky">
       <div class="container">
         <button class="navbar-toggler" data-toggle="collapse" data-target="#main-navbar" aria-expanded="false" aria-label="Toggle navigation">
@@ -70,11 +70,15 @@
             <li class="nav-item">
               <a href="#skills" class="nav-link" data-animate="scrolling" data-i18n="nav.skills">Compétences</a>
             </li>
-            <li class="nav-item dropdown" onmouseover="this.classList.add('show'); this.querySelector('.dropdown-menu').classList.add('show');" onmouseout="this.classList.remove('show'); this.querySelector('.dropdown-menu').classList.remove('show');">
-              <a href="#projets" class="nav-link dropdown-toggle" data-animate="scrolling" data-i18n="nav.projects">Projets</a>
+            <li class="nav-item dropdown">
+              <a href="#projets" class="nav-link dropdown-toggle" data-animate="scrolling" aria-haspopup="true" aria-expanded="false" data-i18n="nav.projects">Projets</a>
               <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="#projets" data-animate="scrolling" data-i18n="nav.allProjects">Voir tous les projets</a></li>
+                <li><div class="dropdown-divider"></div></li>
                 <li><a class="dropdown-item project-link" href="html/Project/Project9.html" data-i18n="nav.p9">ZzaZzam (C++ &amp; DSP)</a></li>
                 <li><a class="dropdown-item project-link" href="html/Project/Project10.html" data-i18n="nav.p10">Big Data &amp; NoSQL (Docker)</a></li>
+                <li><a class="dropdown-item project-link" href="html/Project/Project13.html" data-i18n="nav.p13">Machine Learning &amp; Géodata DVF</a></li>
+                <li><a class="dropdown-item project-link" href="html/Project/Project12.html" data-i18n="nav.p12">CI/CD GitLab &amp; Buildah DevOps</a></li>
                 <li><a class="dropdown-item project-link" href="html/Project/Project11.html" data-i18n="nav.p11">Angular &amp; Sécurité OIDC</a></li>
                 <li><a class="dropdown-item project-link" href="html/Project/Project7.html" data-i18n="nav.p7">TetraBlock</a></li>
                 <li><a class="dropdown-item project-link" href="html/Project/Project4.html" data-i18n="nav.p4">Remindr</a></li>
@@ -83,11 +87,11 @@
                 <li><a class="dropdown-item project-link" href="html/Project/Project1.html" data-i18n="nav.p1">ASCII Art</a></li>
                 <li><a class="dropdown-item project-link" href="html/Project/Project3.html" data-i18n="nav.p3">Comparaison algorithmique</a></li>
                 <li><a class="dropdown-item project-link" href="html/Project/Project6.html" data-i18n="nav.p6">Platformer 2D</a></li>
-                <li><a class="dropdown-item project-link" href="html/Project/Project2.html" data-i18n="nav.p2">Refonte de site</a></li>
+                <li><a class="dropdown-item project-link" href="html/Project/Project2.html" data-i18n="nav.p2">Analyse UX &amp; Besoin Client</a></li>
               </ul>
             </li>
             <li class="nav-item">
-              <a href="#NR" class="nav-link" data-animate="scrolling" data-i18n="nav.nr">Green IT</a>
+              <a href="#NR" class="nav-link" data-animate="scrolling" data-i18n="nav.nr">Numérique responsable</a>
             </li>
             <li class="nav-item">
               <a href="#parcours" class="nav-link" data-animate="scrolling" data-i18n="nav.parcours">Parcours</a>
@@ -100,7 +104,7 @@
             <button type="button" class="lang-btn active" data-lang="fr" title="Français">FR</button>
             <button type="button" class="lang-btn" data-lang="en" title="English">EN</button>
           </div>
-          <button class="btn btn-fab btn-theme no-shadow" type="button" aria-label="Romain Malosse">RM</button>
+          <a href="#home" class="btn btn-fab btn-theme no-shadow" data-animate="scrolling" aria-label="Romain Malosse – Haut de page">RM</a>
         </div>
       </div>
     </div> <!-- End Navbar -->
@@ -109,16 +113,16 @@
     <div class="caption-header text-center wow zoomInDown">
       <h5 class="fw-normal" data-i18n="hero.welcome">Bienvenue</h5>
       <h1 class="fw-light mb-4" data-i18n-html="hero.iam">Je suis <b class="fg-theme">Romain</b> Malosse</h1>
-      <div class="badge" data-i18n="hero.role">Élève-Ingénieur Logiciel | Recherche Stage SWE / SRE Été 2027 (Juin – Août)</div>
+      <div class="badge" data-i18n="hero.role">Élève-Ingénieur Informatique (ISIMA) &amp; Apprenti Data (CAF) | Recherche Stage Été 2027</div>
     </div> <!-- End Caption header -->
-    <div class="floating-button" title="Découvrir"><span class="ti-mouse"></span></div>
+    <a href="#about" class="floating-button" data-animate="scrolling" title="Découvrir" aria-label="Découvrir mon profil"><span class="ti-mouse"></span></a>
   </div>
 
   <!-- About -->
   <div class="vg-page page-about section-anchor py-5" id="about">
     <div class="container py-4">
       <div class="text-center wow fadeInUp mb-4">
-        <div class="badge badge-subhead" data-i18n="about.badge">À propos de moi</div>
+        <div class="badge badge-subhead" data-i18n="about.badge">À propos</div>
       </div>
       <div class="row align-items-center">
         <div class="col-lg-4 py-3">
@@ -127,9 +131,9 @@
           </div>
         </div>
         <div class="col-lg-7 offset-lg-1 wow fadeInRight">
-          <h3 class="fg-theme mb-3" data-i18n="about.heading">Élève-Ingénieur en Informatique (ISIMA) &amp; Apprenti Data / Logiciel</h3>
+          <h3 class="fg-theme mb-3" data-i18n="about.heading">Élève-Ingénieur en Informatique (ISIMA) &amp; Apprenti Data à la CAF</h3>
           <p class="text-muted" data-i18n-html="about.bio">
-            Je suis <b>élève-ingénieur en informatique à l’ISIMA – Clermont Auvergne INP</b> (filière FISA) et <b>Data &amp; Statistical Analyst – Plateforme d’Automatisation en alternance à la CAF de la Haute-Loire</b>. Diplômé d’un <b>BUT Informatique</b> (Informatique Graphique &amp; Éco-conception) et fort d’une première alternance en <b>ingénierie logicielle C++ / Direct2D chez Logapro</b>, je conçois des systèmes performants allant des moteurs bas niveau aux pipelines data et applications web modernes. Je recherche actuellement un <b>stage SWE / SRE de 3 mois pour l’été 2027 (Juin – Août)</b>.
+            Élève-ingénieur à l’<b>ISIMA – Clermont Auvergne INP</b>, je suis actuellement <b>Apprenti Data &amp; Automatisation à la CAF de la Haute-Loire</b> (pipelines ETL <b>Databricks / PySpark</b>, pilotage <b>Power BI</b> et <b>Power Automate</b>). Ce poste s’appuie sur un solide bagage en ingénierie logicielle acquis lors de ma précédente alternance en <b>C++ / Direct2D chez Logapro</b>, de mon stage R&amp;D <b>PHP / DDD-TDD-BDD chez Logipro</b> et de mon <b>BUT Informatique Graphique &amp; Éco-conception</b>. Ce qui m’anime au quotidien : transformer des données complexes et des défis systèmes exigeants en <b>solutions fiables, sobres et durables</b> utiles aux équipes métier. Je recherche un <b>stage de 3 mois à l’international ou en ingénierie Data / Logicielle pour l’été 2027 (Juin – Août)</b>.
           </p>
           <ul class="theme-list">
             <li data-i18n-html="about.location"><b>Localisation :</b> Le Puy-en-Velay / Clermont-Ferrand, France</li>
@@ -138,7 +142,7 @@
             <li data-i18n-html="about.mobility"><b>Mobilité :</b> Permis B &amp; Véhicule personnel</li>
           </ul>
           <div class="mt-3">
-            <button class="btn btn-theme" data-toggle="modal" data-target="#downloadCvModal" data-i18n="about.viewCv">Examiner le CV</button>
+            <button class="btn btn-theme" data-toggle="modal" data-target="#downloadCvModal" data-i18n="about.viewCv">Voir le CV</button>
             <a href="#contact" class="btn btn-theme-outline" data-animate="scrolling" data-i18n="about.contactBtn">Me contacter</a>
           </div>
 
@@ -153,15 +157,17 @@
                   </button>
                 </div>
                 <div class="modal-body text-center">
+                  <div class="d-flex flex-wrap align-items-center justify-content-center mb-3">
+                    <span class="font-weight-bold mr-3 my-1" data-i18n="cv.chooseLang">Choisir la langue du CV :</span>
+                    <div class="d-flex justify-content-center my-1">
+                      <button id="btnFr" type="button" class="btn btn-primary mx-1" data-i18n="cv.fr">Français</button>
+                      <button id="btnEn" type="button" class="btn btn-secondary mx-1" data-i18n="cv.en">Anglais</button>
+                    </div>
+                  </div>
                   <img id="cvImage" src="assets/img/CV.jpg" alt="Aperçu du CV de Romain Malosse" style="max-width: 100%; display: block; margin: 0 auto; border-radius: 6px; box-shadow: 0 4px 16px rgba(0,0,0,0.12);">
                 </div>
-                <div class="modal-footer flex-column">
-                  <h5 class="w-100 text-center" data-i18n="cv.chooseLang">Choisissez la langue du CV</h5>
-                  <div class="d-flex justify-content-center">
-                    <button id="btnFr" type="button" class="btn btn-primary mx-2" data-i18n="cv.fr">Français</button>
-                    <button id="btnEn" type="button" class="btn btn-secondary mx-2" data-i18n="cv.en">Anglais</button>
-                  </div>
-                  <a id="downloadCvLink" href="assets/img/CV.pdf" class="btn btn-theme mt-3" download data-i18n="cv.download">Télécharger le CV (PDF)</a>
+                <div class="modal-footer justify-content-center">
+                  <a id="downloadCvLink" href="assets/img/CV.pdf" class="btn btn-theme" download data-i18n="cv.download">Télécharger le CV (PDF)</a>
                 </div>
               </div>
             </div>
@@ -177,13 +183,14 @@
     <div class="container">
       <div class="text-center wow fadeInUp mb-4">
         <div class="badge badge-subhead" data-i18n="skills.badge">Compétences</div>
-        <p class="text-muted mt-2" data-i18n="skills.hint">Cliquez sur les compétences marquées d’un « + » pour découvrir des réalisations concrètes.</p>
+        <p class="text-muted mt-2" data-i18n="skills.hint">Cliquez sur une compétence (« + ») pour découvrir les projets et réalisations associés.</p>
       </div>
       <div class="row py-2">
-        <div class="col-lg-6 mb-4">
+        <div class="col-lg-6 d-flex flex-column mb-4">
           <h4 class="wow fadeInLeft text-center mb-4" data-i18n="skills.pro">Compétences Techniques</h4>
 
-          <div class="skill-category-card wow fadeInLeft">
+          <div class="skills-cards-stack">
+            <div class="skill-category-card wow fadeInLeft">
             <div class="skill-category-title" data-i18n="skills.cat.languages">Langages</div>
             <div class="skill-tags">
               <button type="button" class="skill-tag skill-tag-interactive" data-toggle="modal" data-target="#modalCplusplus">C++ <span class="tag-info">+</span></button>
@@ -191,9 +198,8 @@
               <button type="button" class="skill-tag skill-tag-interactive" data-toggle="modal" data-target="#modalUnity">C# <span class="tag-info">+</span></button>
               <button type="button" class="skill-tag skill-tag-interactive" data-toggle="modal" data-target="#modalSQL">SQL <span class="tag-info">+</span></button>
               <button type="button" class="skill-tag skill-tag-interactive" data-toggle="modal" data-target="#modalPHP">PHP <span class="tag-info">+</span></button>
-              <span class="skill-tag">JavaScript</span>
-              <span class="skill-tag">TypeScript</span>
-              <span class="skill-tag">Bash</span>
+              <button type="button" class="skill-tag skill-tag-interactive" data-toggle="modal" data-target="#modalJavaScript">JavaScript <span class="tag-info">+</span></button>
+              <button type="button" class="skill-tag skill-tag-interactive" data-toggle="modal" data-target="#modalTypeScript">TypeScript <span class="tag-info">+</span></button>
             </div>
           </div>
 
@@ -201,13 +207,12 @@
             <div class="skill-category-title" data-i18n="skills.cat.systems">Systèmes, Sécurité &amp; Backend</div>
             <div class="skill-tags">
               <button type="button" class="skill-tag skill-tag-interactive" data-toggle="modal" data-target="#modalCplusplus">Boost.Asio / Beast <span class="tag-info">+</span></button>
-              <span class="skill-tag">libpqxx</span>
-              <span class="skill-tag">Direct2D (Accélération GPU)</span>
+              <button type="button" class="skill-tag skill-tag-interactive" data-toggle="modal" data-target="#modalDirect2D"><span data-i18n="skills.tag.direct2d">Direct2D (Accélération GPU)</span> <span class="tag-info">+</span></button>
               <button type="button" class="skill-tag skill-tag-interactive" data-toggle="modal" data-target="#modalAngular">OAuth2 / OIDC (Keycloak) <span class="tag-info">+</span></button>
               <button type="button" class="skill-tag skill-tag-interactive" data-toggle="modal" data-target="#modalNodeJS">Node.js / Express <span class="tag-info">+</span></button>
-              <span class="skill-tag">REST APIs</span>
-              <span class="skill-tag">WebSockets</span>
-              <span class="skill-tag">DDD / TDD / BDD</span>
+              <button type="button" class="skill-tag skill-tag-interactive" data-toggle="modal" data-target="#modalRestApi">REST APIs <span class="tag-info">+</span></button>
+              <button type="button" class="skill-tag skill-tag-interactive" data-toggle="modal" data-target="#modalWebSockets">WebSockets <span class="tag-info">+</span></button>
+              <button type="button" class="skill-tag skill-tag-interactive" data-toggle="modal" data-target="#modalDDDTDDBDD">DDD / TDD / BDD <span class="tag-info">+</span></button>
             </div>
           </div>
 
@@ -217,8 +222,7 @@
               <button type="button" class="skill-tag skill-tag-interactive" data-toggle="modal" data-target="#modalAngular">Angular &amp; Material <span class="tag-info">+</span></button>
               <button type="button" class="skill-tag skill-tag-interactive" data-toggle="modal" data-target="#modalReact">React &amp; Web Audio API <span class="tag-info">+</span></button>
               <button type="button" class="skill-tag skill-tag-interactive" data-toggle="modal" data-target="#modalVueJS">Vue.js / Nuxt.js <span class="tag-info">+</span></button>
-              <span class="skill-tag">Zod &amp; RxJS</span>
-              <span class="skill-tag">Vite</span>
+              <button type="button" class="skill-tag skill-tag-interactive" data-toggle="modal" data-target="#modalVite">Vite <span class="tag-info">+</span></button>
               <button type="button" class="skill-tag skill-tag-interactive" data-toggle="modal" data-target="#modalHTMLCSS">HTML5 / CSS3 <span class="tag-info">+</span></button>
             </div>
           </div>
@@ -227,11 +231,12 @@
             <div class="skill-category-title" data-i18n="skills.cat.data">Big Data, NoSQL &amp; Analytics</div>
             <div class="skill-tags">
               <button type="button" class="skill-tag skill-tag-interactive" data-toggle="modal" data-target="#modalData">Databricks &amp; PySpark <span class="tag-info">+</span></button>
+              <button type="button" class="skill-tag skill-tag-interactive" data-toggle="modal" data-target="#modalML">Machine Learning (Scikit-Learn) <span class="tag-info">+</span></button>
               <button type="button" class="skill-tag skill-tag-interactive" data-toggle="modal" data-target="#modalBigData">MongoDB <span class="tag-info">+</span></button>
               <button type="button" class="skill-tag skill-tag-interactive" data-toggle="modal" data-target="#modalBigData">Redis <span class="tag-info">+</span></button>
               <button type="button" class="skill-tag skill-tag-interactive" data-toggle="modal" data-target="#modalBigData">ElasticSearch &amp; Kibana <span class="tag-info">+</span></button>
               <button type="button" class="skill-tag skill-tag-interactive" data-toggle="modal" data-target="#modalData">Power BI <span class="tag-info">+</span></button>
-              <span class="skill-tag">Power Automate</span>
+              <button type="button" class="skill-tag skill-tag-interactive" data-toggle="modal" data-target="#modalPowerAutomate">Power Automate <span class="tag-info">+</span></button>
             </div>
           </div>
 
@@ -241,42 +246,45 @@
               <button type="button" class="skill-tag skill-tag-interactive" data-toggle="modal" data-target="#modalBigData">Docker &amp; Compose <span class="tag-info">+</span></button>
               <button type="button" class="skill-tag skill-tag-interactive" data-toggle="modal" data-target="#modalBigData">Grafana &amp; InfluxDB <span class="tag-info">+</span></button>
               <button type="button" class="skill-tag skill-tag-interactive" data-toggle="modal" data-target="#modalBigData">k6 (Load Testing) <span class="tag-info">+</span></button>
-              <span class="skill-tag">Linux</span>
-              <span class="skill-tag">CI/CD</span>
-              <span class="skill-tag">PostgreSQL / MySQL</span>
-              <span class="skill-tag">Git / GitHub / GitLab</span>
+              <button type="button" class="skill-tag skill-tag-interactive" data-toggle="modal" data-target="#modalCICD">CI/CD <span class="tag-info">+</span></button>
+              <button type="button" class="skill-tag skill-tag-interactive" data-toggle="modal" data-target="#modalDatabases">PostgreSQL / MySQL <span class="tag-info">+</span></button>
+              <button type="button" class="skill-tag skill-tag-interactive" data-toggle="modal" data-target="#modalGit">Git / GitHub / GitLab <span class="tag-info">+</span></button>
               <button type="button" class="skill-tag skill-tag-interactive" data-toggle="modal" data-target="#modalUnity">Unity <span class="tag-info">+</span></button>
               <button type="button" class="skill-tag skill-tag-interactive" data-toggle="modal" data-target="#modal3DSMax">3ds Max <span class="tag-info">+</span></button>
+              <button type="button" class="skill-tag skill-tag-interactive" data-toggle="modal" data-target="#modalGreenIT"><span data-i18n="skills.tag.greenit">Éco-conception &amp; Green IT</span> <span class="tag-info">+</span></button>
             </div>
+          </div>
           </div>
         </div>
 
-        <div class="col-lg-6">
-          <h4 class="wow fadeInRight text-center mb-4" data-i18n="skills.personal">Savoir-être &amp; Certifications</h4>
+        <div class="col-lg-6 d-flex flex-column mb-4">
+          <h4 class="wow fadeInRight text-center mb-4" data-i18n="skills.personal">Ingénierie Projet, Qualités &amp; Certifications</h4>
 
-          <div class="soft-skill-card wow fadeInRight">
-            <h5 data-i18n="skills.cert.title">Certifications Cybersécurité &amp; Green IT</h5>
-            <p data-i18n-html="skills.cert.desc">Titulaire des certifications <b>CyberEdu (Cybersécurité ANSSI)</b> et <b>INR (Institut du Numérique Responsable)</b>, j’intègre la sécurité applicative et l’éco-conception dès l’architecture logicielle.</p>
+          <div class="skills-cards-stack">
+            <div class="soft-skill-card wow fadeInRight">
+            <h5 data-i18n="skills.cert.title">Certifications Cybersécurité (ANSSI) &amp; Green IT (INR)</h5>
+            <p data-i18n-html="skills.cert.desc">Titulaire des certifications <b>CyberEdu (ANSSI)</b> et <a href="assets/img/Main_Page/Certificat_INR.pdf" target="_blank" rel="noopener noreferrer"><b>INR (Numérique Responsable)</b></a>, j’intègre la sécurité dès la conception (<i>Security by Design</i>) et la sobriété logicielle sur chaque projet.</p>
           </div>
 
           <div class="soft-skill-card wow fadeInRight">
-            <h5 data-i18n="skills.soft1.title">Esprit Analytique &amp; Sang-froid</h5>
-            <p data-i18n="skills.soft1.desc">Forgé par l’algorithmique, l’optimisation bas niveau en C++ et la pratique des échecs, j’aborde le débogage de systèmes complexes avec méthode et patience.</p>
+            <h5 data-i18n="skills.soft1.title">Rigueur &amp; Qualité Logicielle</h5>
+            <p data-i18n="skills.soft1.desc">Rédaction d’un code propre, typé et maintenable (principes SOLID, architecture DDD, tests automatisés TDD/BDD, revues de code Git et documentation technique complète).</p>
           </div>
 
           <div class="soft-skill-card wow fadeInRight">
-            <h5 data-i18n="skills.soft2.title">Autonomie &amp; Responsabilité</h5>
-            <p data-i18n="skills.soft2.desc">Habitué à piloter des chantiers techniques de bout en bout en entreprise, de la migration d’un moteur graphique Direct2D chez Logapro aux pipelines ETL Databricks à la CAF.</p>
+            <h5 data-i18n="skills.soft2.title">Pilotage de Projet &amp; Relation Client</h5>
+            <p data-i18n="skills.soft2.desc">Analyse et rédaction de cahiers des charges, planification Agile Scrum (Scrum Master), animation de réunions, déploiements sur sites industriels clients (Logapro) et accompagnement métier (CAF).</p>
           </div>
 
           <div class="soft-skill-card wow fadeInRight">
-            <h5 data-i18n="skills.soft3.title">Curiosité Technique Polyvalente</h5>
-            <p data-i18n="skills.soft3.desc">Passionné par l’ensemble de la pile informatique, j’explore aussi bien le traitement numérique du signal (DSP) et l’accélération GPU que l’architecture Cloud &amp; Data.</p>
+            <h5 data-i18n="skills.soft3.title">Esprit Analytique &amp; Diagnostic de Performance</h5>
+            <p data-i18n="skills.soft3.desc">Forgé par l’algorithmique, le profilage CPU/GPU en C++ et la pratique des échecs, j’aborde le débogage et l’optimisation sous charge de systèmes complexes avec méthode et sang-froid.</p>
           </div>
 
           <div class="soft-skill-card wow fadeInRight">
-            <h5 data-i18n="skills.soft4.title">Travail d’équipe &amp; Relation Métier</h5>
-            <p data-i18n="skills.soft4.desc">Développé lors des déploiements logiciels sur sites industriels clients (Logapro), en tant que Scrum Master sur des projets Agile, et aux côtés des directions métier (CAF).</p>
+            <h5 data-i18n="skills.soft4.title">Autonomie &amp; Curiosité Polyvalente</h5>
+            <p data-i18n="skills.soft4.desc">Capacité à piloter des chantiers techniques de bout en bout, du traitement numérique du signal (DSP) et de l’accélération GPU Direct2D jusqu’aux pipelines Big Data et microservices.</p>
+          </div>
           </div>
         </div>
       </div>
@@ -292,7 +300,7 @@
           <button type="button" class="close" data-dismiss="modal" aria-label="Close">&times;</button>
         </div>
         <div class="modal-body" data-i18n-html="modal.cpp.body">
-          Solide maîtrise du <b>C++ moderne</b> à travers l’architecture du moteur de reconnaissance acoustique <b>ZzaZzam</b> (serveur asynchrone <b>Boost.Asio / Boost.Beast</b>, connecteur PostgreSQL <b>libpqxx</b>, corrélation croisée DSP), la migration industrielle d’un moteur de rendu de GDI+ vers <b>Direct2D</b> avec accélération GPU et cache SVG chez Logapro, ainsi qu’un convertisseur d’images en ASCII Art.
+          Solide maîtrise du <b>C++ moderne</b> à travers l’architecture du moteur de reconnaissance acoustique <b>ZzaZzam</b> (serveur asynchrone <b>Boost.Asio / Boost.Beast</b>, indexation inversée sous PostgreSQL, corrélation croisée DSP), la migration industrielle du moteur de rendu de <b>CATS</b> de GDI+ vers <b>Direct2D</b> avec accélération GPU et cache SVG chez Logapro, ainsi qu’un convertisseur d’images en ASCII Art et un banc de benchmark d’algorithmes de tri.
         </div>
       </div>
     </div>
@@ -348,7 +356,7 @@
           <button type="button" class="close" data-dismiss="modal" aria-label="Close">&times;</button>
         </div>
         <div class="modal-body" data-i18n-html="modal.php.body">
-          Développement en <b>PHP</b> d’un microservice de drive cloud sécurisé (<b>Drive Manager</b> chez Logipro) gérant le stockage distribué, les permissions et la synchronisation de métadonnées selon les approches <b>DDD, TDD et BDD</b>.
+          Développement en <b>PHP / Symfony</b> du microservice open-source de stockage cloud <b>DriveManager</b> (intégré à la plateforme certifiée eIDAS <b>NextSign</b> chez Logipro, avec persistance <b>Doctrine ORM</b>, API documentée sous <b>Swagger</b> et connecteur <b>Nextcloud</b>) selon les méthodologies <b>DDD, TDD et BDD</b>, ainsi que l’application web du projet <b>Big Data &amp; NoSQL</b> (PHP 8.3 / Twig).
         </div>
       </div>
     </div>
@@ -376,7 +384,7 @@
           <button type="button" class="close" data-dismiss="modal" aria-label="Close">&times;</button>
         </div>
         <div class="modal-body" data-i18n-html="modal.sql.body">
-          Conception et optimisation de schémas relationnels (<b>PostgreSQL, MySQL</b>) et NoSQL (<b>MongoDB</b>) : index inversé d’empreintes acoustiques via <code>libpqxx</code> pour <b>ZzaZzam</b>, ORM Prisma pour <b>RemindR</b>, et bases de données analytiques.
+          Conception et optimisation de requêtes et schémas relationnels (<b>PostgreSQL, MySQL</b>) : index inversé haute performance d’empreintes acoustiques sous PostgreSQL pour <b>ZzaZzam</b>, modélisation relationnelle via <b>Prisma ORM</b> pour <b>RemindR</b>, persistance <b>Doctrine ORM</b> pour <b>DriveManager</b> chez Logipro, et requêtage analytique à la CAF.
         </div>
       </div>
     </div>
@@ -456,11 +464,193 @@
     <div class="modal-dialog" role="document">
       <div class="modal-content">
         <div class="modal-header">
-          <h5 class="modal-title" data-i18n="modal.angular.title">Angular 22, Keycloak (OAuth2 / OIDC) &amp; Zod</h5>
+          <h5 class="modal-title" data-i18n="modal.angular.title">Angular 22, Material &amp; Keycloak (OAuth2 / OIDC)</h5>
           <button type="button" class="close" data-dismiss="modal" aria-label="Close">&times;</button>
         </div>
         <div class="modal-body" data-i18n-html="modal.angular.body">
-          Développement d’une application de gestion scolaire sécurisée en <b>Angular 22</b> (architecture 100 % <b>Signals</b>, Standalone Components, <b>Angular Material</b>) intégrant l’authentification déléguée <b>OpenID Connect / OAuth2 via Keycloak</b>, le contrôle d’accès par rôles (<b>RBAC &amp; CanActivateFn</b>), la validation stricte des formulaires par <b>Zod 4</b>, ainsi que des directives et pipes personnalisés.
+          Développement d’une application de gestion scolaire sécurisée en <b>Angular 22</b> (architecture 100 % <b>Signals</b>, Standalone Components, <b>Angular Material</b>) intégrant l’authentification déléguée <b>OpenID Connect / OAuth2 via Keycloak</b> (Authorization Code + PKCE), le contrôle d’accès par rôles (<b>RBAC &amp; CanActivateFn</b>), la validation stricte des formulaires à l’exécution, ainsi que des directives et pipes personnalisés.
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal fade" id="modalJavaScript" tabindex="-1" role="dialog" aria-hidden="true">
+    <div class="modal-dialog" role="document">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title" data-i18n="modal.js.title">JavaScript (ES6+)</h5>
+          <button type="button" class="close" data-dismiss="modal" aria-label="Close">&times;</button>
+        </div>
+        <div class="modal-body" data-i18n-html="modal.js.body">
+          Utilisé côté serveur avec <b>Node.js / Express</b> sur l’application collaborative <b>RemindR</b> et la passerelle API de <b>ZzaZzam</b>, pour l’écriture des scénarios de tests de montée en charge <b>k6</b> (simulation de 60 utilisateurs simultanés sur 50 000 documents dans le projet <b>Big Data &amp; NoSQL</b>), ainsi que pour l’architecture interactive de ce portfolio bilingue (moteur de traduction FR/EN dynamique et formulaire de contact AJAX).
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal fade" id="modalTypeScript" tabindex="-1" role="dialog" aria-hidden="true">
+    <div class="modal-dialog" role="document">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title" data-i18n="modal.ts.title">TypeScript</h5>
+          <button type="button" class="close" data-dismiss="modal" aria-label="Close">&times;</button>
+        </div>
+        <div class="modal-body" data-i18n-html="modal.ts.body">
+          Mis en œuvre en mode strict (<b>TypeScript 6</b>) sur l’application sécurisée de gestion scolaire en <b>Angular 22</b> : typage fort des modèles métier et des claims JWT <b>OpenID Connect (Keycloak)</b>, couche d’accès générique <code>AbstractApiService&lt;T&gt;</code>, gestion d’état réactive par <b>Signals</b> (<code>signal()</code>, <code>computed()</code>), intercepteurs HTTP fonctionnels (<code>HttpInterceptorFn</code>) et gardes de routes (<code>CanActivateFn</code>).
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal fade" id="modalDirect2D" tabindex="-1" role="dialog" aria-hidden="true">
+    <div class="modal-dialog" role="document">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title" data-i18n="modal.direct2d.title">Direct2D &amp; Accélération GPU (Alternance Logapro)</h5>
+          <button type="button" class="close" data-dismiss="modal" aria-label="Close">&times;</button>
+        </div>
+        <div class="modal-body" data-i18n-html="modal.direct2d.body">
+          Pilotage en <b>C++ (DLL interfacées avec WinDev)</b> de la refonte du moteur graphique du superviseur industriel <b>CATS</b> chez <b>Logapro</b>, en migrant d’un rendu CPU <b>GDI+</b> vers l’accélération matérielle GPU <b>Direct2D</b> (API COM <code>ID2D1DeviceContext5</code> / <code>ID2D1SvgDocument</code>) :<br><br>• <b>Cache mémoire SVG (<code>svgCache</code>) :</b> lecture disque unique en RAM (<code>std::vector&lt;BYTE&gt;</code> &amp; <code>SHCreateMemStream</code>) éliminant les accès E/S répétés sur les synoptiques complexes.<br>• <b>Animations vectorielles temps réel :</b> manipulation dynamique du DOM XML des SVG par identifiant (recoloration récursive <code>RecolorSubtree</code>, rotation matricielle interpolée 0–100 %, remplissage progressif de cuves, animations cycliques d’états <code>SVGM</code>).<br>• <b>Zoom/Pan &amp; Hit-Testing :</b> matrice de transformation globale centrée sur le curseur couplée à une matrice inverse projetant fidèlement les clics souris sur les zones logiques quelle que soit l’échelle DPI.<br>• <b>Performance industrielle :</b> profilage sous Visual Studio Profiler (<b>&gt; 50 000 objets SVG animés simultanément à 4 FPS stables</b>, empreinte disque réduite de 50 %) et déploiement sur site client chez <b>Mannesmann Precision Tubes</b>.
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal fade" id="modalRestApi" tabindex="-1" role="dialog" aria-hidden="true">
+    <div class="modal-dialog" role="document">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title" data-i18n="modal.rest.title">Conception &amp; Intégration d’API REST</h5>
+          <button type="button" class="close" data-dismiss="modal" aria-label="Close">&times;</button>
+        </div>
+        <div class="modal-body" data-i18n-html="modal.rest.body">
+          Conception et consommation d’architectures <b>RESTful</b> en entreprise et en projets d’ingénierie : développement d’endpoints REST en <b>PHP / Symfony</b> documentés sous <b>Swagger</b> et interfaçage avec l’API <b>Nextcloud</b> pour le microservice <b>DriveManager</b> chez <b>Logipro</b> ; consommation sécurisée par jetons JWT Bearer avec normalisation des erreurs HTTP sur l’application <b>Angular 22 &amp; Keycloak</b> ; passerelle API REST <b>Node.js</b> pour <b>ZzaZzam</b> ; et intégration d’une API REST externe avec recherche et pagination pour l’<b>Encyclopédie Harry Potter</b> (Vue.js).
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal fade" id="modalWebSockets" tabindex="-1" role="dialog" aria-hidden="true">
+    <div class="modal-dialog" role="document">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title" data-i18n="modal.ws.title">WebSockets &amp; Flux Temps Réel</h5>
+          <button type="button" class="close" data-dismiss="modal" aria-label="Close">&times;</button>
+        </div>
+        <div class="modal-body" data-i18n-html="modal.ws.body">
+          Mise en œuvre de communications bidirectionnelles à faible latence sur la plateforme de reconnaissance musicale <b>ZzaZzam</b> : acheminement asynchrone des flux audio et notification instantanée des correspondances musicales entre l’interface web, la passerelle Node.js et le serveur C++ haute performance bâti sur <b>Boost.Asio</b> et <b>Boost.Beast</b> (gestion native des protocoles HTTP et WebSocket asynchrones) pour garantir une identification en moins d’une seconde.
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal fade" id="modalDDDTDDBDD" tabindex="-1" role="dialog" aria-hidden="true">
+    <div class="modal-dialog" role="document">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title" data-i18n="modal.methodology.title">DDD, TDD &amp; BDD (Stage R&amp;D Logipro)</h5>
+          <button type="button" class="close" data-dismiss="modal" aria-label="Close">&times;</button>
+        </div>
+        <div class="modal-body" data-i18n-html="modal.methodology.body">
+          Mise en pratique rigoureuse de ces trois méthodologies en équipe <b>Agile Scrum</b> (daily stand-ups, revues de sprint, katas quotidiens en <i>Pair-Programming</i>) lors du développement en <b>PHP / Symfony</b> du microservice open-source <b>DriveManager</b> pour la solution de signature électronique certifiée eIDAS <b>NextSign</b> chez <b>Logipro</b> :<br><br>• <b>DDD (Domain-Driven Design) :</b> architecture en 3 couches (<b>Domain</b>, <b>Application</b>, <b>Infrastructure</b>) respectant les principes <b>SOLID</b> et l’inversion de dépendances — <i>Value Objects</i> immuables (<code>FileName</code>, <code>FileContent</code>, <code>Path</code>, <code>FileId</code>), agrégat racine <code>File</code>, langage ubiquitaire partagé sur wiki, et double implémentation de persistance (<code>RepositoryInMemory</code> et <code>RepositoryDoctrine</code>).<br>• <b>TDD (Test-Driven Development) :</b> cycle strict <i>Red → Green → Refactor</i> sous <b>PHPUnit</b>, avec écriture systématique des tests unitaires avant le code métier.<br>• <b>BDD (Behavior-Driven Development) :</b> spécifications fonctionnelles rédigées en langage naturel <b>Gherkin</b> (<i>Given / When / Then</i> &amp; <code>Scenario Outline</code>) et automatisées de bout en bout avec <b>Behat</b>.
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal fade" id="modalVite" tabindex="-1" role="dialog" aria-hidden="true">
+    <div class="modal-dialog" role="document">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title" data-i18n="modal.vite.title">Vite &amp; Outillage Frontend Moderne</h5>
+          <button type="button" class="close" data-dismiss="modal" aria-label="Close">&times;</button>
+        </div>
+        <div class="modal-body" data-i18n-html="modal.vite.body">
+          Utilisé comme serveur de développement rapide (rechargement à chaud HMR instantané) et outil de build optimisé par découpage modulaire pour l’application <b>Encyclopédie Harry Potter</b> en <b>Vue.js</b>, le client web <b>React</b> du moteur musical <b>ZzaZzam</b>, ainsi qu’au sein du pipeline de compilation moderne d’<b>Angular 22</b>.
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal fade" id="modalPowerAutomate" tabindex="-1" role="dialog" aria-hidden="true">
+    <div class="modal-dialog" role="document">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title" data-i18n="modal.powerautomate.title">Power Automate (Alternance CAF)</h5>
+          <button type="button" class="close" data-dismiss="modal" aria-label="Close">&times;</button>
+        </div>
+        <div class="modal-body" data-i18n-html="modal.powerautomate.body">
+          Conception et mise en production de flux de travail automatisés sous <b>Microsoft Power Automate</b> en alternance à la <b>CAF de la Haute-Loire</b> : automatisation d’outils de suivi financier et d’allocation budgétaire, notifications métier et synchronisation de données en lien direct avec les tableaux de bord décisionnels <b>Power BI</b> et les pipelines <b>Databricks</b>.
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal fade" id="modalCICD" tabindex="-1" role="dialog" aria-hidden="true">
+    <div class="modal-dialog" role="document">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title" data-i18n="modal.cicd.title">Intégration &amp; Déploiement Continus (CI/CD)</h5>
+          <button type="button" class="close" data-dismiss="modal" aria-label="Close">&times;</button>
+        </div>
+        <div class="modal-body" data-i18n-html="modal.cicd.body">
+          Automatisation de la vérification de code, des tests et de la livraison sur <b>GitLab</b> et <b>GitHub</b> : exécution automatisée des suites de tests unitaires et comportementaux (<b>PHPUnit</b> et <b>Behat</b> sur <b>DriveManager</b> chez Logipro, tests automatisés sur le projet <b>Angular 22</b>), pipelines reproductibles d’orchestration multi-conteneurs (<b>Docker Compose</b> sur <b>Big Data &amp; NoSQL</b> et <b>ZzaZzam</b>) et déploiement continu sur <b>GitHub Pages</b>.
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal fade" id="modalDatabases" tabindex="-1" role="dialog" aria-hidden="true">
+    <div class="modal-dialog" role="document">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title" data-i18n="modal.databases.title">PostgreSQL &amp; MySQL</h5>
+          <button type="button" class="close" data-dismiss="modal" aria-label="Close">&times;</button>
+        </div>
+        <div class="modal-body" data-i18n-html="modal.databases.body">
+          Modélisation relationnelle, indexation haute performance et intégration ORM sur plusieurs projets : implémentation sous <b>PostgreSQL</b> d’un index inversé massif d’empreintes acoustiques <code>(f1, f2, Δt)</code> garantissant des recherches sub-seconde pour <b>ZzaZzam</b> ; conception de la base <b>MySQL</b> pilotée par <b>Prisma ORM</b> pour l’application collaborative <b>RemindR</b> ; et persistance relationnelle via <b>Doctrine ORM</b> sur le microservice <b>DriveManager</b> chez <b>Logipro</b>.
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal fade" id="modalGit" tabindex="-1" role="dialog" aria-hidden="true">
+    <div class="modal-dialog" role="document">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title" data-i18n="modal.git.title">Git, GitHub &amp; GitLab</h5>
+          <button type="button" class="close" data-dismiss="modal" aria-label="Close">&times;</button>
+        </div>
+        <div class="modal-body" data-i18n-html="modal.git.body">
+          Utilisation quotidienne de <b>Git</b> en équipe Agile comme en entreprise : gestion de branches fonctionnelles, revues de code (<i>Merge / Pull Requests</i>) et travail collaboratif sur <b>GitLab</b> pour les projets d’ingénierie à l’ISIMA (<a href="html/Project/Project9.html">ZzaZzam</a>, <a href="html/Project/Project10.html">Big Data &amp; NoSQL</a>, <a href="html/Project/Project11.html">Angular 22 &amp; Sécurité OIDC</a>) ainsi qu’en stage Scrum chez <b>Logipro</b>, et sur <b>GitHub</b> pour ce portfolio et les projets <a href="html/Project/Project7.html">TetraBlock</a>, <a href="html/Project/Project5.html">DreadCastle</a>, <a href="html/Project/Project4.html">RemindR</a> et <a href="html/Project/Project8.html">Encyclopédie Harry Potter</a>.
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal fade" id="modalML" tabindex="-1" role="dialog" aria-hidden="true">
+    <div class="modal-dialog" role="document">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title" data-i18n="modal.ml.title">Machine Learning &amp; Géodata (Scikit-Learn / SciPy)</h5>
+          <button type="button" class="close" data-dismiss="modal" aria-label="Close">&times;</button>
+        </div>
+        <div class="modal-body" data-i18n-html="modal.ml.body">
+          Conception du projet <a href="html/Project/Project13.html">Machine Learning &amp; Géodata DVF</a> sur <b>6 457 transactions immobilières à Clermont-Ferrand</b> : pipeline Open Data (Etalab Geo-DVF, Cerema, Overpass OpenStreetMap), indexation spatiale haute performance de <b>4 772 points d’intérêt</b> par arbres <b>SciPy <code>cKDTree</code></b> (densités à 300 m et 800 m), ingénierie de <b>48 variables</b> et modélisation supervisée par validation croisée 5-Fold (<b>Ridge</b>, <b>Random Forest</b> et <b>HistGradientBoosting</b> atteignant <b>R² = 0,773</b>).
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal fade" id="modalGreenIT" tabindex="-1" role="dialog" aria-hidden="true">
+    <div class="modal-dialog" role="document">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title" data-i18n="modal.greenit.title">Numérique Responsable &amp; Éco-conception Logicielle</h5>
+          <button type="button" class="close" data-dismiss="modal" aria-label="Close">&times;</button>
+        </div>
+        <div class="modal-body" data-i18n-html="modal.greenit.body">
+          Certifié par l’<b>Institut du Numérique Responsable</b> (<a href="assets/img/Main_Page/Certificat_INR.pdf" target="_blank" rel="noopener noreferrer">voir le certificat INR</a>) et sensibilisé via les ateliers <b>Fresque du Numérique</b>, <b>Fresque du Climat</b> et <b>2tonnes</b>, j’applique concrètement la sobriété et l’accessibilité numérique : réduction de 50 % de l’empreinte disque et déport GPU en C++ Direct2D chez Logapro, baisse de 99 % du volume réseau par pagination et cache Redis O(1) sur <a href="html/Project/Project10.html">Big Data &amp; NoSQL</a>, et conception du jeu éco-conçu accessible aux personnes malvoyantes <a href="html/Project/Project7.html">TetraBlock</a>.
         </div>
       </div>
     </div>
@@ -503,6 +693,32 @@
               <div class="img-caption">
                 <h5 class="fg-theme" data-i18n="projects.card10.title">Big Data &amp; NoSQL</h5>
                 <p data-i18n="projects.card10.desc">Stack MongoDB, Redis, ElasticSearch 8, k6 &amp; Grafana sous Docker</p>
+              </div>
+            </div>
+          </a>
+        </div>
+
+        <!-- Project 13: Machine Learning & Géodata DVF (Featured 3rd) -->
+        <div class="grid-item logiciels_programmes analyse wow zoomIn project-link">
+          <a href="html/Project/Project13.html">
+            <div class="img-place" data-src="assets/img/Main_Page/MachineLearning_DVF.png">
+              <img src="assets/img/Main_Page/MachineLearning_DVF.png" alt="Machine Learning & Géodata DVF : Prédiction immobilière Clermont-Ferrand et indexation spatiale SciPy cKDTree">
+              <div class="img-caption">
+                <h5 class="fg-theme" data-i18n="projects.card13.title">Machine Learning &amp; Géodata DVF</h5>
+                <p data-i18n="projects.card13.desc">Prédiction foncière (6 457 ventes), POIs OpenStreetMap &amp; SciPy cKDTree</p>
+              </div>
+            </div>
+          </a>
+        </div>
+
+        <!-- Project 12: CI/CD GitLab & Buildah DevOps (Featured 4th) -->
+        <div class="grid-item logiciels_programmes web wow zoomIn project-link">
+          <a href="html/Project/Project12.html">
+            <div class="img-place" data-src="assets/img/Main_Page/CICD_DevOps.png">
+              <img src="assets/img/Main_Page/CICD_DevOps.png" alt="Pipeline GitLab CI/CD, Buildah Rootless OCI, Docker Multi-Stage Alpine et rapports JUnit XML">
+              <div class="img-caption">
+                <h5 class="fg-theme" data-i18n="projects.card12.title">CI/CD GitLab &amp; Buildah DevOps</h5>
+                <p data-i18n="projects.card12.desc">Builds OCI rootless, Multi-Stage (-87,7 %), Jest/Supertest &amp; GitFlow</p>
               </div>
             </div>
           </a>
@@ -612,14 +828,14 @@
           </a>
         </div>
 
-        <!-- Project 2: Refonte de site -->
+        <!-- Project 2: Analyse UX & Besoin Client -->
         <div class="grid-item analyse wow zoomIn project-link">
           <a href="html/Project/Project2.html">
             <div class="img-place" data-src="assets/img/Main_Page/Conservatoir.png">
-              <img src="assets/img/Main_Page/Conservatoir.png" alt="Étude UX et recueil des besoins pour la refonte d'un site de conservatoire">
+              <img src="assets/img/Main_Page/Conservatoir.png" alt="Étude UX et analyse du besoin client : personas, arborescence et zoning">
               <div class="img-caption">
-                <h5 class="fg-theme" data-i18n="projects.card2.title">Refonte de site</h5>
-                <p data-i18n="projects.card2.desc">Recueil des besoins clients, personas &amp; architecture UX</p>
+                <h5 class="fg-theme" data-i18n="projects.card2.title">Analyse UX &amp; Besoin Client</h5>
+                <p data-i18n="projects.card2.desc">Recueil des besoins clients, personas, arborescence &amp; zoning</p>
               </div>
             </div>
           </a>
@@ -631,27 +847,40 @@
   <!-- Numérique responsable -->
   <div class="vg-page section-anchor py-5" id="NR">
     <div class="container">
-      <div class="text-center wow fadeInUp">
-        <div class="badge badge-subhead" data-i18n="nr.badge">Numérique responsable (Green IT)</div>
+      <div class="text-center wow fadeInUp mb-4">
+        <div class="badge badge-subhead" data-i18n="nr.badge">Numérique responsable</div>
       </div>
-      <div class="row py-3 px-3">
-        <p data-i18n-html="nr.text">
-          <br>L’importance du <b>numérique responsable</b> constitue un <b>pilier fort de mon parcours d’ingénieur</b>, initié lors de ma spécialisation à l’IUT Clermont-Auvergne du Puy-en-Velay afin d’associer performance logicielle et sobriété environnementale. J’ai obtenu la <b>certification INR</b> (Institut du Numérique Responsable), attestant de ma maîtrise des enjeux d’éco-conception logicielle. Vous pouvez consulter <b>mon certificat</b> en cliquant <a href="assets/img/Main_Page/Certificat_INR.pdf" target="_blank" rel="noopener noreferrer">ici</a>.
-          <br><br>Dans cet esprit, j’ai <b>participé à l’atelier « 2tonnes »</b>, une simulation interactive mettant en évidence l’urgence climatique et les leviers d’action individuels et collectifs permettant de tendre vers une <b>empreinte carbone de 2 tonnes par an</b> d’ici 2050.
-          <br><br>J’ai également pris part à plusieurs ateliers <b>« Fresque du Numérique »</b> et <b>« Fresque du Climat »</b> en formation comme en entreprise chez Logipro. En décomposant l’ensemble du cycle de vie du numérique — de l’extraction des ressources à la fin de vie des équipements et à l’optimisation du code — ces ateliers renforcent mon engagement quotidien à <b>concevoir des logiciels sobres, optimisés et durables</b>.
-        </p>
+      <div class="row py-2">
+        <div class="col-lg-4 mb-4 wow fadeInUp">
+          <div class="nr-pillar-card">
+            <h5 data-i18n="nr.card1.title">1. Certification INR &amp; Sobriété Logicielle</h5>
+            <p data-i18n-html="nr.card1.body">Initiée lors de ma spécialisation en éco-conception à l’IUT Clermont-Auvergne, ma démarche vise à concilier <b>haute performance</b> et <b>sobriété environnementale</b>. Je suis titulaire de la <b>certification INR</b> (Institut du Numérique Responsable), consultable <a href="assets/img/Main_Page/Certificat_INR.pdf" target="_blank" rel="noopener noreferrer"><b>en cliquant ici (PDF)</b></a>.</p>
+          </div>
+        </div>
+        <div class="col-lg-4 mb-4 wow fadeInUp" data-wow-delay="100ms">
+          <div class="nr-pillar-card">
+            <h5 data-i18n="nr.card2.title">2. Ateliers Cycle de Vie &amp; Climat</h5>
+            <p data-i18n-html="nr.card2.body">Participation active à la simulation <b>« 2tonnes »</b> (trajectoire carbone 2050) ainsi qu’aux ateliers <b>« Fresque du Numérique »</b> et <b>« Fresque du Climat »</b> en formation et chez <b>Logipro</b>, analysant l’impact complet du numérique, de l’extraction minière à la fin de vie matérielle.</p>
+          </div>
+        </div>
+        <div class="col-lg-4 mb-4 wow fadeInUp" data-wow-delay="200ms">
+          <div class="nr-pillar-card">
+            <h5 data-i18n="nr.card3.title">3. Applications Concrètes dans mes Projets</h5>
+            <p data-i18n-html="nr.card3.body">Mise en œuvre directe sur mes réalisations : <b>-50 % d’empreinte disque</b> et cache mémoire évitant les accès E/S répétés en C++ Direct2D (Logapro), <b>-99 % de volume réseau</b> par pagination et cache Redis O(1) (<a href="html/Project/Project10.html"><b>Big Data &amp; NoSQL</b></a>), et éco-conception accessible aux malvoyants (<a href="html/Project/Project7.html"><b>TetraBlock</b></a>).</p>
+          </div>
+        </div>
       </div>
       <div class="row py-3">
         <div class="col-md-6 mb-4 wow zoomIn">
-          <div class="img-place" data-src="assets/img/Main_Page/FresqueClimat.jpg" data-fancybox data-i18n-caption="nr.img1.fancybox" data-caption="<h5 class='fg-theme'>Fresque du Climat</h5> <p>Atelier Fresque du Climat réalisé au sein de l'entreprise Logipro</p>">
-            <img class="img-red-style" src="assets/img/Main_Page/FresqueClimat.jpg" alt="Atelier Fresque du Climat réalisé chez Logipro" style="width: 100%; height: 320px; object-fit: cover;">
-            <p class="mt-2 text-muted" style="text-align: center;" data-i18n="nr.img1.caption">Atelier Fresque du Climat réalisé au sein de l’entreprise Logipro</p>
+          <div class="img-place" data-src="assets/img/Main_Page/FresqueClimat.jpg" data-fancybox data-i18n-caption="nr.img1.fancybox" data-caption="<h5 class='fg-theme'>Fresque du Climat</h5> <p>Fresque collaborative des causes et conséquences du dérèglement climatique réalisée en équipe chez Logipro</p>">
+            <img class="img-red-style" src="assets/img/Main_Page/FresqueClimat.jpg" alt="Fresque du Climat réalisée en équipe chez Logipro" style="width: 100%; height: 320px; object-fit: cover;">
+            <p class="figure-caption-italic" data-i18n="nr.img1.caption">Fresque collaborative des mécanismes climatiques réalisée en équipe au sein de l’entreprise Logipro.</p>
           </div>
         </div>
         <div class="col-md-6 mb-4 wow zoomIn">
-          <div class="img-place" data-src="assets/img/Main_Page/FresqueNumerique.jpg" data-fancybox data-i18n-caption="nr.img2.fancybox" data-caption="<h5 class='fg-theme'>Fresque du Numérique</h5> <p>Atelier Fresque du Numérique réalisé au sein de l'entreprise Logipro</p>">
-            <img class="img-red-style" src="assets/img/Main_Page/FresqueNumerique.jpg" alt="Atelier Fresque du Numérique réalisé chez Logipro" style="width: 100%; height: 320px; object-fit: cover;">
-            <p class="mt-2 text-muted" style="text-align: center;" data-i18n="nr.img2.caption">Atelier Fresque du Numérique réalisé au sein de l’entreprise Logipro</p>
+          <div class="img-place" data-src="assets/img/Main_Page/FresqueNumerique.jpg" data-fancybox data-i18n-caption="nr.img2.fancybox" data-caption="<h5 class='fg-theme'>Fresque du Numérique</h5> <p>Cartographie des impacts environnementaux du cycle de vie des équipements et logiciels réalisée chez Logipro</p>">
+            <img class="img-red-style" src="assets/img/Main_Page/FresqueNumerique.jpg" alt="Fresque du Numérique réalisée en équipe chez Logipro" style="width: 100%; height: 320px; object-fit: cover;">
+            <p class="figure-caption-italic" data-i18n="nr.img2.caption">Cartographie des impacts environnementaux du cycle de vie du numérique et pistes d’éco-conception élaborées chez Logipro.</p>
           </div>
         </div>
       </div>
@@ -815,7 +1044,7 @@
             <hr class="divider">
             <ul class="list-unstyled">
               <li><a href="mailto:romain.malosse43@icloud.com">romain.malosse43@icloud.com</a></li>
-              <li>+33 6 03 26 48 48</li>
+              <li><a href="#contact" data-animate="scrolling" data-i18n="footer.contactFormLink">Formulaire de contact</a></li>
             </ul>
           </div>
         </div>

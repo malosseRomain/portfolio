@@ -26,12 +26,12 @@
             <span class="ti-arrow-up"></span>
         </div>
 
-        <div class="vg-page page-home page-project" id="home" style="background-image: url(../../assets/img/bg_image_1.jpg); background-size: cover; background-repeat: no-repeat; background-position: center center;">
+        <div class="vg-page page-home page-project" id="home" style="background-image: url(../../assets/img/bg_hero_custom.jpg); background-size: cover; background-repeat: no-repeat; background-position: center center;">
             <!-- Navbar -->
             <div class="navbar navbar-expand-lg navbar-dark sticky">
                 <div class="container">
                     <a href="../../index.html" class="navbar-brand width" data-i18n="p10.brand">Big Data &amp; NoSQL</a>
-                    <button class="navbar-toggler" data-toggle="collapse" data-target="#main-navbar" aria-expanded="true">
+                    <button class="navbar-toggler" data-toggle="collapse" data-target="#main-navbar" aria-expanded="false">
                         <span class="ti-menu"></span>
                     </button>
                     <div class="collapse navbar-collapse" id="main-navbar">
@@ -50,7 +50,7 @@
                             <button type="button" class="lang-btn active" data-lang="fr" title="Français">FR</button>
                             <button type="button" class="lang-btn" data-lang="en" title="English">EN</button>
                         </div>
-                        <button class="btn btn-fab btn-theme no-shadow">RM</button>
+                        <a href="../../index.html" class="btn btn-fab btn-theme no-shadow" aria-label="Accueil">RM</a>
                         <a href="../../index.html#projets" class="nav-link nav-color close-icon">
                             <i class="fas fa-times fa-2x"></i>
                             <span class="tooltip-text" data-i18n="proj.closeTooltip">Fermer les détails du projet</span>
@@ -104,11 +104,11 @@
 
                         <div class="line-container">
                             <div class="text-container left wow fadeInLeft">
-                                <p data-i18n-html="p10.block3">
+                                <div data-i18n-html="p10.block3">
                                     Un enjeu central des architectures distribuées réside dans la <b>cohérence inter-bases</b> (théorème CAP et synchronisation applicative).
                                     <br><br>Chaque opération d’écriture (création, modification ou suppression d’un manuscrit) orchestre en temps réel : la persistance primaire dans <b>MongoDB</b>, la répercussion immédiate dans l’index <b>ElasticSearch</b>, la purge ciblée de la fiche unitaire dans <b>Redis</b> et l’invalidation O(1) des listes paginées.
                                     <br><br>L’écosystème d’administration complet — <b>Kibana Dev Tools</b> pour le profilage des requêtes DSL, <b>ElasticVue</b> pour la supervision des shards, <b>Redis Commander</b> pour l’inspection des TTL et <b>Grafana / InfluxDB</b> pour la télémétrie temps réel — garantit une observabilité totale de la stack.
-                                </p>
+                                </div>
                             </div>
                             <div class="image-container wow zoomIn">
                                 <div class="img-place img-right" data-src="../../assets/img/Projetcs/Project10/Img3_Kibana_DSL.png" data-fancybox>
@@ -119,10 +119,10 @@
                         </div>
                     </div>
 
-                    <p class="conclusion" data-i18n-html="p10.conclusion">
+                    <div class="conclusion" data-i18n-html="p10.conclusion">
                         Au-delà de l’interface web volontairement minimaliste (PHP 8.3 / Twig), la valeur de ce projet réside dans <b>l’articulation complémentaire de briques Big Data, NoSQL et Observabilité</b> en environnement conteneurisé.
                         <br>Il m’a permis de diagnostiquer et résoudre des problématiques concrètes d’ingénierie de production : élimination du <i>Cache Thrashing</i> sous charge, dimensionnement mémoire, invalidation en temps constant O(1), indexation <i>bulk</i> et validation par télémétrie <b>k6 / InfluxDB / Grafana</b>.
-                    </p>
+                    </div>
                 </div>
             </div>
 
@@ -134,12 +134,12 @@
 
             <!-- Footer -->
             <div class="vg-footer vg-footer-project-page">
-                <h2 class="text-center" data-i18n="footer.portfolioTitle">Portfolio MALOSSE Romain</h2>
+                <h2 class="text-center" data-i18n="footer.portfolioTitle">Portfolio – Romain Malosse</h2>
                 <div class="container">
                     <div class="row">
                         <div class="col-lg-4 py-3 responsive">
                             <div class="footer-info">
-                                <p data-i18n="footer.where">Où me trouver</p>
+                                <p data-i18n="footer.whereQuestion">Où me trouver ?</p>
                                 <hr class="divider">
                                 <p class="fs-large fg-white" style="text-align: left;">Le Puy-en-Velay / Clermont-Ferrand, France</p>
                             </div>
@@ -160,7 +160,7 @@
                                 <hr class="divider">
                                 <ul class="list-unstyled">
                                     <li><a href="mailto:romain.malosse43@icloud.com">romain.malosse43@icloud.com</a></li>
-                                    <li>+33 6 03 26 48 48</li>
+                                    <li><a href="../../index.html#contact" data-i18n="footer.contactFormLink">Formulaire de contact</a></li>
                                 </ul>
                             </div>
                         </div>

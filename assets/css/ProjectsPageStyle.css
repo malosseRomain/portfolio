@@ -126,10 +126,37 @@ h1 {
   border: 1px solid #e5e8ef;
 }
 
-.image-container p {
+.image-container p,
+.project-img-caption {
   font-size: 13.5px;
-  color: #636e72;
+  font-style: italic;
+  color: #57606f;
+  text-align: center !important;
   margin-top: 10px;
+  line-height: 1.45;
+}
+
+.project-section-title {
+  font-size: 1.22rem;
+  font-weight: 700;
+  color: #1e222d;
+  margin-bottom: 12px;
+  padding-bottom: 6px;
+  border-bottom: 2px solid rgba(239, 55, 36, 0.25);
+  text-align: left;
+}
+
+.theme-blue .project-section-title { border-bottom-color: rgba(41, 96, 247, 0.25); }
+.theme-green .project-section-title { border-bottom-color: rgba(140, 198, 63, 0.3); }
+.theme-orange .project-section-title { border-bottom-color: rgba(253, 126, 20, 0.28); }
+.theme-purple .project-section-title { border-bottom-color: rgba(111, 66, 193, 0.25); }
+
+.conclusion-title {
+  font-size: 1.18rem;
+  font-weight: 700;
+  color: #1e222d;
+  margin-bottom: 8px;
+  text-align: left;
 }
 
 .img-place {

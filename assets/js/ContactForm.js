@@ -55,6 +55,33 @@ async function handleContactSubmit(event) {
   const lang = localStorage.getItem("portfolio_lang") === "en" ? "en" : "fr";
   const originalBtnText = submitBtn ? submitBtn.textContent : "";
 
+  // Helper to build a pre-filled mailto link so no message is ever lost
+  const buildMailtoHref = function () {
+    const bodyText = `Nom : ${name}\nEmail : ${email}\n\n${message}`;
+    return (
+      "mailto:romain.malosse43@icloud.com?subject=" +
+      encodeURIComponent(`[Portfolio] ${subject}`) +
+      "&body=" +
+      encodeURIComponent(bodyText)
+    );
+  };
+
+  // FormSubmit blocks requests originating from local file:// URLs (Origin: null)
+  if (window.location.protocol === "file:") {
+    if (contactErrorMessage) {
+      contactErrorMessage.innerHTML =
+        lang === "en"
+          ? 'Direct email sending requires a web server (<code>http://localhost</code> or GitHub Pages) — FormSubmit blocks local <code>file://</code> pages. Test via Live Server / <code>python -m http.server</code>, or <a href="' +
+            buildMailtoHref() +
+            '"><b>click here to send via your mail app</b></a>.'
+          : 'L’envoi direct nécessite d’ouvrir le site via un serveur web (<code>http://localhost</code>, Live Server ou GitHub Pages) : le service FormSubmit bloque les fichiers ouverts en local (<code>file://</code>). <a href="' +
+            buildMailtoHref() +
+            '"><b>Cliquez ici pour ouvrir directement votre client mail pré-rempli</b></a>.';
+      contactErrorMessage.style.display = "block";
+    }
+    return;
+  }
+
   if (submitBtn) {
     submitBtn.disabled = true;
     submitBtn.textContent = lang === "en" ? "Sending..." : "Envoi en cours...";
@@ -83,11 +110,11 @@ async function handleContactSubmit(event) {
       return {};
     });
 
+    const msgLower = typeof data.message === "string" ? data.message.toLowerCase() : "";
     const isSuccess =
       response.ok && (data.success === "true" || data.success === true);
-    const needsActivation =
-      typeof data.message === "string" &&
-      data.message.toLowerCase().indexOf("activation") !== -1;
+    const needsActivation = msgLower.indexOf("activat") !== -1;
+    const isFileServerError = msgLower.indexOf("web server") !== -1 || msgLower.indexOf("html files") !== -1;
 
     if (isSuccess || needsActivation) {
       if (nameEl) nameEl.value = "";
@@ -99,8 +126,8 @@ async function handleContactSubmit(event) {
         if (needsActivation) {
           contactSuccessMessage.textContent =
             lang === "en"
-              ? "Message submitted! (First-time setup: an activation email has just been sent to romain.malosse43@icloud.com — click 'Activate Form' once to receive all future messages directly)."
-              : "Message transmis ! (Première utilisation : un e-mail d’activation vient d’être envoyé sur romain.malosse43@icloud.com — cliquez une seule fois sur « Activate Form » pour activer la réception directe).";
+              ? "Message submitted! (First-time setup for this domain: check your iCloud inbox & Spam folder for an email from FormSubmit and click 'Activate Form' once to activate direct delivery)."
+              : "Message transmis ! (Première utilisation sur ce domaine : vérifiez votre boîte iCloud ainsi que vos Courriers indésirables / Spams et cliquez une seule fois sur « Activate Form » dans le mail de FormSubmit pour activer la réception directe).";
         } else {
           contactSuccessMessage.textContent =
             lang === "en"
@@ -110,17 +137,40 @@ async function handleContactSubmit(event) {
         contactSuccessMessage.style.display = "block";
         setTimeout(function () {
           contactSuccessMessage.style.display = "none";
-        }, 9000);
+        }, 12000);
       }
+    } else if (isFileServerError) {
+      throw new Error("WEBSERVER_REQUIRED");
     } else {
       throw new Error(data.message || "Form submission error");
     }
   } catch (err) {
     if (contactErrorMessage) {
+      if (err && err.message === "WEBSERVER_REQUIRED") {
+        contactErrorMessage.innerHTML =
+          lang === "en"
+            ? 'FormSubmit requires an HTTP/HTTPS web server (Live Server or GitHub Pages) and rejects local HTML files. <a href="' +
+              buildMailtoHref() +
+              '"><b>Click here to send via your mail client</b></a>.'
+            : 'FormSubmit exige un serveur HTTP/HTTPS (Live Server, localhost ou GitHub Pages) et refuse les fichiers HTML locaux. <a href="' +
+              buildMailtoHref() +
+              '"><b>Cliquez ici pour envoyer via votre messagerie</b></a>.';
+      } else {
+        const detail = err && err.message && err.message !== "Failed to fetch" ? " (" + err.message + ")" : "";
+        contactErrorMessage.innerHTML =
+          lang === "en"
+            ? 'Could not reach the mail relay' +
+              detail +
+              ' (check if an adblocker/Brave Shields is blocking formsubmit.co, or <a href="' +
+              buildMailtoHref() +
+              '"><b>click here to email me directly with your pre-filled message</b></a>).'
+            : 'Impossible de joindre le relais d’envoi' +
+              detail +
+              ' (un bloqueur de pub / Brave Shields peut bloquer <code>formsubmit.co</code>, ou <a href="' +
+              buildMailtoHref() +
+              '"><b>cliquez ici pour m’envoyer directement votre message pré-rempli</b></a>).';
+      }
       contactErrorMessage.style.display = "block";
-      setTimeout(function () {
-        contactErrorMessage.style.display = "none";
-      }, 7000);
     }
   } finally {
     if (submitBtn) {
